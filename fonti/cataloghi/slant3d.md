@@ -1,0 +1,2074 @@
+# Catalogo: https://www.youtube.com/@slant3d
+
+662 video lunghi, 21 playlist.
+
+
+## 3D Printing Tools, Software, and Misc (14)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ8OE9KWszi6DxtPkoNHMsxW
+
+- [Why Every 3D Printing Company Fails](https://youtu.be/R5hYsWMXZ6c) · 21:24
+- [10x The Strength of Your 3D Prints](https://youtu.be/9-7Ky6kjXkk) · 10:38
+- [We Got Even](https://youtu.be/qTmwvOTQs5g) · 1:54
+- [Validate Before Scaling](https://youtu.be/WNW3mPifsmQ) · 37
+- [Real Production Capacity](https://youtu.be/z9-m7rzWkH4) · 35
+- [Supplier Consistency](https://youtu.be/FKyDRKJv7As) · 41
+- [WE GOT ROBBED!](https://youtu.be/UJl3w7Ety88) · 2:28
+- [How We Built OilStick in the USA](https://youtu.be/XmECuT7beQg) · 24:45
+- [We Cloned Every Model Generation Tool and Made Them Free](https://youtu.be/SD8ji9fRXeU) · 8:06
+- [Compliant Hinges: Design for Mass Production 3D Printing](https://youtu.be/YG_8wYoxVfs) · 15:02
+- [From Photo to 3D Printed Product With AI](https://youtu.be/HTw6nbUBWdw) · 9:41
+- [Vibe Coding 5 Apps Using a 3D Printing API](https://youtu.be/94OHmmC8-PE) · 22:33
+- [NA](https://youtu.be/TcN3o1sVaG8) · NA
+- [NA](https://youtu.be/oie0ttyBpkM) · NA
+
+## Portals Shorts Demos (19)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ_vWcOOMzXS2WlXdeDD1Nnq
+
+- [Don't Let Your Ideas Sit in the Trash #portalprints #3dprinting](https://youtu.be/Ofnxfu1W1mA) · NA
+- [This Failed Shark Tank Product was Recreated with 3D Print On-Demand #3dprinting](https://youtu.be/vAMOmYqd_CU) · NA
+- [Headphones Stands Are Great High-Margin Products to Design and Sell #3dprintingideas](https://youtu.be/MFnK7yyygQ8) · NA
+- [Sell 3D Printed Organizers Without a 3D Printer #3dprinting](https://youtu.be/nsv5xEEoPno) · NA
+- [Spare parts can be made on demand without a printer #3dprinting](https://youtu.be/qbm6FChHkNw) · NA
+- [Can a 3D printed tape dispenser replace a regular? #3dprinting #3dprintingbusiness](https://youtu.be/Uo3Hj3J3rsU) · NA
+- [Industrial Equipment? With Portals? #3dprinting #printindemand](https://youtu.be/Mm-wQDrE6Nc) · NA
+- [One idea. One upload. One less reason to get your hand stuck #3dprinting #shorts](https://youtu.be/NndmObNOX5U) · NA
+- [Stone-Age Toys Meets Space-Age Technology #portalprints #3dprinting](https://youtu.be/FaZYeixK4bw) · NA
+- [Great Designs Should Travel Beyond the 3D Printer #portalprints #3dprinting](https://youtu.be/YFhMcdoUecE) · NA
+- [Upload the File ➡️ Sell the Print #portalprints #3dprinting](https://youtu.be/GGvs0Bzkolw) · NA
+- [Sell 3D Printed Cookie Cutters Instantly #portalprints #3dprinting](https://youtu.be/pZvKxvaQlGI) · NA
+- [What’s Your Duck? #3dprinting #portalprints](https://youtu.be/kuBRRKlV-q0) · NA
+- [Great Designs Deserve to be Seen by Everyone #portalprints #3dprinting](https://youtu.be/2KHQHstnTH4) · NA
+- [To Do List: ✅ Create with Portals #3dprinting #PortalPrints](https://youtu.be/SXkzZhC6fEQ) · NA
+- [Be Selling Prints in 30 Seconds with Portals. #3DPrinting #PortalPrints](https://youtu.be/RPa8XHYXrGI) · NA
+- [How-to Create a Portal #3dprinting](https://youtu.be/6F3dETv5-c0) · NA
+- [Designing over spilled milk #3dprinting #shorts #portalprints](https://youtu.be/GaNNq2xoISY) · NA
+- [Idea to Product in Seconds #PortalPrints](https://youtu.be/47CQMbkzX9o) · NA
+
+## Design Your Own Supports for 3D Printing (9)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ8Pu83Gx-j36phSagA9-R5D
+
+- [You Don't Use Fins Enough](https://youtu.be/6gPPAiqSkBc) · 9:00
+- [The Correct Orientation to Print Boxes | Design for Mass Production 3D Printing](https://youtu.be/8NKVNwVaZU0) · 5:59
+- [Stop Using Slicer Supports | Design for 3D Printing](https://youtu.be/_R2E8VwyNz0) · 12:17
+- [Better Horizontal Mounting Features | Design for Mass Production 3D Printing](https://youtu.be/FF4D_Moywgk) · 3:58
+- [Secrets to Better 3D Printed Domes | Design for Mass Production 3D Printing](https://youtu.be/udEeJjzEQZI) · 4:18
+- [3D Printing Basics: Understanding and Managing Support Material](https://youtu.be/WYQbxIVLz6Y) · 7:53
+- [Stop Tall Prints From Falling Over - Design for Mass Production 3D Printing](https://youtu.be/3Acks3Wzjjo) · 3:56
+- [These Free STL's are Better than Tree Supports](https://youtu.be/YL5lYEXbLDo) · 8:06
+- [Easiest Way to Eliminate Supports | 3D Printing Design for Beginners](https://youtu.be/FMs-VGAu_PQ) · 4:03
+
+## 3D Printing Design Challenge (2)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ8Cwl8jVrAS68miiQdLOG5S
+
+- [The Ultimate 3D Printing Egg Drop Challenge](https://youtu.be/I8-FADDae8M) · 20:12
+- [Can ChatGPT 3D Model Better than Me?](https://youtu.be/QKDgeSi_4K4) · 49:11
+
+## Stop Using Slicer Settings (5)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ9EAtsz1S9PKUIee8JJaKvC
+
+- [Design Unbreakable Pins with Perfect Tolerances](https://youtu.be/uMA-Wt-z_BU) · 7:31
+- [How to Design a Print with Perfect Tolerance EVERY Time](https://youtu.be/XKrDUnZCmQQ) · 12:35
+- [Stop Using Slicer Supports | Design for 3D Printing](https://youtu.be/_R2E8VwyNz0) · 12:17
+- [STOP Using Brims. CAD is So Much Better | Stop Using Slicer Settings](https://youtu.be/4GxZXxNraY0) · 9:48
+- [Design Rafts in CAD | Stop Using Slicer Settings](https://youtu.be/7KVh19WpOcc) · 8:03
+
+## Slant 3D Compilation Videos (22)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ_khxateozI0ybibd0uEJM9
+
+- [Ribs and Trusses are Made Wrong in 3D Printing](https://youtu.be/OcxfQeeKn-s) · 5:11
+- [Scrub Daddy, We Designed Some New Products For You!](https://youtu.be/BK9EYa8_xYY) · 8:32
+- [18 Million Dollar Fidget Toys | Real 3D Printed Products: Wigglitz](https://youtu.be/ofFRB6MfbZs) · 9:29
+- [Stop Pausing to Insert Stuff](https://youtu.be/WMbmDfGEygk) · 7:49
+- [We Made 10 New Products for This Brand](https://youtu.be/hEosNrWR0LA) · 14:03
+- [We Redesigned This Injection Molded Product for Mass-Production 3D Printing](https://youtu.be/uvnJ9E7_VWA) · 9:10
+- [This Will Stop 3D Model Theft](https://youtu.be/yzsVy1KTsyI) · 9:42
+- [We Redesigned This Viral 3D Printed Koozie](https://youtu.be/cbtVDk3R6XI) · 9:36
+- [We Redesigned This YouTuber’s Product — Evariste](https://youtu.be/vkMYsbhfVbg) · 11:02
+- [How to Eliminate Shrink Lines](https://youtu.be/d61u_lKFa-U) · 11:38
+- [I Tried to Design the Perfect 3D Printed Drawer | Design for Mass Production 3D Printing](https://youtu.be/cdyqNocFCpQ) · 11:23
+- [We Rebuilt the Teleport 3D Print Service 6 Times](https://youtu.be/g_1Q3A8DgYw) · 11:29
+- [Make Prints Super Strong without Slicer Settings - Compilation of Micro Features](https://youtu.be/R0w4GmVX7xM) · 41:00
+- [Brims, Rafts & Supports — The RIGHT Way to Design 3D Printed Parts](https://youtu.be/3AZWuVRUh2c) · 30:10
+- [5 Real 3D Printed Products You Didn’t Know Existed](https://youtu.be/4jCKAiTWJB8) · 34:52
+- [Ultimate Guide to Connecting 3D Printed Parts | Pins, Fins, Slots, & Snaps](https://youtu.be/vsHpiHhB3RU) · 32:30
+- [20+ Ways to Make Your 3D Prints Stronger | Design for 3D Print on Demand](https://youtu.be/81qmDc5unYM) · 22:49
+- [Designing Everyday Products for 3D Printing](https://youtu.be/rNTBjT49OqU) · 29:56
+- [Redesigning YouTuber Products for 3D Print on Demand](https://youtu.be/SiGoPAGXuKM) · 22:48
+- [Learn 15 Print-in-Place Mechanisms in 15 Minutes](https://youtu.be/AAKsl8zW-Ds) · 17:22
+- [5 Companies Making Real Products with 3D Printing](https://youtu.be/cBVgwIjP02w) · 17:20
+- [5 Everyday Products Redesigned with 3D Printing](https://youtu.be/WVTJOAeZLQ8) · 17:48
+
+## ABC's of 3D Printing (5)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ-awL8tI90aiB3lYJbKFTAh
+
+- [ABC’s of 3D Printing: Additive #3dprinting #ABCof3DP](https://youtu.be/rEcamE_zoLM) · NA
+- [ABC’s of 3D Printing: Build Volume #3dprinting #ABCof3DP](https://youtu.be/eJO5Uo9zdb0) · NA
+- [ABC's of 3D Printing: Chamfer #3dprinting #ABCof3DP #shorts](https://youtu.be/elL5QO2qM9g) · NA
+- [ABC's of 3D Printing: Delamination #3dprinting #ABCof3DP](https://youtu.be/VIxHsIUCXsQ) · NA
+- [ABC's of 3D Printing: Extrusion  #3dprinting #ABCof3DP #shortsvideo](https://youtu.be/7NDAZiW-2-g) · NA
+
+## 3D Printing API | Connect Any App to Slant 3D Print Farms (3)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ-ifKRSeqynjxTOLI18baWA
+
+- [Please Steal These App Ideas From Us | 3D Printing API](https://youtu.be/Vi-X-dLWyPI) · 5:07
+- [This Filament Costs $1000 | We Released An API | FormLabs Texture Engine | Desktop Metal Financials](https://youtu.be/9T_GGIT9PKo) · 31:08
+- [Build Any Application On Top of Our 3D Print Farm | Slant 3D Printing API Beta Launch](https://youtu.be/kIfxotdf7AU) · 7:11
+
+## 3D Printing Engineer Reacts (7)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ9INBmduZjGqYznoxr5s0ab
+
+- [3D Printing Engineer Reacts to Phone Stands: Design for Mass Production 3D Printing](https://youtu.be/d6bt-QtZhqI) · 22:55
+- [3D Printing Engineer Reacts To Raspberry Pi Cases | Design for Mass Production 3D Printing](https://youtu.be/31FVZIg4rDs) · 17:21
+- [3D Printed Christmas Ornaments: Design for Mass Production 3D Printing](https://youtu.be/Iauvzy5mR90) · 16:05
+- [Tips from Million Dollar 3D Printing Stores | Reviewing 3D Printed Etsy Products](https://youtu.be/A88dY3EFZZ4) · 42:09
+- [How to Make a Good Product...with Calculators](https://youtu.be/MK90srPx8wI) · 29:29
+- [We Solved Simone Giertz's Problem | 3D Printed Folding Hanger](https://youtu.be/GDEMxa4WdRw) · 12:29
+- [We Fixed Morley Kert's OneWheel Stand for Mass Production 3D Printing](https://youtu.be/boN1uiaIdVA) · 9:54
+
+## 3D Print On-Demand (35)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ9XxY_FExeZbJVPZ2wTiU2H
+
+- [Is This ChatGPT for 3D Printing? | Create Printable 3D Models in SECONDS](https://youtu.be/thfXHrAZVJI) · 10:09
+- [The Only Successful 3D Printing Business Model | 3D Printing Business Tips](https://youtu.be/9qu3ufunXxs) · 8:19
+- [Start a 3D Printing Etsy Store From Scratch | Things You Should Know](https://youtu.be/a4UQAHgFYpg) · 13:52
+- [Stop Needing Slicers](https://youtu.be/vWKBcGFmX3Y) · 14:29
+- [How Teleport Saved This Viral 3D Printing Business](https://youtu.be/KrHY6LNxY8Q) · 6:54
+- [Watch This Before You Sell 3D Printed Lamps](https://youtu.be/4WIfbKN-vkg) · 8:08
+- [Best AI Tools for Designing 3D Printed Products](https://youtu.be/nYdWINEzRFs) · 8:53
+- [Tips from Million Dollar 3D Printing Stores | Reviewing 3D Printed Etsy Products](https://youtu.be/A88dY3EFZZ4) · 42:09
+- [What We Do at Slant 3D](https://youtu.be/jj4qkWtrVIc) · 6:16
+- [A Totally Unbiased Review of Slant 3D](https://youtu.be/U-SvCTKehlY) · 19:23
+- [Is This the Perfect 3D Print?](https://youtu.be/JuJEnuLlJgk) · 8:13
+- [Create 3D Printed Products without Any CAD | 3D Print on Demand](https://youtu.be/hUapiZIbleY) · 6:52
+- [Step-by-Step: How-to Turn Your 3D Printed Design into a REAL PRODUCT](https://youtu.be/AQKGvPmz0eQ) · 22:33
+- [This is Portals](https://youtu.be/WBkQZJxgeGk) · 7:55
+- [We Spent 5 Years Making a Replacement for Etsy](https://youtu.be/OvVC7sDiIQk) · 10:43
+- [The Most Profitable 3D Printed Products | 3D Printed Apple Vision Pro Stand](https://youtu.be/AM4AvCb-KKE) · 5:23
+- [Marketing 101 for 3D Printed Products](https://youtu.be/UIzyJBuzAyQ) · 5:27
+- [Here is a Solution to Stop STL Theft](https://youtu.be/Hr9Gvaob5QY) · 7:57
+- [We made a Better Piggy Bank | Design for 3D Print on Demand](https://youtu.be/KbKeCcvn6_s) · 7:28
+- [It Took 2 Years to Build This 3D Printing Service for Ecommerce | Teleport POD](https://youtu.be/P4IddaSjbM4) · 15:22
+- [How We Would Make a Product for Mr. Beast](https://youtu.be/9ItEMRg8cxg) · 8:04
+- [Can We 3D Print Better Pumpkin Carving Tools?](https://youtu.be/yFUBXBoDT4I) · 9:39
+- [Print Farm or 3D Printing Service? Which is Better?](https://youtu.be/UOVpkXdrPDo) · 14:41
+- [We'll Pay You $1,000 to Start Your 3D Printing Side Hustle](https://youtu.be/BZtTvNs4faA) · 4:41
+- [Design Your Own Snow Globes Using 3D Printing | DIY Snow Globe Kits](https://youtu.be/9GF9I_6FVdw) · 3:30
+- [We Designed the Perfect Snack Tray for Oreos & Milk | Design for 3D Printing](https://youtu.be/O7uwXBGHN3g) · 5:35
+- [This App Lets You Sell 3D Printed Products Without Owning a Printer | Teleport POD](https://youtu.be/ejducULR6cg) · 6:24
+- [We Created a Belt Holster for Your ZYN Can | Design for 3D Print on Demand](https://youtu.be/0mti_RY2WnA) · 4:33
+- [How to Prepare Your Parts for 3D Print on Demand & Reduce Costs](https://youtu.be/f4fJ5AbUF6Q) · 6:20
+- [Vibe Coding 5 Apps Using a 3D Printing API](https://youtu.be/94OHmmC8-PE) · 22:33
+- [Answering Frequently Asked Questions About our Teleport 3D Printing Service](https://youtu.be/Uu6qM7bsunw) · 13:03
+- [Borrow 100 3D Printers for Black Friday](https://youtu.be/tEuhNZpYHEo) · 3:56
+- [The Easiest Way to Offer Free Shipping in the U.S. | 3D Print on Demand](https://youtu.be/NBPfw9v8Ris) · 4:38
+- [What is Teleport by Slant 3D?](https://youtu.be/Hza4xhLRFns) · 6:12
+- [Connect Any 3D Printing Business to a Giant 3D Printing Farm](https://youtu.be/Nd7-1dxR2Fo) · 4:30
+
+## Slant 3D Testing Lab | 3D Printing Data (9)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ9E4qXMrM46CkAlRoN7IbzU
+
+- [Learn How Infill Patterns Behave Under Stress | 3D Printing Experiment](https://youtu.be/SEfEicLNAfc) · 6:09
+- [From 10% to 100%: Infill Compression Strength](https://youtu.be/-LHQtlxYQII) · 7:40
+- [Which Infill Pattern is the STRONGEST? | 3D Printing Testing Lab](https://youtu.be/IIS9UagZaWI) · 5:35
+- [We're Building a 3D Printing Testing Lab](https://youtu.be/Hqw3UBRyg4c) · 6:04
+- [How Does Wall Thickness Affect 3D Printed Part Strength? | 3D Printing Testing Lab](https://youtu.be/PQHKQH5imkI) · 3:55
+- [How Strong Are Common 3D Printing Materials?](https://youtu.be/5CFVcPYFEiE) · 6:12
+- [Putting 3D Printing Materials in a Blender | 3D Printing vs Blender](https://youtu.be/rYjZvSz2O_M) · 7:15
+- [Making TPU Hard and Soft | 3D Printing Testing Lab](https://youtu.be/3gxsLZITN2c) · 6:34
+- [The Impact of Infill Density on 3D Printed Beams | Bending Test](https://youtu.be/ZNX7Mzjq_fk) · 7:17
+
+## Slant 3D's Road to $10 Filament (26)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ_NxE2Nr10h9a8WSBfUXMZ7
+
+- [Why is Filament so Expensive? Explained](https://youtu.be/qJ_EXlgd17c) · 4:50
+- [Should We Start Making Filament, 3D Systems' Fined, & Stratasys Buyout Attempt](https://youtu.be/wbOSENFpuz4) · 19:45
+- [5 Filament Flaws Killing the 3D Printing Industry](https://youtu.be/uIYkOlyEXJM) · 12:13
+- [Slant 3D Filament Update, 3D Printed Molds are Silly, Comments on Layer Lines Video](https://youtu.be/9LZwEYIS0cA) · 13:35
+- [Master Spools Don't Work, Slant 3D Updates](https://youtu.be/uv9pN0Ty3YI) · 19:21
+- [Filament is Almost Ready | Nexa XiP Pro | RAPID Coming Up](https://youtu.be/f2PPISdhs9Q) · 18:32
+- [Slant 3D Filament Launching THIS SATURDAY | First Step to $10 Filament](https://youtu.be/CzzFuE0RU40) · 3:29
+- [First Filament Launch! The Road to $10 Filament](https://youtu.be/pAq48rKGh2k) · 5:45
+- [Our Evil Plan to Make Great $10 Filament](https://youtu.be/OQyICyo10Ak) · 15:03
+- [Upgrading Filament Extrusion Line | Design for Mass Production 3D Printing](https://youtu.be/oUTYhkFzn3w) · 4:57
+- [We Are Making Filament for Print Farms | BIG Tangled Filament Update | The Road to $10 Filament](https://youtu.be/E1rXNWnPGgA) · 4:52
+- [The Wrong Way to Make Filament | Road to $10 Filament](https://youtu.be/bJ6qxg3hccM) · 11:08
+- [Level Unlocked $15 3D Printer Filament | The Road to $10 Filament](https://youtu.be/SamdLpKWyP4) · 5:55
+- [We Made a Tangled Filament Ad](https://youtu.be/YrcX23zlZl0) · 3:44
+- [We Made $10 Filament...Here's How](https://youtu.be/4SPc0XptnQk) · 11:08
+- [We Made $1 Filament](https://youtu.be/7EXcCx2wpm0) · 1:18
+- [We Solved the Biggest Problem in 3D Printing](https://youtu.be/RUnvd3xVbpk) · 6:28
+- [Revolutionary Oil Stick  Smooth, Mess Free Lubrication Solved!](https://youtu.be/r4ohwW2YFiU) · 37
+- [Smart Oil Dispenser: No Drips, Perfect Pour!](https://youtu.be/CdZbzIlmr4g) · 43
+- [The Oil Stick Click!](https://youtu.be/jepQIisqVmY) · 7
+- [Even The Coding Machine Needs Oil Sometimes!](https://youtu.be/DQiUhQwYqbc) · 12
+- [Those Clicks!! Get your Oil Sticks Today!](https://youtu.be/KDVwSQX2uQ8) · 6
+- [Oil Stick Putting In The Work Around The Factory!](https://youtu.be/GwgOOfkE6j8) · 9
+- [Making More Oil Sticks!](https://youtu.be/I13XtzzHF9U) · 18
+- [Oil Stick Putting In The Work Around The Factory!](https://youtu.be/mlPHSUoSQUo) · 18
+- [Testing the OilStick in Random Places.](https://youtu.be/Dqla0Zv3Jyw) · 13
+
+## Considering Using Mass Production 3D Printing? Watch these. (94)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ87p6HZtyuyRozHGjrJ9472
+
+- [Print in Place Latch Mechanism | Design for Mass Production 3D Printing](https://youtu.be/4wRKmcWXEkw) · 7:09
+- [Layer Lines Don't Matter | Design Textures for Mass Production 3D Printing](https://youtu.be/jIanWhvsWMc) · 4:31
+- [Why We Only Use FDM Printing for Mass Production](https://youtu.be/QOaHPO6Mxdo) · 6:17
+- [$1 Million 3D Printed Pistol Grips](https://youtu.be/wK-C1fznLZA) · 3:03
+- [Why You Should 3D Print Your Electrical Enclosures](https://youtu.be/jNguIjkLo6g) · 5:21
+- [#3dPrinting Myths Debunked Part 1: 3D Printing is Slow](https://youtu.be/cTMhINxdyjI) · 37
+- [How 3D Printing Saves Ford MILLIONS at One Factory](https://youtu.be/-zpe5HqNeug) · 8:46
+- [You Shouldn't Have to Build Your Own Print Farm](https://youtu.be/qpS-UwUQyfM) · 2:57
+- [3D Printing Surface Finishes for Mass Production 3D Printing](https://youtu.be/FVZ5wAzNAB0) · 4:19
+- [3D Printing Will Obviously Replace Injection Molding](https://youtu.be/lVRLuCScRdE) · 6:44
+- [Everything You Need to Know About a Giant 3D Print Farm | Slant 3D](https://youtu.be/gA_pred4CBI) · 5:40
+- [The Shop Nation Formula: 3D Printing for Products, YouTube for Sales | 3D Printed Woodworking](https://youtu.be/e60zWOicBFk) · 7:17
+- [3D Printing vs Injection Molding: From Design to Price](https://youtu.be/t0mCGcM2w7g) · 7:12
+- [I Hated 3D Printing...Until I Learned This](https://youtu.be/J6CN1ybkVs8) · 6:50
+- [3D Printed Accessories Are an Infinite Money Glitch](https://youtu.be/H78cHfY7I3E) · 3:59
+- [This Giant 3D Printer Farm Is The Future Of Manufacturing](https://youtu.be/JLnnQsMaJKY) · 2:04
+- [Calculating the REAL Per Part Cost for Injection Molding vs 3D Printing](https://youtu.be/qhxlT4hIm94) · 7:27
+- [The Cost of Updating Injection Molded Designs](https://youtu.be/sYINVFCm-zI) · 23
+- [Dear Amazon: Here's Why Your 3D Printing Service Flopped and How We Can Fix It](https://youtu.be/1Qtw8SoL3u0) · 6:57
+- [Create Premium Retail Packaging | Design for Mass Production 3D Printing](https://youtu.be/WnkdxhW6TN0) · 6:05
+- [Mass Producing 100,000 Parts and Beyond with 3D Printing](https://youtu.be/38yDjGnfugo) · 2:30
+- [A Warehouse Where the Shelves Make the Products | Digital Warehousing | Print on Demand](https://youtu.be/m22LKTDl6Ng) · 4:30
+- [Here is a Solution to Stop STL Theft](https://youtu.be/Hr9Gvaob5QY) · 7:57
+- [3D Printing Will Be Bigger Than Amazon](https://youtu.be/zZxFX2lBT10) · 3:10
+- [Can 3D Printed Parts be Waterproof?](https://youtu.be/Yk0I4Tf-E8c) · 3:16
+- [How to Make a Million Parts with 3D Printing](https://youtu.be/bgHToGAuU4E) · 7:03
+- [#3dPrinting Myths Debunked Part 2: 3D Printing is Crappy](https://youtu.be/_yNtudRCpNk) · 37
+- [Prototypes are Easy. Production is Hard.](https://youtu.be/zgqsxcreqBs) · 3:47
+- [The Cost of Mass Production 3D Printing Explained](https://youtu.be/0zLWaEarbj4) · 7:37
+- [What We Are Doing is Impossible... But Here's How We Do It](https://youtu.be/zRKbQmanies) · 6:16
+- [The Competitive Advantages of Mass Production 3D Printing](https://youtu.be/JM7QpcQEdY8) · 5:33
+- [Why Large-Scale 3D Print on Demand is So Hard](https://youtu.be/aXWTpiT87PY) · 6:29
+- [Real 3D Printed Products: LittleBots | 10 Original Robotics Products in 2 Years](https://youtu.be/plzcdgsNn4M) · 6:29
+- [Why Do Most 3D Print Farms Make So Few Parts?](https://youtu.be/VMjnPH-_Gew) · 4:50
+- [Is 3D Printing Scalable?](https://youtu.be/Lh6mZNeYSfg) · 5:45
+- [AVOID These Common Mistakes with 3D Printed Products](https://youtu.be/sQflKQHDGsI) · 4:58
+- [What Are We Doing with a Giant 3D Print Farm?](https://youtu.be/Mka_MJmrgW0) · 3:46
+- [Is 3D Printing Food Safe?](https://youtu.be/g6U5jQXlWU4) · 3:34
+- [3D Print Farms are the Most Reliable Supply Chain | High-Volume 3D Printing](https://youtu.be/_M1gfVaXIVs) · 5:55
+- [A Bunch of 3D Printers do not a Print Farm Make](https://youtu.be/tnWW0kZw8OY) · 4:09
+- [3D Printing for CFO's | Financial Advantages of Mass Production 3D Printing](https://youtu.be/jot3NNv_tpI) · 8:53
+- [Connect Your 3D Printing Etsy Store To Our Giant 3D Print Farms for Free](https://youtu.be/lG_s8RpYfx0) · 4:43
+- [Make any Wheel Your Need with Mass Production 3D Printing](https://youtu.be/0wXasxfPBi4) · 5:06
+- [We'll Pay You $100 to Start an Etsy Store](https://youtu.be/jgAXbOZepxk) · 5:40
+- [Ghost Kitchens Meet Ghost Factories: How Mr Beast Could Change Manufacturing](https://youtu.be/wDyDxCO4W1U) · 2:18
+- [Debunking 3 Common Myths About Mass Production 3D Printing](https://youtu.be/FaFY1mIVBvw) · 7:44
+- [Why Did the Military Spend $10k on a Toilet Seat? | Real 3D Printed Products](https://youtu.be/esmf3iOvtGo) · 7:33
+- [Why Systems Integrators Should Use Mass Production 3D Printing](https://youtu.be/TtxYoSsMB-g) · 4:36
+- [Slant 3D Mass Production 3D Printing Quoting Process](https://youtu.be/_3XYHbOjfcQ) · 4:38
+- [3D Printing is 1000x Better Than Injection Molding](https://youtu.be/rKCWJj4E2gg) · 5:57
+- [How 3D Printing is Faster than Injection Molding](https://youtu.be/GlCNrwAsx1k) · 5:41
+- [How to Lower Your Mass Production 3D Printing Costs](https://youtu.be/5GnzmeDFNGk) · 4:55
+- [How 3D Printing Reduces Carbon Footprint | Sustainable Manufacturing](https://youtu.be/OzYn0IXyxas) · 7:09
+- [Reacting to the LTT Screwdriver: Making Products](https://youtu.be/F9k8MFvd-5g) · 21:26
+- [How To Get Your Spare Parts with Mass Production 3D Printing](https://youtu.be/CQrN3RLF1gY) · 8:16
+- [Bakers Street's Giant Etsy Print on Demand Store | Real 3D Printed Products](https://youtu.be/pJF44dCsNlU) · 4:37
+- [Superpowers of Mass Production 3D Printing](https://youtu.be/nRfx5Z8DkKQ) · 5:35
+- [Best Design Tips for 3D Printing Production](https://youtu.be/NaQ_Sa1BaqU) · 6:31
+- [CAD vs Slicer. What to rely on when mass producing a part with 3D Printing.](https://youtu.be/rszX16LFW3U) · 3:13
+- [3D Print D&D Terrain Without a 3D Printer](https://youtu.be/yHXhnDBTcao) · 2:22
+- [Can 3D Printing Solve America's Labor Crisis?](https://youtu.be/Xb-NOpQNok0) · 6:28
+- [Why We Turn Down Clients](https://youtu.be/aoUGs_k_Oq8) · 7:14
+- [Things to Consider When Using PLA For Mass Production 3D Printing](https://youtu.be/GRlX27WgySQ) · 5:00
+- [Real 3D Printed Products: Wacky Bobbers](https://youtu.be/cbxD8Oz9L8Q) · 5:58
+- [3D Printing Will Change E-commerce Forever](https://youtu.be/JbVi9Jucv88) · 5:04
+- [What is a Digital Warehouse? How 3D Printing Transforms Inventory Management](https://youtu.be/2UX7X_5dfvQ) · 3:50
+- [Reduce Your Tooling Costs with Mass Production 3D Printing](https://youtu.be/u52ypRRQV3c) · 4:02
+- [Turn Trending Moments into Etsy Profits with 3D Print On-Demand](https://youtu.be/RFU886HqXt8) · 4:05
+- [Avoid Last-Minute Christmas Chaos with Mass Production 3D Printing](https://youtu.be/3F1abwlw12U) · 3:01
+- [What is the Difference Between 3D Printing and Additive Manufacturing?](https://youtu.be/nRoXA8CM9XE) · 2:31
+- [We are Launching a 3D Printing API](https://youtu.be/2JdSw0hxvs4) · 8:01
+- [Cut Costs & Reduce Waste: The 3D Printing Solution for Toy Manufacturing](https://youtu.be/s-S4AFi2HX8) · 7:26
+- [Mass Producing Custom Electronics Enclosures With 3D Printing Farms](https://youtu.be/MiCRp2uV1MM) · 7:46
+- [The Main Reason 3D Printing will Replace Injection Molding](https://youtu.be/2TS2sv22Bl4) · 3:43
+- [What Is Additive Manufacturing?](https://youtu.be/ZzXT33dp6FE) · 4:05
+- [Minimize Risks in Mass Production 3D Printing](https://youtu.be/6pO9gcTnSb0) · 3:46
+- [Slant 3D Mass Production 3D Printing  Onboarding Process](https://youtu.be/fcaFITl27t4) · 7:35
+- [$1 Million 3D Printed Pistol Grips](https://youtu.be/uoTmrXe-m6c) · 2:57
+- [Some Notes on NDAs & Trust in Manufacturing](https://youtu.be/A4IEE2dWWMI) · 4:45
+- [Avoid These Common Mistakes for a Better Manufacturing Partnership](https://youtu.be/EWFushoVoc4) · 6:33
+- [Why FDM Printer Farms For Mass Production](https://youtu.be/3WyRaZF5Dig) · 8:18
+- [Manufacturers are Your BIGGEST Investors](https://youtu.be/-v76W_AMKjE) · 3:33
+- [What are the Most Common Materials Used in 3D Printing?](https://youtu.be/ELnO2c1nF8U) · 3:16
+- [Slant 3D: Our Services](https://youtu.be/a_I98wqlpsU) · 1:06
+- [How Does Slant 3D Keep Products Consistent?](https://youtu.be/wuoF0xLxZcM) · 4:25
+- [How Does Slant 3D Ensure Part Quality?](https://youtu.be/qD0vnoo5kh0) · 2:16
+- [Mass Production 3D Printing - Production Manufacuting without the Molds](https://youtu.be/45_k5IJg7Oo) · 57
+- [Does Slant3D Do Mass Production Metal 3D Printing?](https://youtu.be/AM3wRfSvtLs) · 7:20
+- [Step by Step: How to Integrate Your Etsy Store with Slant 3D](https://youtu.be/fSqufB0cUQw) · 7:40
+- [How 3D Printing Can Use the Same Material but Create Different Properties.](https://youtu.be/pZLxi9OaFLg) · 2:32
+- [3d Printing is More Environmentally Friendly than Injection Molding](https://youtu.be/4JSU7tJsRXo) · 4:27
+- [Are You Having Trouble Finding Spare Parts?](https://youtu.be/kUS0YDPkVAA) · 2:32
+- [Why is 3D Printing So Much Cheaper Than Injection Molding?](https://youtu.be/Hg0YVPPnf_0) · 2:30
+- [Is 3D Printing Worse Than Injection Molding? Not At All](https://youtu.be/ylqsMbUyYs4) · 2:34
+
+## Slant 3D Printing Podcast (217)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ87KZTsarZHxjUwqG0mzKUk
+
+- [AI 3D Models are Getting SUPER Cheap | 3D Printing Thousands of Parts Per Day | Slant Podast 185](https://youtu.be/sNILlMuEMt8) · 44:32
+- [Bambu Didn't Do Anything | Warren Buffet | How Fast Does a Company Need to Grow | Slant Podcast #184](https://youtu.be/YT6E2a5umbY) · 56:00
+- [Bambu Lab P3C | Black Friday | The Founder Paradox | Slant Podcast Ep. 183](https://youtu.be/2Sme59AeC5U) · 46:43
+- [NA](https://youtu.be/FPgWojcMTeI) · NA
+- [Affiliate Partners](https://youtu.be/9ZIl9ZIHgpc) · 39
+- [Bambu Circle | AI Built a 3D Printing Business in a Weekend | Ep  182](https://youtu.be/I1i07whXw9k) · 56:04
+- [The harsh reality of manufacturing products at scale](https://youtu.be/gmiADmQWnHs) · 31
+- [$15M 3D Printing Facility | Bambu for Clicks | Nikon & Army | Ep. 181](https://youtu.be/654Q8w4CMZE) · 38:39
+- [Why Premium Brands Want Costco Customers](https://youtu.be/LtRQkk6JLm0) · 32
+- [Accept the File, Own the Result](https://youtu.be/ZoPQrcfGzLk) · 31
+- [The Hidden Risks of the Toy Business](https://youtu.be/eOqcBqoAIZ8) · 33
+- [Creator Principles vs Sponsorships](https://youtu.be/d7wlzlYa7Hs) · 32
+- [Why Thicker Filament Helps TPU](https://youtu.be/Loy8kjoqbVs) · 34
+- [Who Funds 3D Printing Creators](https://youtu.be/iRVwTN2NLX0) · 38
+- [Sell the Outcome](https://youtu.be/nT9vhlrwPM0) · 44
+- [Consumer Electronics](https://youtu.be/x8nW3eERaJk) · 42
+- [Multicolor vs Product Value](https://youtu.be/sS6gdiKLhKA) · 58
+- [The Cost of More Options](https://youtu.be/9Y9ijOQBDDk) · 45
+- [One Clogged Nozzle](https://youtu.be/n_Rk32kO9eY) · 35
+- [The $23 Glue Gun](https://youtu.be/vX2coQbnnjY) · 43
+- [H3C Reaction | We Paid $10K to Portals Designers | MultiColor Doesn't Work | Slant 3D Podcast Ep.180](https://youtu.be/vkPNTEQhTz8) · 49:21
+- [Vertical Integration is Stoopid | Bambu H3C | Slant 3D Podcast Ep: 179](https://youtu.be/qKPc4PHGXPY) · 41:13
+- [AI Made a Free Clone of Fusion | 1 Million 3D Printed Parts | Ep. 178](https://youtu.be/EffPB8N9Mj0) · 45:14
+- [Formlabs' $700 Resin Printer | 15,000 Machine Chinese Print Farms | Slant 3D Podcast Ep. 177](https://youtu.be/C1Dewgx3BPU) · 50:19
+- [Excellence is not Hard | Bambu Wins Lawsuit | Slant 3D Podcast Ep. 176](https://youtu.be/NvFNqueWDSk) · 36:55
+- [Flying Wings and AI Is Replacing the Software We Use | Slant 3D Podcast Ep. 175](https://youtu.be/3cjnyL0_fMI) · 59:36
+- [Bambu Lab Is Leaving 3D Printing? | AI Management | Slant 3D Podcast Ep. 174](https://youtu.be/g8tBM83Ml24) · 53:13
+- [Manufacturing Is 5 Years Behind | AI CAD Is Getting Real | Slant 3D Podcast Ep. 173](https://youtu.be/9YjYcNXRS30) · 1:00:52
+- [Elon Said I'm Wrong | Print Software Sucks | Interview with 3D Print Stop | Slant 3D Podcast Ep. 172](https://youtu.be/eABVqXxEMlQ) · 1:42:17
+- [Simplicity Requires Killing Your Ego | AI, 3D Printing Growth | Slant 3D Podcast 171](https://youtu.be/hv83hyGrG18) · 1:00:09
+- [AI 3D Models Are About to Get Good | Bambu UV Printers | Slant 3D Podcast Ep. 170](https://youtu.be/9Ig8pCYZuQs) · 49:43
+- [Making a Full-Time Income on Portals | Luke Edwin Interview | Slant 3D Podcast Ep. 169](https://youtu.be/hjOy_v8d9BQ) · 1:52:09
+- [OilStick Can't Stay in Stock | Interview with a 3D Printing Retail Store | Slant 3D Podcast 168](https://youtu.be/FrHKtC6wK0E) · 50:48
+- [LEGO vs Injection Molding | 3D Systems CEO Steps Down | AI CAD Advances | Slant 3D Podcast 167](https://youtu.be/v0g0VyVdfGI) · 33:53
+- [Bambu For Clicks | Meshy Undervalued at 1.5 Billion | Carbon Fiber in Portals | Slant 3D Podcast 166](https://youtu.be/Eken0Tw6PQQ) · 34:18
+- [INDX Leaked | Does Spool Recycling Work? | Interview with Womp | Slant Podcast Ep. 165](https://youtu.be/Yc3sJO6uKjg) · 1:11:57
+- [Vibe Coded TinkerCAD | Adidas Flubbed 3D Printed Shoes | 20% Price Cut | Slant Podcast Ep. 164](https://youtu.be/Zung_-1QS5w) · 33:57
+- [What Would It Take to Build a 3D Printer Fully in the USA | Slant Podcast Ep 163](https://youtu.be/qNSk1rNlniA) · 43:37
+- [3D Prints without Supports | Customer Service Isn’t a Cost | Slant Podcast Ep. 162](https://youtu.be/GXRoIB1BNXs) · 49:53
+- [First 3D Print Sale in 7 Days | China Export Ban | Manufacturing Boom | Slant 3D Podcast Ep 161](https://youtu.be/IFuykMlUYNk) · 48:05
+- [3D Printing Will Replace Injection Molding | Interview with InventWithMe | Slant3D Podcast Ep 160](https://youtu.be/6brR9qTiwsc) · 1:37:33
+- [Teleport Gets More Colors | 3D Printed Humanoids and Datacenters | Slant 3D Podcast 159](https://youtu.be/l8ElaiQgAp0) · 26:28
+- [Selling Your 3D Printing Business | Slant3D + ToolTrace.ai | Jury Duty  | Slant 3D Podcast Ep 158](https://youtu.be/JQ9XlY02FtY) · 1:16:58
+- [We Will Replace Bambu...Advertising Dollars | Dealing with CopyCats | Slant 3D Podcast Ep 157](https://youtu.be/wFzF6Jn5A64) · 50:27
+- [3D Printed Rockets | SendCutSend Raises $110M | Slant 3D Podcast Ep 156](https://youtu.be/bPoZ204QrIA) · 41:06
+- [DELETE ME](https://youtu.be/qZiB55D7IuM) · 41:02
+- [BambuLab Went Too Far | Peopoly Giga | Slant 3D Printer? | Slant 3D Podcast Ep 155](https://youtu.be/UO4CplEhdaE) · 43:04
+- [Portals Pay’s $2K to Designers | Biggest Mistakes | 3D Printing News | Podcast Ep 154](https://youtu.be/e6ZFwmuACAg) · 51:00
+- [Talking BumpMesh and Youtube with CNC Kitchen | 3D Printing News |  Slant 3D Podcast Ep 153](https://youtu.be/2tgZWCoPZOw) · 1:22:12
+- [We Built a Parts Platform for Robot AI Companies | Print Farms Are Dead | Slant 3D Podcast Ep 151](https://youtu.be/M5RPQFsS1Js) · 42:56
+- [NanoDimension Becomes Markforged? | Bambu in Title for Clicks | Shipping Oilsticks | Ep 150](https://youtu.be/JRDS2CrqOZI) · 37:06
+- [X1 Is Dead | AI 3D Models Are Rising | Patents Don’t Matter | Slant 3D Podcast Ep 149](https://youtu.be/Ju9YqTfexSI) · 39:02
+- [OilStick 3D Printer Lube | $13 PCTG Progress Tangled Tuff | Slant 3D Podcast Ep 148](https://youtu.be/oDlEFrOx2Jc) · 46:52
+- [Are 2KG Spools Better? | 3D Printing $110 Billion |  Slant 3D Podcast 147](https://youtu.be/m0IwEejOz4I) · 44:30
+- [Apple Might 3D Print the iPhone | Is Teleport Too Early? | Slant 3D Podcast 146](https://youtu.be/HULuyEVVVP0) · 52:13
+- [A Few Terrible US Manufacturing Stories! (Also Labubu is Suing Bambu) | Slant 3D Podcast 145](https://youtu.be/kxLVFTNPHPk) · 40:57
+- [What is Slant 3D's Evil Masterplan? | 10K Print Farms Becoming Common  | Slant 3D Podcast 144](https://youtu.be/qA40bnZD1g8) · 51:28
+- [Toy of the Year is 3D Printed | Lululemon Added 3D Printed Items to Stores | Slant 3D Podcast 143](https://youtu.be/J8SdnHrjyIM) · 26:05
+- [Streaming as we go](https://youtu.be/lSrca6tvnD0) · 54:07
+- [AI 3D Modeling is Really Good! But robots no work | Slant 3D Podcast 142](https://youtu.be/sK6dxSQBAU0) · 48:27
+- [Royalties for 3D Printed Products | $13 PCTG aka TUFF Filament | Slant 3D Podcast 141](https://youtu.be/6fdfwGulpfM) · 54:59
+- [Protecting Files and Dropping PCTG Costs (TUFF)](https://youtu.be/hbdQlphVOpw) · 46:06
+- [Protecting Files and Dropping Filament cost](https://youtu.be/morJaSg4gfI) · 46:56
+- [5 Million Printers Shipped Last Year! | We Are Making PCTG | Slant 3D Podcast 140](https://youtu.be/PCwRMYFdsZE) · 39:25
+- [Slant 3D Saturday Q&A](https://youtu.be/S2iX0-z-LCc) · 2:12:58
+- [Slant 3D is Answering Questions](https://youtu.be/OwQGQk9-E_g) · 53:35
+- [We dropped 100 Free Cookie Cutter Files in Teleport | 3D Printing Pew Bill Explained |Podcast Ep 139](https://youtu.be/CotLZE7-ca8) · 42:00
+- [Slant 3D Live: Eliminating Tariffs on International Orders](https://youtu.be/vP9XNYlk-70) · 1:03:36
+- [These Industrial 3D Printed Mixers are Impossible  | How To Do Sales | Slant 3D Podcast Ep 138](https://youtu.be/422Tlfy5520) · 47:42
+- [Slant 3D Lunch and Talk: The First Two Years of Business and Custom Enclosures](https://youtu.be/0fW_ebNC7U4) · 1:04:40
+- [Is $5 filament possible? No More printing in the Pentagon? | Live Podcast & Q&A](https://youtu.be/MUz3YQDqv50) · 1:33:55
+- [Slant 3D Live Podcast & Q&A](https://youtu.be/yIaH1w7HaRI) · 55:33
+- [Slant 3D 2025 Report Card | What’s Next in 2026 | Slant 3D Podcast Ep 137](https://youtu.be/sWsb3V3y2aU) · 34:23
+- [Slant 3D New Years Live Podcast Recording](https://youtu.be/s1ten8Wu5uM) · 1:06:53
+- [Slant 3D Live Q&A](https://youtu.be/UaSFVvoshr4) · 1:08:24
+- [A Brief Look at 2025 | Slant 3D Podcast Ep 136](https://youtu.be/ZLompiopmBI) · 13:38
+- [Slant 3D Sunday Q&A](https://youtu.be/u2gJhcWYwJI) · 1:20:42
+- [$300K Per Month 3D Printing Business | Interview with STLFlix Founder | Podcast Ep 135](https://youtu.be/b85kIuNkgk4) · 2:05:43
+- [Slant 3D Sunday Q&A](https://youtu.be/AmsM5pwq1kI) · 1:08:50
+- [Unboxing 3D Printed Etsy Products | Interview with Mitch Debora CEO of Mosaic | Podcast Ep 134](https://youtu.be/YHDcBUwsGuU) · 1:43:52
+- [Does Campbells 3D Print Chicken? E3D High Flow Nozzle | Pawel Slusarczyk | Podcast Ep 133](https://youtu.be/e-yIth7XZgc) · 1:39:46
+- [Gyraline: 3D Printed Part Beats a $100K Tool | Massive 3D Printing Changes | Podcast Ep 132](https://youtu.be/lSCcJ2oTZZY) · 1:10:32
+- [Slant3D Thursday Live Stream + Your Questions Live](https://youtu.be/bgaxjN1b1mE) · 54:59
+- [INDX vs Vortek | 3D Printed Apple Watch | Zach Hartley Interview | Podcast Ep 131](https://youtu.be/WE7ayz_FmZo) · 1:10:07
+- [3D Printing API | Lots of News and No News | Shopnation Redux | Your Questions | Podcast Ep 130](https://youtu.be/llK_ck71iy0) · 1:46:34
+- [This 3D Printing Company Sold for $100 Million | Interviewing a Yamaha Engineer | Podcast Ep 129](https://youtu.be/jmRLRmpUuTc) · 1:53:13
+- [3D Prints in Target | There's So Much to Create | 3D Printed Shoes | Podcast Ep 128](https://youtu.be/WRBxra7-rUI) · 44:00
+- [Why Portals Will Fail | Internships at Slant 3D | Phillips Lamp Factory | 3D Print Podcast Ep 127](https://youtu.be/h53UDSZvBuQ) · 53:32
+- [Bambu Lab P2S | Teleport & Portals Got WAY Better | Productive Creativity | 3D Print Podcast Ep 126](https://youtu.be/bv3srstvuEQ) · 42:24
+- [AI... Also $1,000 to Students | 3D Printing Podcast Ep 125](https://youtu.be/a9jZh2cXbRk) · 1:00:50
+- [3D Printed Sneakers | 3D Printed Rocket | Why Do Ads Suck? | 3D Printing Podcast Ep 124](https://youtu.be/UbIdvfGDG-E) · 48:07
+- [Designers Are Undervalued. | Portals Got a Lot Better | Tangled Scale Up | Podcast Ep 123](https://youtu.be/HOtNgp3T4Xs) · 35:41
+- [Desktop Metal Back! | Marketing Your 3D Printing Business | 3D Printing Podcast Ep 122](https://youtu.be/W5SY1jSN46I) · 39:11
+- [Slant 3D Podcast Live! Apple Printed the iPhone air! And more nano dimension drama](https://youtu.be/IdMJ0cCqsgc) · 1:00:35
+- [Talking Portals | New Tangled Material? | Bambu Lab Fires Back | 3D Printing News | Podcast Ep 121](https://youtu.be/0P05u0w3VHE) · 45:11
+- [NA](https://youtu.be/uB_3LGt4hc8) · NA
+- [Bambu Lab H2S & Vortek Hotend | Turn On Your Etsy Ads | 3D Printing News | Podcast Ep 120](https://youtu.be/py1Se0IanVQ) · 32:54
+- [Sued for Pirated 3DPrint? | We're Selling PETG | Portals Release | 3D Printing News | Podcast Ep 119](https://youtu.be/envkPbYLO5E) · 52:04
+- [It's Almost Here | Tangled's Back | Bambu Lab H2D Pro | 3D Systems Financials | Podcast Ep 118](https://youtu.be/dJWC7seCmEQ) · 49:46
+- [Desktop Metal Bankruptcy | Bambu Lab Crowdfunding | Printed Molds | Pellet Printers | Podcast Ep 117](https://youtu.be/EHrkeZ1eodU) · 1:03:40
+- [PLA is Dumb | Our Secret Project | 3D Printing News | Podcast Ep 116](https://youtu.be/jwBykSuNfEw) · 53:33
+- [Why Variation is Bad | Multipurpose Machines are a Bad Sign | 3D Printing News | Podcast Ep 115](https://youtu.be/6uQx1NHVi5w) · 57:23
+- [Did Prusa Declare War on Bambu Lab? | Tangled Subscriptions | Prioritizing Projects | Podcast Ep 114](https://youtu.be/71x1nlEsfKk) · 1:06:07
+- [Largest Kickstarter Ever | How to Deal with Competition | Bambu Lab Farm Manager | Podcast Ep. 113](https://youtu.be/AROD5OXCuF0) · 37:25
+- [Our Quarterly Shareholder Letter | Tangled catching up |  3D Printing Retail Shops | Podcast Ep. 112](https://youtu.be/zAdF7SiFsBs) · 56:08
+- [Nike 3D Printed a Sports Bra | Koobz 3D Printed Footwear | 3D Printing News | Podcast Ep. 111](https://youtu.be/NWCMQp_pgtk) · 1:03:07
+- [Should We Replace Etsy? | Limiting Tangled Orders | Rocket Engines | 3D Printing News Ep 110](https://youtu.be/F_PuaNIvAkU) · 28:58
+- [3D Printed Submarines, Supercars, & Server Farms | NDAs Are a Red Flag | Podcast Ep 109](https://youtu.be/7h026n0uzDU) · 1:15:39
+- [3D Printing a Human Ear | We Solved a Giant Problem with Extrusion | Podcast Ep 108](https://youtu.be/D7WBH9nDJuY) · 1:10:06
+- [What I Learned at Buc-ee's | A Cool Filament | BCN3D Shutting Down | Podcast Ep 107](https://youtu.be/Q3KPTmWJUxk) · 35:12
+- [Teleport Version 2 | Catching Up on Questions | 3D Printing News | Podcast Ep. 106](https://youtu.be/dIQN11iqphw) · 44:25
+- [Slant 3D Company Culture | Podcast Ep. 105](https://youtu.be/pw002X6wzGU) · 1:00:11
+- [3D Printed Flying Cars & Failing Companies | 1908 Was a Great Year | 3D Printing News | Podcast 104](https://youtu.be/_Od94-c4rvc) · 38:28
+- [That Slate Pickup is Dumb | Everything is Our Fault | Podcast Ep 103](https://youtu.be/k-OMJnIkrnc) · 38:12
+- [3D Printed Starbucks | Why Hardware is Hard | 3D Printing News | Slant 3D Printing Podcast Ep 102](https://youtu.be/vVDYytF2qqg) · 1:00:39
+- [350 Million 3D Printing Company? | Who Can Work at Slant 3D | 3D Printing News | Podcast Ep 101](https://youtu.be/fvkuu3ZqBcg) · 58:13
+- [It’s Our 100th Podcast | Everything Will Go Wrong | 3D Printing News | Podcast Ep 100](https://youtu.be/RriWZzQAWJ8) · 45:13
+- [Would you Start a 3D printing Business for $1,000 | Taxes for 3D Print Businesses | Podcast Ep 99](https://youtu.be/YAByJWoNTy8) · 1:03:01
+- [Bambu Lab H2D | Nano Dimension & Desktop Metal | Formlabs vs Injection Molding | Podcast Ep 98](https://youtu.be/aY4Y8NSLFVI) · 35:38
+- [Doing more with $10 Filament | Boise Startup Culture | 3D Printing News | Podcast Ep 97](https://youtu.be/TqmLkCQ8g_0) · 1:12:37
+- [Selling 3D Prints in Stores | Ex-Google CEO's Buy 3D Printing | 3D Printing News | Podcast Ep. 96](https://youtu.be/qhF3RgAB0n8) · 1:07:58
+- [AutoDesk Job Cuts | 3D Scan to CAD File | Starting a 3D Print Business| Podcast Ep. 95](https://youtu.be/wx-l8pHAGC4) · 53:44
+- [Making 1.6 Million 3D Printers | Bambu Lab Memberships | EasyPrint | 3D Printing Podcast Ep. 94](https://youtu.be/iayKnNF36lY) · 34:30
+- [ICON Raises 56 Million | Scaling Up Tangled | 3D Printing News | Podcast Ep.93](https://youtu.be/-iZV0i78P-w) · 47:07
+- [How do we pick product features | Regulating Stolen Models | Thingiverse & AI | Podcast Ep. 92](https://youtu.be/oL9Ies82FwA) · 43:54
+- [I've Been Kicked By a Horse | Lawyers Suing Clients | Stratasys Raises $120M | Slant Podcast Ep. 91](https://youtu.be/2Rj5Yj2inmM) · 1:16:35
+- [No Bambu Lab in this video | Trump and Additive | Is 3D Printing Investable? | Podcast Ep. 90](https://youtu.be/An_of-5yZjY) · 30:54
+- [Thoughts on Bambu Labs | What to Build in 3D Printing | Tangled Subscriptions | Podcast Ep. 89](https://youtu.be/K0JrTLJgQwk) · 41:18
+- [The CostCo Business Model | Shipstation Fees | $10 Filament | 3D Print News | Podcast Ep. 88](https://youtu.be/GBGyAcCgOcQ) · 40:27
+- [Use Our Videos | Teleport 3rd Party Parts | Icon Layoffs | 3D Print News | Podcast Ep. 87](https://youtu.be/TkEyIHchC50) · 43:41
+- [Real 3D Printed Products on Teleport | 2024 Recap | If I Didn't Run a Print Farm | Podcast Ep. 86](https://youtu.be/EoiZCkDAbec) · 34:51
+- [The Race to the Bottom | Teleport Signups are OPEN | AI Text to 3D Model | Podcast Ep. 85](https://youtu.be/foQ6EBuMzDk) · 34:11
+- [Raising a Series A | Hey Shapeways, Call Us | Tangled Memberships | 3D Print News | Podcast Ep. 84](https://youtu.be/lMtTU3vTf20) · 27:04
+- [Dbrand Has a Great Business Model | Carbon 3D Goes Public | 3D Printing News | Podcast Ep. 83](https://youtu.be/q956KKU9r0E) · 30:44
+- [Nexa3D Absent | What Business Would I Make | Teleport 3D POD App | 3D Printing News | Podcast Ep. 82](https://youtu.be/RhSHZP_V0b4) · 31:03
+- [AI 3D Model by US and HP | Prusa Core One | We Screw Up | 3D Printing News | Podcast Ep. 81](https://youtu.be/G8XNssgv-nQ) · 33:29
+- [Slant 3D Live Podcast Nov. 17](https://youtu.be/rTrz2mvFLO0) · 1:08:25
+- [Caracoal Going to Metal | 3D Printing Plugin for Etsy and Shopify | Live Podcast Ep. 80](https://youtu.be/Dibj2bUww8k) · 1:31:31
+- [Bring Back 3d Printed Prosthetics? | 3D Printed Lamps at the Grammys | Aerospace 3D Printing News](https://youtu.be/7x7TrjPMGO0) · 37:53
+- [What Additive Needs to Grow | Bambu Lab Sets Record | Metal 3D Printing News](https://youtu.be/I-jEfxyNsQs) · 40:11
+- [Metal 3D Printing Is Stupid! l Getting What Are Good 3D Printed Products? | 3D Printing News](https://youtu.be/_Sbm1RFlH2Y) · 29:28
+- [We'll Buy Your Etsy Product l Getting Your First Sale on Etsy | 3D Printing News | Meta 3D Data](https://youtu.be/tKB3yNfs40o) · 23:03
+- [Markforged Been Bought l Getting Etsy Stores Ready For Christmas | 3D Printing News](https://youtu.be/mLiHm9-73mQ) · 30:01
+- [How to Price Your 3D Printed Products | New Materials in Plugins | Markforged | 3D Printing News](https://youtu.be/bp8tKt5kiXc) · 33:44
+- [Gabe Loves Airships | Pausing Tangled Filament | PETG Added to API | 3D Printing News](https://youtu.be/i3VtoRC_pe4) · 41:53
+- [Why We Advertise Our Competitors | We will pay you $10 | Walmart 3D Printing | 3D Printing News](https://youtu.be/pGWpfe1HZe4) · 59:53
+- [We Need More Competition | Company Updates | 3D Printing News](https://youtu.be/lHfpVLqe1FU) · 27:57
+- [How Large Can The 3D Printing Industry Be | Shopify FAQs | 3D Printing News](https://youtu.be/cfVIEZATm5o) · 47:48
+- [How to Structure Your Day | Tangled Membership | Shopify 3D printing plugin??  |  3D Printing News](https://youtu.be/ZQTHhzm5aHE) · 40:09
+- [3D Modelers Are Important | Stratasys Sues Bambu | Kathy Woods on 3D Printing | 3D Printing News](https://youtu.be/OFWgVLn5QfI) · 45:06
+- [Things to Build on a 3D Printing API | Spooless and Next Color | Shopify Plugin | 3D Printing News](https://youtu.be/OZiGnTf-Wq0) · 39:07
+- [Can We Replace Shapeways | How to Fund a Startup | Testing Lab | 3D Printing News](https://youtu.be/VMMl-ZhwRZ8) · 38:48
+- [We Need Your Opinion | Gray Filament Release | 100k Subs | 3D Printing News](https://youtu.be/ZeRlsk6rfb4) · 34:23
+- [How We "Scammed" another YouTuber | Tangled Filament Updates | API Improvements | 3D Printing News](https://youtu.be/YTTKwqiDBvY) · 33:41
+- [NanoDimension Buys Desktop Metal | Working on July 5th | 3D Printing API Update |  3D Printing News](https://youtu.be/5KJrSQmI1lU) · 25:48
+- [Cheap Breeds Quality | PETG, Spooless, and Gray | Shopify Plugin Beta | 3D Printing News](https://youtu.be/L6brkZAVogM) · 40:19
+- [Shop Nation Interview | Print with Moon Rocks | We're Going Spooless | 3D Printing News](https://youtu.be/yuCfKXjH86o) · 1:20:58
+- [We Made Orange Filament | How to Build an MVP | Tangled Memberships | 3D Printing News](https://youtu.be/Wias1eVys7g) · 37:55
+- [Wild Customer Support | Etsy Plugin New Features | Experimenting with Content | 3D Printing News](https://youtu.be/A_qWXAtv-Z8) · 29:29
+- [Most 3D Printing Services Die | Tangled Filament Updates | Tangled Testing Videos | 3D Printing News](https://youtu.be/8egkncxcO0E) · 39:58
+- [3D Printing Industry News | We're Cancelling Tangled Filament Subscriptions | No Pain, No Gain](https://youtu.be/SY1RQN56WfY) · 20:08
+- [3D Printing News | Beef with Scott Galloway | 10kg Spools? | Tensile Tester is Here](https://youtu.be/yLiKZ9FzN68) · 26:30
+- [3D Printing News | The Story of the Apple Keyboard | Why Etsy Catalog is Important | Tangled Updates](https://youtu.be/x2x4knewhu8) · 28:22
+- [How-to Grow Your Etsy Store | Your Grandma Was Right | Getting to $15 Filament | Etsy Corduroy](https://youtu.be/_AaCxOBNNt8) · 39:54
+- [Food-Safe 3D Printing | State of the Industry 2024 | 3D Printers in Ukraine | 3D Printing Podcast](https://youtu.be/LAGc4GKDeoU) · 38:23
+- [Boston Dynamics New Robot | Formlabs Form 4 | Relativity Space Air Force Deal | Markforged Lawsuit](https://youtu.be/4IUonweOJVk) · 37:15
+- [How to Ask Good Questions | Filamentive PLA Recycling | Austin Farm Open House | 3D Printing Podcast](https://youtu.be/49qxSoQjzWY) · 34:44
+- [Misconceptions About Timelines | Wohlers Report 2024 | Fathom Merger | 3D Printing Podcast](https://youtu.be/hYiRoZgLKVI) · 31:05
+- [This Filament Costs $1000 | We Released An API | FormLabs Texture Engine | Desktop Metal Financials](https://youtu.be/9T_GGIT9PKo) · 31:08
+- [Worst Client We Ever Had | Etsy v3 Comments | Filament Almost Fixed | 3D Printing News](https://youtu.be/z906iNp1Z7Q) · 48:40
+- [The Problems with "Hustle Culture" | Figure Humanoid Robot | Busy Week in 3D Printing](https://youtu.be/WMgkm0ltKR4) · 19:16
+- [The Dirty Secret with Tesla | Carbon 3D Automates Printing | Massivit Raises $5 Million](https://youtu.be/_3S99P5b9C4) · 34:06
+- [21 Million 3D Printing Models | Paul Powers CEO of Thangs and Physna](https://youtu.be/5SkEJwKSgAw) · 1:50:12
+- [Subscribe to Tangled Testing | Selling STL's Sucks | 3D Printing News](https://youtu.be/IB71pjLYy48) · 38:36
+- [How to Get 70,000 Subs | Stratasys New Investor | First Metal 3D Printer in Space | 3D Printing News](https://youtu.be/rEa98RFcrjA) · 1:17:13
+- [Founders & Goals | 4kg Spool Update | Desktop Metal Layoffs | MIT’s New Printing Process](https://youtu.be/QyzrYV7MQRs) · 26:37
+- [Testing Lab Funded | Tangled 4kg Spools | Robotic Arm Printer | Nexa & Essentium | 3D Printing News](https://youtu.be/1FyhGGhl6F8) · 28:21
+- [3D Printing at CES | Hubs is Back | UV Resistance | Patents & NDA's | 3D Printing News](https://youtu.be/neAnnfjGpSk) · 54:02
+- [3D Printing Industry in 2024 | Manufacturing Filament | Lionel Messi Got a Box](https://youtu.be/NDGIU9J_loI) · 47:42
+- [Louis Vuitton Cobra | Nano Dimension is Back | Velo3D Funding | Testing Lab | 3D Printing News](https://youtu.be/wfP6pXKaSVc) · 22:12
+- [Twas the Podcast Before Christmas | Velo3D | Sandy Munro & Tesla | 3D Printing Podcast](https://youtu.be/wwI1-D2iiOM) · 20:35
+- [Going Spool-less? | Bambu Labs A1 | How to Write a Good Email | Testing Lab Kickstarter](https://youtu.be/PKNjUsr4ZTY) · 37:16
+- [Markforged & Formlabs | Bambu Labs & E3D | Testing Lab Kickstarter](https://youtu.be/js8kTXFgxeM) · 23:30
+- [Responding to Comments | Fixing Filament Production | BigRep SPAC Merger | 3D Printing Podcast](https://youtu.be/v1KfoipdntM) · 48:16
+- [Big Weekend at OpenAI | Slow Growth in 3D Printing | Software Updates | Changes to Tangled PLA](https://youtu.be/Gb6sn35lPeA) · 30:38
+- [This is the Best Time To Be Alive | 3D Printing Podcast](https://youtu.be/1o831Q8k8Ss) · 21:11
+- [Nexa Acquires Essentium | Etsy v2 is Out | 50K Subscribers | Replacing Bad Spools | We're on Twitter](https://youtu.be/fZ59IZ7Wz9w) · 22:55
+- [Let's Talk About Pie | Robots and People | Etsy v2 Launching | Tangled Filament Updates](https://youtu.be/7esKDEUy3tI) · 19:22
+- [We Made The Biggest Branding Mistake | Mosaic Releases Automated Print System | Unscientific Testing](https://youtu.be/1CeSJvdZrYc) · 23:57
+- [China is NOT Cheaper | 3D Printing is NOT Dead | Filament & Software Update](https://youtu.be/SW1mQrwnCNE) · 35:18
+- [Filament Troubles | Testing Lab | AnkerMake | Sculpteo | 3D Printing Podcast](https://youtu.be/LK4GZ_Co4nc) · 34:28
+- [Smile Direct Club Bankruptcy | Stratasys & Desktop Metal Deal | Testing Lab | Tangled Filament](https://youtu.be/LPLwoLx7xQ8) · 31:10
+- [NOT a Bambu Labs A1 Mini Review | 3D Printing Podcast](https://youtu.be/Vo_c738Qrk8) · 23:37
+- [Bambu Labs A1 Mini | Tangled Preorders | Issues With STL Licensing | 3D Printing Podcast](https://youtu.be/UtNTjy3R9B8) · 24:24
+- [Misconceptions About MVP's | Company Updates | Christmas Content Schedule | 3D Printing Podcast](https://youtu.be/s7fnYdYvtyQ) · 18:31
+- [Filament & Software | Stratasys & Desktop Metal Deal | Christmas Preparations | 3D Printing Podcast](https://youtu.be/0pFPiD8JFnk) · 25:14
+- [Filament Batch Coming SOON | Apple & 3D Printing | Bladeless Fan Recap | 3D Printing Podcast](https://youtu.be/rS7KI_ZMWBs) · 20:19
+- [3D Printing Expert Answers Beginner Questions | 3D Printing Podcast](https://youtu.be/-YyvDoIPl9U) · 36:22
+- [Bambu Labs Cloud Glitch | Filament Update | Starting a 2nd Channel? | 3D Printing Podcast](https://youtu.be/0kSB9VHF_cE) · 14:10
+- [Could We Crowdsource Another Extruder? | Raspberry Pi's | 3D Printing Podcast](https://youtu.be/JyePdt0Eqh4) · 18:46
+- [Apple Using 3D Printing | Shopify App Coming | 3D Printing Podcast](https://youtu.be/-IFyJBtpWDg) · 17:14
+- [The Truth About PLA+ | Open-Source Doesn't Work | Stratasys & Nano Dimensions | 3D Printing Podcast](https://youtu.be/S51BpxkIM6Q) · 25:05
+- [3D Printed Ax Recap | App Feedback | 3D Printing Podcast](https://youtu.be/MFZdPQE2G8Y) · 23:45
+- [Software is Very Close | Filament Update | New Content Coming | 3D Printing Podcast](https://youtu.be/UIMYjbmNsws) · 27:06
+- [Filament & Software Update | Apple Vision Pro | Stratasys Buyout | 3D Printing Podcast](https://youtu.be/J-DtAN92Row) · 24:02
+- [Prusa Printables Subscription | Filament Challenges | New Design Series | 3D Printing Podcast](https://youtu.be/8XpMKK9GLqA) · 20:35
+- [Thank You to Our Filament Supporters | Next Steps for Filament | 3D Printing Podcast](https://youtu.be/s0JOjfdEgwE) · 20:14
+- [The Leaky Roof Episode | Filament Details | Answering Comments | 3D Printing Podcast](https://youtu.be/wqL4OPGgMFU) · 30:45
+- [Filament is Almost Ready | Nexa XiP Pro | RAPID Coming Up](https://youtu.be/f2PPISdhs9Q) · 18:32
+- [Worlds 1st 3D Printed Boxing Glove | Medical Grade 3D Printing | 4 Million YouTube Views](https://youtu.be/m9LJfxrodKc) · 30:47
+- [Master Spools Don't Work, Slant 3D Updates](https://youtu.be/uv9pN0Ty3YI) · 19:21
+- [Thoughts on the MK4, Fabbaloo Partnership, Filament Update](https://youtu.be/qXGMN1U4jBs) · 13:22
+- [Slant 3D Filament Update, 3D Printed Molds are Silly, Comments on Layer Lines Video](https://youtu.be/9LZwEYIS0cA) · 13:35
+- ["I have Never Printed a Benchy." Slant 3D Making Filament, Framework and Ford Utilizing 3D Printing](https://youtu.be/NwLIRZAQ2g8) · 10:12
+- [Should We Start Making Filament, 3D Systems' Fined, & Stratasys Buyout Attempt](https://youtu.be/wbOSENFpuz4) · 19:45
+- [Wilson 3D Printed Basketball, 3D Print News, and Why We Don't Share Every Secret](https://youtu.be/epEkkLxPakU) · 19:51
+- [Desktop Metal Layoffs, Prusa XL, and AI Making You More 3D Models.](https://youtu.be/vAs0RmFSv84) · 28:09
+
+## Real 3D Printed Products (50)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ_C7TDRDxNpjpzOMfEdbXzb
+
+- [This 3D Print is Worth $26 MILLION | Haddington Dynamics Dexter Robot Arm](https://youtu.be/pSw7d8slIhI) · 6:07
+- [The Secret Inside Mark Rober’s 3D Printed Nerf Blaster | Design of Compliant Mechanisms](https://youtu.be/O33g62Kwq9s) · 8:19
+- [A Closer Look at Scott Yu-Jan's 3D Printed iPhone Dock | Real 3D Printed Products](https://youtu.be/b1RBo7f0Zb0) · 8:18
+- [Perry Parts are a Masterclass in 3D Printing Design | Real 3D Printed Products](https://youtu.be/Lmr4LKI0Hfc) · 11:28
+- [The 3D Printed Product Urban Outfitters Sold Out 4 Times | Jointlockers](https://youtu.be/PbGnxQifEq0) · 9:01
+- [This Failed Shark Tank Product Could've Saved $750,000 with 3D Printing | Lugbug](https://youtu.be/BTIoITF3P8U) · 8:47
+- [How Teleport Saved This Viral 3D Printing Business](https://youtu.be/KrHY6LNxY8Q) · 6:54
+- [We Solved Simone Giertz's Problem | 3D Printed Folding Hanger](https://youtu.be/GDEMxa4WdRw) · 12:29
+- [Going Full-time with 3D Printed Coffee Accessories | Real 3D Printed Products](https://youtu.be/bWz7eJBvFpc) · 10:30
+- [We Fixed Morley Kert's OneWheel Stand for Mass Production 3D Printing](https://youtu.be/boN1uiaIdVA) · 9:54
+- [How Wooj is Designing Premium Lamps with 3D Printing | Real 3D Printed Products](https://youtu.be/XzcIRxbbICI) · 5:49
+- [Infinite Inventory with 3D Printed Lamps: Uncommon Lamps | Real 3D Printed Products](https://youtu.be/PURB80OolQo) · 4:21
+- [Real 3D Printed Products Using Vase Mode | Bene bFRIENDS | Design For Production 3D Printing](https://youtu.be/tlol_taTNnU) · 2:54
+- [Awesome 3D Printed Lamps - Gantri](https://youtu.be/mO5FyRsFh3A) · 2:50
+- [How 3D Printing Saves Ford MILLIONS at One Factory](https://youtu.be/-zpe5HqNeug) · 8:46
+- [Is This the Perfect 3D Print?](https://youtu.be/JuJEnuLlJgk) · 8:13
+- [Ocado's 3D Printed Robots Are Reshaping Warehousing | Real 3D Printed Products](https://youtu.be/gHJtFfH8B88) · 3:22
+- [Printed Reef's Aquarium Accessories | Real 3D Printed Products](https://youtu.be/tGfErEfxXeA) · 5:12
+- [How 3D Printing Got Stress Nut into Walmart | Real 3D Printed Products](https://youtu.be/G0QAsBj7j5k) · 4:59
+- [How 3D Printing Reinvented the Fishing Reel | Crystal Creek GoReel | Real 3D Printed Products](https://youtu.be/eDgY9_JC7sM) · 5:58
+- [This 3D Printed Product is Saving Lives | MedicMate](https://youtu.be/X1c1Xp45U1E) · 4:33
+- [The Shop Nation Formula: 3D Printing for Products, YouTube for Sales | 3D Printed Woodworking](https://youtu.be/e60zWOicBFk) · 7:17
+- [The Art & Science of Adidas' 3D Printed Shoes | Real 3D Printed Products](https://youtu.be/NnefRfnG9l8) · 10:07
+- [Filament Spools Suck. So We Made a Better One](https://youtu.be/y9EBTua_lss) · 7:38
+- [These 3D Printed Shoes Are Worth $15 MILLION | Real 3D Printed Products](https://youtu.be/VaYoKDKv3No) · 5:30
+- [Real 3D Printed Products: Tons Cycling Stands | Elevating 3D Printed Components](https://youtu.be/9qe-_ClObaw) · 4:33
+- [The Most Profitable 3D Printed Products | 3D Printed Apple Vision Pro Stand](https://youtu.be/AM4AvCb-KKE) · 5:23
+- [We are Mass Producing 3D Printed Foam](https://youtu.be/YIoWGJ5rK78) · 6:06
+- [Masterful Manufacturing of Nerf Mods & Blasters | Out of Darts | Real 3D Printed Products](https://youtu.be/BBtazZdPQvE) · 10:16
+- [This is 800 Products in One | Real 3D Printed Products | Chin Mounts](https://youtu.be/HfFPf5YLobQ) · 8:20
+- [McDonalds Putting 3D Printed Lamps in Stores | Real 3D Printed Products](https://youtu.be/URB_nk12eHo) · 4:30
+- [How-to Design a Product for Kickstarter with Mass Production 3D Printing | Massage Roller Kits](https://youtu.be/u97dyLy_FuE) · 8:22
+- [Can 3D Printing Save the NFL?](https://youtu.be/nmLX3M13ctY) · 13:57
+- [How We Made $11K on Kickstarter | BagClamp | Real 3D Printed Products](https://youtu.be/TEpAQjXNssk) · 6:18
+- [Custom 3D Printed Casts | Real 3D Printed Products | ActivArmor](https://youtu.be/eqwCBV0rydk) · 4:28
+- [Real 3D Printed Products: LittleBots | 10 Original Robotics Products in 2 Years](https://youtu.be/plzcdgsNn4M) · 6:29
+- [3D Printing a 452-Piece Building Kit for Amazon | Snaphouse | Real 3D Printed Products](https://youtu.be/NUdVFoPgNOU) · 5:13
+- [Custom Jigging for Lean Factories | Pella Corporation | Real 3D Printed Products](https://youtu.be/MLjDB0WC_GE) · 5:58
+- [How The Banana Became The Best Product Ever](https://youtu.be/9vWNItdEBrM) · 16:28
+- [Why Did the Military Spend $10k on a Toilet Seat? | Real 3D Printed Products](https://youtu.be/esmf3iOvtGo) · 7:33
+- [Bakers Street's Giant Etsy Print on Demand Store | Real 3D Printed Products](https://youtu.be/pJF44dCsNlU) · 4:37
+- [What is Angled.io? Free and Unlimited Manufacturing](https://youtu.be/6tFtMuMy6oE) · 5:12
+- [Design for Mass Production 3D Printing: Spool Holder Exploration](https://youtu.be/YMk7EfbemGY) · 35:34
+- [We Made a 3D Printed Squirt Gun and Put it on Kickstarter. Here's What Happened](https://youtu.be/mXkGvX3PdQg) · 5:00
+- [Real 3D Printed Products: Wacky Bobbers](https://youtu.be/cbxD8Oz9L8Q) · 5:58
+- [3D Printing A Rocket | Relativity Space And How to Turn Thousands of Parts in a Couple Days](https://youtu.be/JjRqbu54r6Y) · 6:36
+- [We Made the COOLEST Play Button to Celebrate 10K Subscribers](https://youtu.be/H2QR2IDrf6E) · 2:23
+- [This Bowl Holds Your Nuts but Hides the Shells](https://youtu.be/rgV_mtfRLB0) · 3:22
+- [Is This Robot Going to Takeover Our 3D Print Farm?](https://youtu.be/GeFzJ7teFjk) · 1:30
+- [Meta 3D Printing VR Goggles for the Metaverse? Can We Use More Buzzwords?](https://youtu.be/3uV9lyeRvnY) · 5:44
+
+## Slant 3D Shorts (431)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ-iMiPAP5dK4nncE48J7Van
+
+- [NA](https://youtu.be/awcjoqryMkg) · NA
+- [NA](https://youtu.be/q5_8Sq-LLhk) · NA
+- [He Started a Golf Simulator Business Because AI Said To](https://youtu.be/DPQrNM2vcy0) · 34
+- [Why Cheap 3D Printers Are a Brutal Business](https://youtu.be/l9BtyXgqj_w) · 38
+- [Why This Business Owner Is Cutting Headcount With AI](https://youtu.be/aVU9JebIVRo) · 38
+- [Bambu Circle Isn't a 3D Printing Franchise](https://youtu.be/4Hvcsh1hiKM) · 56
+- [Why Companies Pay Extra for a Prebuilt Print Farm](https://youtu.be/8kgfelJXGNE) · 50
+- [AI Let Me Publish 10 Shorts in One Morning](https://youtu.be/drCMKZ95dGI) · 35
+- [Claude Fixed This 3D Model's Broken Feature](https://youtu.be/-KKaalvtKz4) · 38
+- [Why I'd Pay 10 Times More for AI](https://youtu.be/ZsdEvxZ5Zu0) · 33
+- [Why AI Means Retraining, Not Just New Software](https://youtu.be/NyK91BtpOV8) · 47
+- [AI Won't Replace Manufacturing Overnight](https://youtu.be/7k1uPtOlEfM) · 36
+- [Your AI Job Is Managing the Agents](https://youtu.be/3AdWPnW6_vQ) · 44
+- [Prusa's Zero Trace Deletes the File After the Print](https://youtu.be/mubgT2AdWUo) · 31
+- [Design Compliant Hinges](https://youtu.be/n0HtjUerfTY) · 38
+- [Perfect Fit, Every Time  3D Printing Tips Part 3](https://youtu.be/fRn-SO0BVEg) · 1:45
+- [Perfect Fit, Every Time  3D Printing Tips Part 2](https://youtu.be/cRr_my5FtL4) · 1:04
+- [Perfect Fit, Every Time  3D Printing Tips Part 1](https://youtu.be/FDdtID8bvsM) · 55
+- [How to Reinforce 3D Printed Holes for Maximum Strength  Part 2](https://youtu.be/R9D3VlgJpX0) · 1:30
+- [How to Reinforce 3D Printed Holes for Maximum Strength  Part 1](https://youtu.be/WWFI8Oal4TI) · 1:11
+- [Stop Printing 3D Cubes Flat on the Bed](https://youtu.be/YXnB-JOTah0) · 1:14
+- [Stop Making Products Nobody Wants | Part 2](https://youtu.be/vsSzGa24mPI) · 1:34
+- [Stop Making Products Nobody Wants | Part 1](https://youtu.be/GB74rcIR2zQ) · 1:45
+- [The Best 3D Printing Business Model  Part 2](https://youtu.be/DCLfoVMJymk) · 2:22
+- [The Best 3D Printing Business Model  Part 1](https://youtu.be/lM6mWxpbY3U) · 1:57
+- [Not Tech Savvy What’s the Best Platform](https://youtu.be/fLgUij4DEYw) · 19
+- [Starting a 3D Printed Cookie Cutter Business](https://youtu.be/ngVWr-uY6k8) · 21
+- [Which Platform Should an E Commerce Professional Use?](https://youtu.be/YxS9JwLRXH8) · 24
+- [Stay at Home Mom What Service Should I Use](https://youtu.be/lL2ATTWZB9I) · 33
+- [Best Way To Start Selling 3D Prints](https://youtu.be/Xa9UbGHZ0x8) · 27
+- [Zero Experience — What Service Should I Use](https://youtu.be/zXr6L3rtrGI) · 16
+- [College Student Wants to Start Printing Designs](https://youtu.be/nFu5N_mxHkE) · 20
+- [As a Content Creator, Which Platform Should You Use?](https://youtu.be/P5HWJK-DFHg) · 18
+- [What Platform Should an Etsy Seller Use](https://youtu.be/06Fzs7NVyDc) · 21
+- [Stop Designing 3D Prints Like Injection Molded Parts](https://youtu.be/o-j41x5qs_w) · 1:46
+- [Build Once, Sell Repeatedly](https://youtu.be/iEKZqDJmUtI) · 17
+- [You’re 3D Printing Cubes Wrong](https://youtu.be/DqMMlKuQxNw) · 1:14
+- [Your Model Can Be a Store](https://youtu.be/DyRlm4L-LvI) · 17
+- [Make It After It Sells](https://youtu.be/t9tIfWKcnCI) · 17
+- [Build Products, Not Inventory](https://youtu.be/mWqGWoHoSuA) · 17
+- [Don’t Buy the Printers Yet](https://youtu.be/JYSRCM5qkNA) · 17
+- [The File Becomes the Factory](https://youtu.be/k1o-tm4xXPI) · 16
+- [Stop Stocking Products](https://youtu.be/MU8PGmGuOP8) · 16
+- [This Is Digital Inventory](https://youtu.be/HeykaKGlJfo) · 16
+- [Sell Without Stock](https://youtu.be/g0GXw67aOmk) · 16
+- [Your CAD File Can Sell](https://youtu.be/G8KxFI68PFA) · 16
+- [Make Products on Demand](https://youtu.be/wjkNQGXL04Y) · 16
+- [No Warehouse Needed](https://youtu.be/TZ0kdj5Osdk) · 18
+- [Sell Physical Products Digitally](https://youtu.be/7b_woJe0bHo) · 18
+- [Launch More Products](https://youtu.be/VOUenQ4Xr70) · 18
+- [This Is Manufacturing Now](https://youtu.be/ryQYqSugeHg) · 18
+- [Product First, Factory Later](https://youtu.be/CJ_MF1EE4gg) · 18
+- [Your Product Starts as a File](https://youtu.be/QbK9Q4lgvJw) · 18
+- [Let the File Do the Work](https://youtu.be/uDWuXtK9Na8) · 18
+- [Your STL Can Ship Itself](https://youtu.be/3mr6NQbbuJo) · 18
+- [Launch Products Without the Overhead](https://youtu.be/pGtt71JZ3SM) · 18
+- [Your Next Product Starts Here](https://youtu.be/20z2wj4ED9g) · 18
+- [Build the Product, Skip the Factory](https://youtu.be/czfuijJ8_Lk) · 18
+- [From CAD to Customer](https://youtu.be/8rMkWymumRI) · 18
+- [This Is What Happens After Upload](https://youtu.be/vT-LHynxqzo) · 18
+- [Your CAD File Can Do More](https://youtu.be/M_H83iKf_34) · 18
+- [Make the File Work for You](https://youtu.be/vPxCIL3tH24) · 18
+- [Start Selling the Moment It’s Ready](https://youtu.be/S6Awl9XcUaA) · 18
+- [One Upload, Real Orders](https://youtu.be/oRTiEO2gMeo) · 21
+- [From Idea to Order](https://youtu.be/4ziqYZ8myxM) · 18
+- [Turn One Model Into a Business](https://youtu.be/wxi-J61mkH0) · 18
+- [Make Products Without Manufacturing Them](https://youtu.be/H2rFtrkWJDA) · 18
+- [You Don’t Need Inventory for This](https://youtu.be/8XRYgt7_b1o) · 18
+- [Start Selling Before You Start Printing](https://youtu.be/dVXXDi6DTbc) · 18
+- [Turn One Model Into a Business](https://youtu.be/OtfuVpPJYrI) · 18
+- [Don’t Build a Print Farm](https://youtu.be/i2irMYmifCc) · 18
+- [Turn One Model Into a Business](https://youtu.be/ZThtGkN6MhA) · 18
+- [Turn Your 3D Models Into Products](https://youtu.be/TDLovk4D4YE) · 18
+- [Stop Printing Your Own Orders](https://youtu.be/2oLCDgyCtAs) · 18
+- [You Sell It. We Print It.](https://youtu.be/32thHXL8hG4) · 17
+- [Turn Your 3D Models Into Products](https://youtu.be/USBxKywK9_Y) · 17
+- [Can This STL Make Money?](https://youtu.be/esEQ019SNCc) · 17
+- [Why Did We Change the OilStick](https://youtu.be/KGfaM-p34PA) · 27
+- [You’re Pricing Your 3D Prints WRONG](https://youtu.be/a59SZA_sAkI) · 2:38
+- [Stop Using Supports for Overhangs](https://youtu.be/sk05HL0RLII) · 1:01
+- [Stop Letting Supports Fail Here](https://youtu.be/UP-GoonYvZk) · 54
+- [Force Solid Areas With This CAD Trick](https://youtu.be/CH0i818wz1o) · 1:13
+- [3D Printed Heads Had It Coming](https://youtu.be/nl9hUlEVeYM) · 25
+- [Fillet Your Edges, Chamfer Your Bottom](https://youtu.be/FW8zmarfo-8) · 41
+- [Custom 3D Printed LEGO](https://youtu.be/3N4-VrLidX4) · 31
+- [Precision Printed Hull Lines](https://youtu.be/7HCY1GX6iTc) · 34
+- [Made to Fit Perfectly, 3D Printed Lids](https://youtu.be/DYnvg47Dn9E) · 24
+- [We Built the Software Behind a 3D Print Farm](https://youtu.be/ZC68J2HJD_o) · 21
+- [The Future of 3D Printing Isn’t More Printers](https://youtu.be/kjaiGTledtw) · 21
+- [The Printer Isn’t the Important Part](https://youtu.be/WZLqgO9UPLU) · 30
+- [Portals, Keep Creating, While Earning. DINOSAUR!](https://youtu.be/ai-BJbFucZY) · 23
+- [Got a Marble Maze? Let Portals Print and Ship It](https://youtu.be/T-wzWv722aI) · 23
+- [Portals Handles the Printing and Shipping](https://youtu.be/YMQzqtkaG-I) · 23
+- [Your Next Income Stream: Portals](https://youtu.be/36rkvojYmXc) · 23
+- [Set Your Profit and Publish With Portals](https://youtu.be/p30BFsHnctw) · 23
+- [The Easiest  Way to Sell 3D Models](https://youtu.be/WqUVFrRTFiE) · 23
+- [Start Selling on Portals Today](https://youtu.be/e90Nm5XDLgg) · 23
+- [Set Your Profit and Publish With Portals](https://youtu.be/lAsS1a-knJw) · 23
+- [Upload a Model and Let Portals Do the Rest](https://youtu.be/vW96ubNOQaI) · 23
+- [Sell Your 3D Models With Portals](https://youtu.be/-LotvZU35x4) · 23
+- [Turn Your 3D Models Into Profit Using Portals](https://youtu.be/afpnBA0zpbI) · 22
+- [Upload, Publish, and Get Paid With Portals.](https://youtu.be/ZAfullgS9io) · 22
+- [You Can Start Selling Printed Products in 30 Seconds. Portals Makes It Easy](https://youtu.be/-IzO3mmAlxA) · 20
+- [Try Portals Today, Its Free!](https://youtu.be/RODMHgWz43k) · 20
+- [Haven't Tried Portals? Why Are You Still Waiting?](https://youtu.be/vxGlwWwvF74) · 20
+- [Sell Now, No Printer, No Fuss. Get Started In 30 Seconds](https://youtu.be/NqZOFtRhZto) · 20
+- [2026 07 20 PortalsAd 002](https://youtu.be/EqeTkHua-OY) · 25
+- [Portals, Keep Creating, While Earning. NO Printers Needed](https://youtu.be/XoOrWFlAby4) · 20
+- [Make Money From Your 3D Models](https://youtu.be/cfJPw8RFMCM) · 20
+- [3D Printing Tab Design No Support Needed!](https://youtu.be/f_fubjH6GCk) · 45
+- [How to Start Selling Your 3D Models](https://youtu.be/87BV517nYks) · 25
+- [Sell Your 3D Models Without Printing Them](https://youtu.be/huXhpptJYcI) · 20
+- [No Printer, No Problem. Start Selling Today!](https://youtu.be/nDCywLRHoYo) · 26
+- [3D Printing Strength Leaf Springs & Layer Line Secrets!](https://youtu.be/RUAEjzNR0ho) · 28
+- [3D Printing Hack Stop Snap Fits Breaking Instantly!](https://youtu.be/T0QGKheQQ0w) · 54
+- [3D Printing Overhangs & Bridging Explained Simply](https://youtu.be/p7gejC05UTY) · 22
+- [3D PRINTING HACK  Avoid Vertical Breaks with 4 Way Snaps!](https://youtu.be/uTdzVqNfxX4) · 28
+- [STOP Printing This Way! 3D Print Parts Won't SNAP Anymore!](https://youtu.be/E1IKYLs7oos) · 31
+- [Preventing Splits Reinforce with a Solid Plane](https://youtu.be/va-EfFHnaLQ) · 20
+- [Engineering Strength Layer Mechanics for Fracture Prevention](https://youtu.be/uH-MBFOKZPs) · 24
+- [Master 3D Print Holes Side vs Top Design Secrets](https://youtu.be/_1ChqisfigQ) · 51
+- [Hexagonal Holes Revolutionizing 3D Printing Design](https://youtu.be/ngDRPjtTLQw) · 50
+- [Invisible Stress Reinforcement for Unbreakable Parts](https://youtu.be/lw5vi_TnTiw) · 23
+- [DIY Hinges  Avoid This Common Friction Mistake!](https://youtu.be/Ei6I1kY6opM) · 16
+- [Sell 3D Prints With Portals](https://youtu.be/WV34OhBYwT0) · 26
+- [Sell 3D Prints With Portals](https://youtu.be/azXzwCz-tI0) · 26
+- [Selling Prints, No Printer](https://youtu.be/MIdn2ex_aPM) · 26
+- [3D Printing Trick  No Overhangs, Max Functionality!](https://youtu.be/jo2lg3EpwXs) · 39
+- [3D Printing  Compensating for Unprintable Overhangs Explained](https://youtu.be/tGRaOreh5BE) · 26
+- [DIY Bite Adjustment Make Your Creations Grip Tighter!](https://youtu.be/OOOpRTdEteU) · 16
+- [Selling Prints With no printer](https://youtu.be/et7RsLEts4g) · 26
+- [Stop Using Round Holes Precision Engineering Explained](https://youtu.be/Vr_Yv7A5Zqk) · 27
+- [Turn a 3D Model Into a Product](https://youtu.be/IilDChlfrZQ) · 26
+- [Master Grip Fin Design Flexing for Performance!](https://youtu.be/8LURzKpJfm8) · 26
+- [Sell 3D Prints Without Owning a Printer](https://youtu.be/DpOZ7kPUOZA) · 26
+- [3D Printing Design Secrets  Robust Parts & Easy Supports](https://youtu.be/pc7Ytc-gAHI) · 47
+- [3D Printing Hack Stronger Prints with Simple Base](https://youtu.be/FzzgiSz8Qdo) · 21
+- [3D PRINTING HACK Avoid Vertical Breaks with 4 Way Snaps!](https://youtu.be/RbV0_3Kz7OU) · 28
+- [3D Printing Overhangs & Bridging Explained Simply](https://youtu.be/iW7k8HPh6hY) · 22
+- [3D Printing First Layer Hack Simple & Reliable](https://youtu.be/vodJZwEWCmA) · 19
+- [3D Printing Hack Master Chamfering for Perfect 90 Degree Angles!](https://youtu.be/dG0ZiUxRbUE) · 20
+- [3D Printing Hack Stop Snap Fits Breaking Instantly!](https://youtu.be/iT-KtlCB2Q0) · 54
+- [3D PRINTING HACKS Unlock Design Freedom & Slash Modeling Time!](https://youtu.be/8GfiALlb9dM) · 53
+- [3D Printing Holes Avoid Splitting & Design Secrets](https://youtu.be/OYGnpHj9R_g) · 38
+- [3D Print Secrets Stronger Parts & Snappy Fits!](https://youtu.be/RwI-yY6h4M4) · 1:22
+- [3D Print Design Supports Print Anywhere, Anytime!](https://youtu.be/3B7ncrrxOmg) · 50
+- [3D Modeling Hack Effortless Handle Creation No Supports!](https://youtu.be/PiM2fm5e-g4) · 13
+- [3D Print Flange Breakage Avoid This Common Design Mistake!](https://youtu.be/l_jdZpLyBkA) · 21
+- [3D Print Anything, Anywhere! Your Products SHIPPED FAST!](https://youtu.be/962MtHIPfcI) · 30
+- [3D Print Overhangs Solved Chamfers for Easier Assembly!](https://youtu.be/BCyO4oxBCyk) · 29
+- [3D Print Stronger Hinges Print Orientation Explained!](https://youtu.be/wCiBkBm3nms) · 29
+- [3D Print FIX Eliminate Overhangs & Snap Fit Parts!](https://youtu.be/JbbeZOWarwo) · 35
+- [3D Print SNAP FITS Never Break Again! THIS Trick Works!](https://youtu.be/QR-PjuesZJo) · 2:43
+- [3D Printing Secrets Mass Production on Etsy & Shopify!](https://youtu.be/FVwEdAmhtbM) · 52
+- [3D Printing Chamfer Avoid Defects, Add Strength!](https://youtu.be/JCvaJv54z7o) · 29
+- [3D Printing Handle Design Avoid Splitting & Sag](https://youtu.be/4a6_d6TvzIM) · 41
+- [3D Printing Support Easy Removal & Design Tips](https://youtu.be/l0LwpecEHNY) · 17
+- [Unlock Perfect Parts Master 3D Printing Angles](https://youtu.be/RajhSDM1dzc) · 28
+- [Mastering Micro Features Simple CAD Techniques Explained](https://youtu.be/u7er9-A5_8M) · 23
+- [A Factory That Runs Itself](https://youtu.be/sNdb1xl1jGQ) · 36
+- [Most Businesses Can’t Scale](https://youtu.be/OBDNoMkpugA) · 58
+- [We Handle All Fulfillment](https://youtu.be/rJtW3CFKEIg) · 38
+- [From 1 Printer to 1000](https://youtu.be/KkswqxBefl4) · 54
+- [You Can Add 3D Printed Products to a Shopify Store using the Teleport Print on Demand Service](https://youtu.be/8q7yYyQ67s4) · 49
+- [Growing your Existing 3D Printing Business with the Teleport 3D Print Service](https://youtu.be/2zWRts4QLEg) · 1:05
+- [3D Printing  Revolutionize Your Product Design](https://youtu.be/rrLhezZLbD4) · 48
+- [3D Printing Innovation  Creating Impossible Parts Affordably](https://youtu.be/uKWnDCzouhw) · 45
+- [3D Printing  Create Robust, Reliable Parts Now!](https://youtu.be/IjZCI3IdSuo) · 30
+- [Mass Production Secrets  Faster, Cheaper Parts Unlocked!](https://youtu.be/KYev_xrJxGc) · 59
+- [3D Printing Clips  Design Hacks for Stronger Prints](https://youtu.be/zSCPDeuxDMo) · 1:23
+- [3D Print Strategy  Side Printing for Stronger Parts!](https://youtu.be/4_c2C7cycBA) · 1:45
+- [Stop Using Auto Supports! Design Your Own Thumbtacks](https://youtu.be/J-WC1NYGuow) · 55
+- [1000 Printers On Demand Ready to Ship Anywhere](https://youtu.be/_wT2Ne6C4z0) · 27
+- [3D Printing  DIY Thumbtack Supports for Perfect Prints](https://youtu.be/FzRCX52bIlQ) · 52
+- [Matte vs Gloss The Ultimate Strength and Style Showdown!](https://youtu.be/P6eAYbbuj7w) · 33
+- [Machine Knurling  The Secret to Premium 3D Prints!](https://youtu.be/MH0X3Lasm18) · 16
+- [Stop Flat 3D Prints! Add Amazing Textures EASILY!](https://youtu.be/Tv-KHbseRN4) · 32
+- [3D Printing Clips  Easy Angle Solution for Stronger Parts](https://youtu.be/7JckarH56kc) · 1:28
+- [Stop Pausing Your 3D Printer  Print Nuts Seamlessly!](https://youtu.be/nC5SM8k3A2Y) · 20
+- [3D Print Unique Cone Hinge  Print Vertically, No Side Travel!](https://youtu.be/q555zelHSRA) · 38
+- [Sell to the US From Anywhere](https://youtu.be/ykIq7seiBSw) · 1:05
+- [1000 Printers On Demand](https://youtu.be/uF8RKWDaC-o) · 1:00
+- [Sell to the US From Anywhere](https://youtu.be/_xc8QZ2U_QI) · 54
+- [3D Printing Superpowers  Embed Hardware & Create Any Geometry!](https://youtu.be/H2dGE3v9ans) · 29
+- [Optimize 3D Printed Rings Clamps & Pipe Fitting Guide](https://youtu.be/-wp0Bf3hnPQ) · 24
+- [3D Printing Design Optimized Supports for Manufacturing](https://youtu.be/X8b5hRFndw4) · 57
+- [Stop Paying International Shipping](https://youtu.be/oIVM8Z3A8Zg) · 58
+- [How Teleport Works](https://youtu.be/AXH7lLDJHA0) · 53
+- [Ship to the US in Days](https://youtu.be/4KymzIok8Hs) · 55
+- [OilStick Demo](https://youtu.be/wMT19ypWCok) · 33
+- [Why Auto Generated Supports Fail 3D Prints](https://youtu.be/DH1Xqc2moQM) · 34
+- [3D Printing Secrets  Avoid Print Failures with Support Fins](https://youtu.be/n7YSmmk3iD0) · 22
+- [Why is it important to design your product to not need a slicer](https://youtu.be/PFqo-pNRs6k) · 49
+- [3D Printing vs  Injection Molding  Design Rules Changed](https://youtu.be/ZrWQ4gq-r18) · 17
+- [We Made a Fake Dinosaur Skull](https://youtu.be/ccNkfIMvBYQ) · 1:55
+- [This Fixes Printer Maintenance](https://youtu.be/ZkClqU-WnWo) · 30
+- [Matte Surfaces Make 3D Prints Look PREMIUM!](https://youtu.be/Tgsc3ThXs3U) · 31
+- [Effortless Hardware Installation  Back Loading Nut Technique](https://youtu.be/Ma7VuJ2b8ZY) · 45
+- [3D Printing  Master Side Loops Design for Strength](https://youtu.be/H0sJNUejNd0) · 41
+- [3D Printing Hinges  Simple PLA Flat Sheet Compliant Hinge](https://youtu.be/AHdB1wD0USI) · 55
+- [Design Amazing Compliant Hinges  Easy & Reliable Method!](https://youtu.be/VDmSLRL0yh8) · 23
+- [3D Printing Reinforcement  Pro Tips for Stronger Parts](https://youtu.be/cBqtgu3szvY) · 40
+- [NA](https://youtu.be/XHSDtve0-Fs) · NA
+- [Stronger Hinges  Cone Hinges vs  Layer Line Hinges](https://youtu.be/_8MIwjXfXG8) · 49
+- [NA](https://youtu.be/fprnqi1pjDI) · NA
+- [NA](https://youtu.be/TJqsv_dUwC0) · NA
+- [NA](https://youtu.be/XtF2b8ofiGk) · NA
+- [Easy Removable 3D Print Supports  Crushable Design!](https://youtu.be/6zG22PMqgo8) · 46
+- [Fix Bad 3D Prints Material & Design Secrets REVEALED!](https://youtu.be/JO-wS7SqZHw) · 32
+- [NA](https://youtu.be/urfKxEwobgM) · NA
+- [NA](https://youtu.be/vJHKom6BDL0) · NA
+- [NA](https://youtu.be/Er9JlPAL3kg) · NA
+- [You Don’t Need Printers Anymore](https://youtu.be/NnbSQoFdapQ) · 33
+- [This Is Actually 1000 Printers](https://youtu.be/aXxymuDDBBs) · 35
+- [NA](https://youtu.be/TEZLka1RtkA) · NA
+- [Crazy Looking Skull! Printed by Teleport](https://youtu.be/r2FnNo-tPaQ) · 9
+- [Unlock Crisp 3D Prints Sidewall Text is KING!](https://youtu.be/tO-RYOpRRe8) · 22
+- [Stop Putting Websites on Your 3D Prints Do THIS Instead!](https://youtu.be/6HQDPbjJJks) · 35
+- [Fun Prints of Doggo. Prints From Teleport](https://youtu.be/_koFHMCbqQw) · 10
+- [NA](https://youtu.be/bj4In-ygSnk) · NA
+- [3D Printing Text  NEVER Put It On The Bottom! Here's Why!](https://youtu.be/TCygeIuIqtY) · 53
+- [NA](https://youtu.be/IbIAUdpxfc8) · NA
+- [3D Print Text  The FREE Way to Boost Your Part Quality!](https://youtu.be/lWw3zP8FhY8) · 1:59
+- [NA](https://youtu.be/C2abwjavwzE) · NA
+- [3D Print Text  Avoid Top Placement for Perfect Prints!](https://youtu.be/jg7BxCtBZPw) · 2:11
+- [NA](https://youtu.be/fTshKUAiURw) · NA
+- [NA](https://youtu.be/ZqlNqF-oqcs) · NA
+- [NA](https://youtu.be/bCMeHHBZXRg) · NA
+- [Can Holster DrP! Sell on Teleport Today!](https://youtu.be/wf19aVzdSCM) · 6
+- [NA](https://youtu.be/oHbTcC8kMXI) · NA
+- [3D Print Hull Lines Vanish  Simple Fix Revealed](https://youtu.be/AQLYQPFr0Fs) · 1:26
+- [Pepper Me! Teleport Prints.](https://youtu.be/vhCHp41w4PU) · 8
+- [Scrub Daddy Accessories, Check Out Teleport!](https://youtu.be/OB3Ihcy48VQ) · 48
+- [NA](https://youtu.be/9at-md7TOfk) · NA
+- [NA](https://youtu.be/ZaTcTC4fHmU) · NA
+- [NA](https://youtu.be/u2NyaphXeDg) · NA
+- [NA](https://youtu.be/CMcJBR2SM3A) · NA
+- [Halfway through the shift… already empty, Teleport isn’t!](https://youtu.be/MZTrCy9i-uc) · 17
+- [Tired of Rulers, Measure Anything Faster Now!](https://youtu.be/15JEYc_ETrw) · 35
+- [Original Design Wins Why Simplicity is Best!](https://youtu.be/VZhvAHRJuas) · 1:49
+- [PLA is Stronger Than You Think #3dprinting #filament](https://youtu.be/l8QQqET0p64) · 32
+- [NA](https://youtu.be/X91qFzS_I-Y) · NA
+- [Filament Hack, Fixing a Dumb Design Flaw!](https://youtu.be/-c_LF1mtOqc) · 39
+- [3D Metal Printing  The Future of Suppressors](https://youtu.be/NgKLCPSxCcg) · 1:44
+- [3D Printing's Billion Dollar Opportunity Suppressors!](https://youtu.be/gp00e8yWzW4) · 33
+- [NA](https://youtu.be/EBt_sVbtDc4) · NA
+- [AI Will Make Most Developers Obsolete Here's Why](https://youtu.be/JtMHAE25U1U) · 1:40
+- [AI Will Replace Software Developers in 2 to 3 Years!](https://youtu.be/VWHjCN_n68c) · 2:57
+- [Nikon's $575M Write Down Metal 3D Printing Struggles](https://youtu.be/cU5cWylZ6jk) · 2:37
+- [NA](https://youtu.be/caw6x7heUAw) · NA
+- [Stop Pausing Your 3D Prints! Avoid Errors & Speed Up Production!](https://youtu.be/l7l-_mFRDAI) · 1:11
+- [NA](https://youtu.be/sshrpsFRYcs) · NA
+- [NA](https://youtu.be/4SvlbWz0Hz0) · NA
+- [NA](https://youtu.be/ebTEaIyE-Oo) · NA
+- [NA](https://youtu.be/D9TgCIJLFe4) · NA
+- [3D Printing Perfect Support Fin Technique Revealed!](https://youtu.be/umFur2lR8Mk) · 31
+- [3D Printing Hacks  Better Nuts Than Heat Sets!](https://youtu.be/SckXF7UFQEg) · 1:23
+- [NA](https://youtu.be/1ZKIzazu_8E) · NA
+- [NA](https://youtu.be/fFULz8hDJ9c) · NA
+- [Print Anywhere  Unlock Robust 3D Parts!](https://youtu.be/6T_Ce6tnBAg) · 42
+- [3D Print Support Design Support for Reliable Prints!](https://youtu.be/Jt0el2jlwkE) · 23
+- [NA](https://youtu.be/HC4gDZdSoaQ) · NA
+- [NA](https://youtu.be/r5nRsaP4fvQ) · NA
+- [Etsy Store Vacation Mode Why It Kills Your Sales](https://youtu.be/A4IuMu_q3aI) · 39
+- [Etsy vs TikTok Shop Best Platform For 3D Printing Business](https://youtu.be/UOye-hmg2U8) · 44
+- [NA](https://youtu.be/UD3lOwCRpxg) · NA
+- [Go On Vacation! Teleport Handles Your Etsy Store Orders!](https://youtu.be/ngwzPrTACfQ) · 43
+- [Matte PLA Looks Great, But It's WEAK! Why](https://youtu.be/F_v3a42otxw) · 45
+- [PLA Strength Secrets Unlocking Its True Potential!](https://youtu.be/HTGKIxVogx4) · 28
+- [NA](https://youtu.be/IDCABWNJnEs) · NA
+- [NA](https://youtu.be/gpxN5lckp0Q) · NA
+- [Sell 3D Models Best Platforms for Collectibles & Print on Demand](https://youtu.be/RTpDAdhie5o) · 46
+- [Sell 3D Prints FAST on Etsy vs Portals!](https://youtu.be/gOoobTwd46Q) · 40
+- [Sell to the US from Israel Etsy Print On Demand Hack](https://youtu.be/MZs4J106Vlc) · 1:01
+- [NA](https://youtu.be/d1sa4-ep5BE) · NA
+- [Teleport Selling Prototype, Print, Profit with This Strategy](https://youtu.be/rQNoFzbnzDA) · 16
+- [NA](https://youtu.be/FzAw0vmRtbk) · NA
+- [Slant TreeD's SECRET Instant Refund Policy Revealed!](https://youtu.be/lrJqbryLvVk) · 44
+- [South African Designers Sell Prints on Portals Globally!](https://youtu.be/jw4EsK1RweU) · 45
+- [NA](https://youtu.be/zGSM4JXZ6po) · NA
+- [NA](https://youtu.be/lfe_aPYT62k) · NA
+- [NA](https://youtu.be/ybhaTNsOEGk) · NA
+- [Uncolored PLA The Surprising Colors Revealed!](https://youtu.be/N9CSF051WdY) · 30
+- [Unlimited Product Parts  Print 100s with Teleport!](https://youtu.be/qTzjT5TPL4s) · 32
+- [Unlock US Market Mexico 3D Printing Business Growth](https://youtu.be/PaQ_UEA7TQs) · 32
+- [AI in Software Development  Human Developers Still Key](https://youtu.be/F6aUn_Sr8kw) · 22
+- [NA](https://youtu.be/C3R8dTKSwDM) · NA
+- [NA](https://youtu.be/o2B2avyYplU) · NA
+- [NA](https://youtu.be/mSTdUKLSkGg) · NA
+- [NA](https://youtu.be/j_viSpvp2Nk) · NA
+- [What does it ACTUALLY Cost to 3D Print Yourself](https://youtu.be/oliZ815TtOk) · 47
+- [Standard Print Settings = Fast Shipping](https://youtu.be/rjxgJ2_HalY) · 34
+- [The Biggest Print We’ve Ever Made](https://youtu.be/2lqSYCS_RZU) · 40
+- [NA](https://youtu.be/njTfpxL71zk) · NA
+- [Make 3D Printed Pins Fit Every Time #3dprinting #3dprinted #3dprint #3dprinter](https://youtu.be/jmyyLsePgJ4) · 1:00
+- [NA](https://youtu.be/O_jN3jJAR3s) · NA
+- [NA](https://youtu.be/Qvti6s6l2wI) · NA
+- [NA](https://youtu.be/RlYBHaJoycU) · NA
+- [Turn Photos into Nightlights](https://youtu.be/XrJNVaBa8_I) · 45
+- [NA](https://youtu.be/CQeGMZT6Q9c) · NA
+- [Designing Airflow Like a Pro](https://youtu.be/j_cqsdSITAw) · 47
+- [Square Is Out. Diamond Is IN](https://youtu.be/FLueSup-72k) · 44
+- [Tiny Slot. MASSIVE Improvement.](https://youtu.be/c94-bsuX7gY) · 39
+- [Grip Fins = Flexible Hold](https://youtu.be/MY53fs-logw) · 50
+- [Impossible Locking Tabs](https://youtu.be/7OlmAbc5Epk) · 48
+- [The Secret to Unlimited Products](https://youtu.be/qs1o9AjQQ6k) · 31
+- [The Strongest Glue Trick Ever](https://youtu.be/6zNNWA83_x0) · 45
+- [Why Molding Is Dying (Slowly)](https://youtu.be/JYGLRcVNoMo) · 1:08
+- [3D Printing the Impossible Vents](https://youtu.be/S63Psh4EkzE) · 36
+- [3D Printing Cookie Cutters](https://youtu.be/qQwO9sAdBJ0) · 36
+- [From Invention To Engineering](https://youtu.be/2Qp6xOBo48s) · 1:01
+- [Ice Retention Myth Debunked](https://youtu.be/lkR6ZVd6feQ) · 1:04
+- [riverside marketing  show, don't overthink media slant3d's stu](https://youtu.be/7TqGkItHBi0) · 1:10
+- [Multicolor 3D Printing The Vortek Solution](https://youtu.be/IASzokYPEf8) · 1:07
+- [Slant 3D's 30 Second Marketplace](https://youtu.be/APg_1ubBuGo) · 53
+- [From 3D Printing Kits To Ender 3S](https://youtu.be/tUE1SoNCy8I) · 1:03
+- [RnD Engineer Discusses Cooler Latches #3dprinting](https://youtu.be/asmD-ggnArg) · 47
+- [The Future Of Product Distribution](https://youtu.be/gxf69kYqXoo) · 55
+- [Are Physical Products Having Their "Democratization" Moment?](https://youtu.be/CrUalwmCJD4) · 51
+- [What is Portals? #3dprinting #shorts](https://youtu.be/4zMmfzDEyt4) · 1:09
+- [From Mass Production Clients to Individual Creators. The Journey to Portals #3dprinting](https://youtu.be/y9zWl0KHe8s) · 1:26
+- [How-to Create a Portal #3dprinting](https://youtu.be/6F3dETv5-c0) · 1:26
+- [Stop using auto generated rafts. Design them Instead.](https://youtu.be/mSlAYUfsTCE) · 32
+- [This Weird Rubber Thing Could Save Your Car THOUSANDS in Damage #3dprinting #shortsvideo](https://youtu.be/I4urYPMTBXU) · 43
+- [No Other 3D Printed Product Is Tested Like THIS #3dprinting #shorts #shortsvideo](https://youtu.be/4cZ_DK6nU_I) · 30
+- [What Does Slant 3D Even Do? #3dprinting #3dprintfarm #shorts](https://youtu.be/hn5HdzEma3Q) · 37
+- [Use This ANCIENT Strategy to Batch Your Prints #3dprinting #designfor3dprinting](https://youtu.be/xqpsyEeZcro) · 47
+- [This Pill Organizer Prints Fully Assembled - Here’s How #3dprinting #3dprintingideas](https://youtu.be/cFKBqpFDHrY) · 1:00
+- [We'll Pay You $1,000 to Start Your 3D Printing Business #3dprinting #shortsfeed](https://youtu.be/o9s3UgkPc9Q) · 49
+- [This 3D Print Farm Saved a Viral Product on Black Friday #3dprinting #shortsfeed](https://youtu.be/tcKrPl2A8ds) · 37
+- [This 3D Printed Product Sold THOUSANDS Per Day #3dprinting #onlinebusiness](https://youtu.be/Lqv83b00PfU) · 46
+- [How Cremaloop Adds Value to Their 3D Printed Products #3dprinting #shortsfeed](https://youtu.be/4PxZvWdf39s) · 34
+- [Focused Niche = 3D Prints THAT SELL #3dprinting #onlinebusiness](https://youtu.be/G1ixrxgUHFw) · 36
+- [Start a Night Light Business with ZERO Experience #aitools #3dprinting](https://youtu.be/zBL9NqfE68E) · 49
+- [Design. Upload. Match. It’s That Easy. #3dprintondemand #3dprinting](https://youtu.be/VDgVHL7BSAU) · 36
+- [It Took Us 2 Years to Build this 3D Printing App #3dprinting #softwaredevelopment](https://youtu.be/L9zo964nD8A) · 36
+- [Grow Your 3D Printing Business Without All the Hassle #3dprinting #printondemand #shorts](https://youtu.be/UxEPK-cn0D0) · 58
+- [Perfect Your Press-Fit Lid Designs #3dprinting](https://youtu.be/ec5QLqGftus) · 50
+- [Strength Testing PLA 💪 Full video on the @Tangled Testing channel](https://youtu.be/9aTbU2MSBCk) · 21
+- [Mass Produce Threaded Lids with 3D Printing #shortsfeed](https://youtu.be/nqv4qFK-Ivw) · 27
+- [⬆️ Tap Here for the Full Explanation on Designing Better 3D Printed Lids](https://youtu.be/DyhghwQDGAA) · 44
+- [3D Printing with Wood #3dprintingideas #iphoneaccessories](https://youtu.be/oJ3V4CbVIuo) · 37
+- [Print-in-Place Latch Mechanism #3dprinting #3dprinted](https://youtu.be/y4ek_MtgT5s) · 42
+- [3D Print a MagSafe Charging Stand #3dprinting](https://youtu.be/AD3Q4rU3hkI) · 47
+- [How-to 3D Print Your Own Clock #3dprinting](https://youtu.be/hIAfC1JC6vo) · 51
+- [Design a Print in Place Latch Mechanism](https://youtu.be/xV9KaOMpo54) · 42
+- [Design Perfect Threaded Holes With 3D Printing](https://youtu.be/UMEuc5e7c3o) · 42
+- [3D Printed Golf Tee #3dprinting #shortsvideo](https://youtu.be/rKmY8YO1Ok0) · 37
+- [3D Printed Shoe Company Worth $15,000,000 #footwear #fashion](https://youtu.be/KJHNTyWKzRU) · 35
+- [Happy 4th of July 🇺🇸](https://youtu.be/5Didw7qbsPI) · 17
+- [Redesigning a Tape Dispenser for 3D Printing #designfor3dprinting](https://youtu.be/SsJqFe5_Q1s) · 1:01
+- [Real 3D Printed Products: Haddington Dynamics](https://youtu.be/sZI0GKUVTT4) · 28
+- [Building What’s Never Been Built Before](https://youtu.be/PZKUGnEbMKY) · 41
+- [Optimize Your 3D Printed Corner Brackets #3dprinting](https://youtu.be/ceF9Rzzb8ps) · 51
+- [Why 3D Printing Struggles with Curved Surfaces #3dprinting](https://youtu.be/II73z0MRnkg) · 1:00
+- [CALL 1-800-PRINT #3dprinting #etsysellers](https://youtu.be/KuzhYnfCJuk) · 21
+- [Anyone seen my Allen wrench? #3dprinting #3dprinters](https://youtu.be/6lchv8uRPs0) · 4
+- [Use Patterns to Reinforce Your Walls](https://youtu.be/eDRS70im9M4) · 53
+- [Use Glue Slots for Easy Assembly](https://youtu.be/fpabmEmcztI) · 36
+- [Optimize Your 3D Printed Snap Fits for More Durability #3dprinting #3dprintingideas](https://youtu.be/oIGvYuvu0f8) · 55
+- [Design Custom Supports for Diagonal 3D Printing](https://youtu.be/K8AVjipCabM) · 1:00
+- [Never Mix Up Your 3D Prints Again](https://youtu.be/PVHsntU1fPs) · 46
+- [XL Spools Are On The Way #tangledfilament #filament #3dprinting](https://youtu.be/wi1a6ckptU4) · 19
+- [The Slant 3D API Changes EVERYTHING #3dprintingtechnology #printondemand](https://youtu.be/7GacgfR0Z-s) · 48
+- [Free Access to Our Giant 3D Print Farm #3dprinting #api #ecommerce](https://youtu.be/hbS-Cl0acUI) · 1:01
+- [How Tough is TPU? #3dprinting #filament #shorts](https://youtu.be/2lnEMbfNwnI) · 18
+- [Easy Way to Print Lids with No Supports #3dprinting #3ddesign](https://youtu.be/6DEm_OKj2fg) · 43
+- [The Sound of Science 😴 New videos coming soon! #3dprinting #filamenttesting](https://youtu.be/6mzL4F-m3gY) · 6
+- [Custom Retail Packaging made with Mass Production 3D Printing #PLA #3dprinted #3dprintfarm](https://youtu.be/pK1ZHzpXoZs) · 23
+- [Right 🙄 #3dprinting #3dprintingideas #3dprintedparts](https://youtu.be/C0yY62_3Q1Y) · 28
+- [How Strong is Nylon? #3dprinting #filament #shorts](https://youtu.be/2yeuSPmSKHc) · 29
+- [How Strong is TPU? #3dprinting #filament #shorts](https://youtu.be/tM2n1UmrlPE) · 40
+- [How Strong is PETG? #3dprinting #compressiontest #shorts](https://youtu.be/T13TXltenXw) · 28
+- [How Strong is ABS? #3dprinting #3dprinttest #shortsvideo](https://youtu.be/d4OqOfiRIgU) · 20
+- [How Strong is PLA? #3dprinting #compressiontest #shortsvideo](https://youtu.be/Lw84BMmNQNY) · 24
+- [The Truth About Automation in Manufacturing #shortsvideo](https://youtu.be/V_uPdoIrI0s) · 37
+- [#3DPrinting Design Basics: Minimize Bed Surface Contact Area #shortsvideo](https://youtu.be/oWGjuslo448) · 41
+- [#3DPrinting Design Basics: DO NOT Add Cavities #designfor3dprinting](https://youtu.be/xqysU1aA4QQ) · 32
+- [#3DPrinting Design Basics: Utilize Compliant Features #designfor3dprinting](https://youtu.be/QE0k3bW7r6k) · 33
+- [#3DPrinting Design Basics: Utilizing Textures #designfor3dprinting](https://youtu.be/4lJrtailXcs) · 22
+- [We Are Building a #3DPrinting Testing Lab #kickstarter #3dprintingcommunity](https://youtu.be/ebuwBcHpQ0E) · 56
+- [#3DPrinting Design Basics: Importance of Rounding Corners #designfor3dprinting](https://youtu.be/8XYDWNRkqHI) · 37
+- [#3DPrinting Design Basics: Avoiding Overhangs #designfor3dprinting](https://youtu.be/0gEESfv4tGU) · 28
+- [How To Design Better Handles For 3D Printing](https://youtu.be/MVyG5SWxpL8) · 51
+- [The Road to $10 Filament…And Beyond 🚀 #3dprinting #filament](https://youtu.be/DzphssY7GYQ) · 58
+- [How We Plan to Reduce #Filament Costs 🧵  #3dprinting #shorts](https://youtu.be/bHm0ZNwiYmg) · 54
+- [Do You Want $10 Filament?? #3dprinting #3dprinter #filament](https://youtu.be/nLByxdEEdmQ) · 21
+- [We Took Steve Jobs to the #Apple Store 🍎 #appleevent2023 #iphone15 #applewatchultra](https://youtu.be/bfHEyhv_FBk) · 20
+- [Impossible Geometries Become Easy with 3D Printing #shorts #shortvideo #3dprinting](https://youtu.be/VJTgXw0lbwI) · 25
+- [Seamlessly Embed Connectors Into Your Part With 3D Printing  #shorts #shortsvideo #3dprinting](https://youtu.be/NCHD4WTmIu0) · 46
+- [Design Horizontal Keychain Loops for #3dprinting #designfor3dprinting #3dprinted](https://youtu.be/Bp7Criue9Fg) · 49
+- [From Kickstarter to Multi-Million $$$ Enterprise Thanks to 3D Printing](https://youtu.be/rIoPJHT8th0) · 37
+- [How Haddington Dynamics Leveraged Mass Production 3D Printing](https://youtu.be/f3eoIkzXRuY) · 51
+- [This 3D Print Sold for $26 Million | #3dprinting #3dprinted #robotics](https://youtu.be/Na0F3vMNHrQ) · 52
+- [We Put 3D Printed Axes TO THE TEST! #shorts #shortvideo](https://youtu.be/lZSl_JpU-h0) · 1:00
+- [Did You Know 3D Printed Parts Were THIS STRONG? #shorts #shortvideo](https://youtu.be/bg56P8epuM8) · 59
+- [Add a Hanging Feature to Your Parts - Ring Handle Design](https://youtu.be/GogLJb-4H8A) · 41
+- [An Interesting Spin on Usability - Knob Handle Design](https://youtu.be/Py2KfyFozww) · 35
+- [Utilize the Power of Chamfers - Fin Handle Design](https://youtu.be/9i7ZyWhu-Ts) · 37
+- [3D Printed Hinges Part 1: Circular Hinges](https://youtu.be/3eVGFDpvHdk) · 39
+- [3D Printed Hinges Part 2: Spring Hinge](https://youtu.be/Uuh06H5mzxQ) · 26
+- [3D Printed Hinges Part 3: Rotational Hinges](https://youtu.be/l6QFL-h7M0Q) · 42
+- [#3dPrinting Myths Debunked Part 3: 3D Printing is Expensive](https://youtu.be/NYW3pD_Ws0o) · 48
+- [We Sold Out Filament in 43 Minutes](https://youtu.be/0A0551MhMtY) · 28
+- [Using Chamfers to Improve 3D Printed Parts](https://youtu.be/fzxwYUk0NE0) · 38
+- [There is NO PROBLEM with 3D Printed Parts](https://youtu.be/7NS7nuj913Y) · 14
+- [Misconceptions with #3dPrinted Parts](https://youtu.be/xfz71VGDrgI) · 35
+- [Do You See The Problem With That?](https://youtu.be/4m_xkr2FfqQ) · 19
+- [The Right Way to Use Mass Production 3D Printing](https://youtu.be/tTqIIyGz8P0) · 29
+- [Add Textures to Your 3D Prints PART 3: IdeaMaker](https://youtu.be/aYt4WIDtbks) · 35
+- [Add Textures to Your 3D Prints PART 2: Cura](https://youtu.be/5IPptOfP-BA) · 34
+- [Add Textures to Your 3D Prints PART 1: CAD](https://youtu.be/kqpBbvo_6VY) · 20
+- [3D Printing Has More Design Flexibility](https://youtu.be/AceHsdnxVqQ) · 23
+- [3D Printing Allows Textures](https://youtu.be/HVlUm0CasEU) · 24
+- [Benefits of Domestic Manufacturing in America](https://youtu.be/JI65lxZgMs4) · 33
+- [The Mass Production Potential of 3D Printing](https://youtu.be/SyBK63jxTBQ) · 21
+- [STOP Using Tree Supports](https://youtu.be/GvtZoM2oKh4) · 57
+- [It Costs $5 to Make Filament. Why Do We Pay $25?](https://youtu.be/FF312CdArA0) · 56
+- [We'll Pay YOU $100](https://youtu.be/nOlda5UKa94) · 47
+- [Worlds Largest 3D Print Going to Space Today!](https://youtu.be/xFVmX5EmDD4) · 28
+- [Coolest 3D Printing Robots: Form Cell](https://youtu.be/Xlsfn5T227w) · 52
+- [Coolest 3D Printing Robots: Prusa Pro AFS](https://youtu.be/-e-3jXxO5ys) · 33
+- [Coolest 3D Printing Robots: Technikum](https://youtu.be/SCXDlpsCdqo) · 39
+- [Coolest 3D Printing Robots: Voodoo](https://youtu.be/M5H1UgKfdck) · 35
+- [Coolest 3D Printing Robots: Filament Phil](https://youtu.be/d_moSeKcdzo) · 28
+- [Coolest 3D Printing Robots: Octobot](https://youtu.be/Du0zlJU6ydI) · 35
+- [What Does a GIANT #3DPrintFarm Look Like At Night? #3dprinting #manufacturing #technology](https://youtu.be/0G-fFJtDT7E) · 15
+- [Use this Design Hack to Eliminate the Need for Brims #shorts #3dmodeling #3dprinting #cad #tips](https://youtu.be/7fR1IVZvboE) · 55
+- [How the Toy Industry Can Save BILLIONS of $$$ Every Year #shorts #3dprinting #manufacturing #waste](https://youtu.be/894PlyJ9XcY) · 50
+- [3D Printing Saved Me $173,000 #shorts](https://youtu.be/EywbQfNqQPo) · 28
+- [#AdditiveManufacturing is the future #shorts](https://youtu.be/A3MlH8Jnw-M) · 34
+
+## Learn More About Slant 3D (91)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ_SdHmMHWS4ZfvmOAio7_-b
+
+- [The Biggest 3D Print Farms in 2026](https://youtu.be/CPj4tsABUiU) · 12:07
+- [We Built a Fake Competitor | 3D Printer Bans | Slant Podcast Ep. 186](https://youtu.be/ylQCGHWdZIQ) · 1:11:13
+- [Is Makerworld a SCAM?](https://youtu.be/Qs7vzcpKm70) · 18:15
+- [What If We Made a 3D Printer?](https://youtu.be/eZ7iU2Sqk9Q) · 17:41
+- [WE STOLE OUR PRODUCT BACK](https://youtu.be/FE_LlGFYsvw) · 2:06
+- [Life on the Farm #1 | What Slant 3D Does all Week](https://youtu.be/3rMisng-_4w) · 9:55
+- [We Made a Better LEGO (For 3D Printing)](https://youtu.be/7SY4Vd8Gb80) · 17:27
+- [We Made a Knob for SmarterEveryDay to Print Millions](https://youtu.be/F3ViXSLH_ZM) · 12:51
+- [Functional Prints We Use In Our Print Farm Everyday](https://youtu.be/KRsRfyCOXZg) · 9:47
+- [Testing the OilStick in Random Places.](https://youtu.be/Dqla0Zv3Jyw) · 13
+- [Oil Stick Putting In The Work Around The Factory!](https://youtu.be/mlPHSUoSQUo) · 18
+- [Making More Oil Sticks!](https://youtu.be/I13XtzzHF9U) · 18
+- [Oil Stick Putting In The Work Around The Factory!](https://youtu.be/GwgOOfkE6j8) · 9
+- [Those Clicks!! Get your Oil Sticks Today!](https://youtu.be/KDVwSQX2uQ8) · 6
+- [Even The Coding Machine Needs Oil Sometimes!](https://youtu.be/DQiUhQwYqbc) · 12
+- [The Oil Stick Click!](https://youtu.be/jepQIisqVmY) · 7
+- [Smart Oil Dispenser: No Drips, Perfect Pour!](https://youtu.be/CdZbzIlmr4g) · 43
+- [Revolutionary Oil Stick  Smooth, Mess Free Lubrication Solved!](https://youtu.be/r4ohwW2YFiU) · 37
+- [We Solved the Biggest Problem in 3D Printing](https://youtu.be/RUnvd3xVbpk) · 6:28
+- [What is Teleport by Slant 3D?](https://youtu.be/Hza4xhLRFns) · 6:12
+- [We Spent 5 Years Making a Replacement for Etsy](https://youtu.be/OvVC7sDiIQk) · 10:43
+- [This is Portals](https://youtu.be/WBkQZJxgeGk) · 7:55
+- [How Parts are Made in a Giant 3D Print Farm | How Slant 3D Does Quality Checks](https://youtu.be/vpKJZOfMO0c) · 6:29
+- [A Totally Unbiased Review of Slant 3D](https://youtu.be/U-SvCTKehlY) · 19:23
+- [What We Do at Slant 3D](https://youtu.be/jj4qkWtrVIc) · 6:16
+- [We'll Pay You $1,000 to Start Your 3D Printing Side Hustle](https://youtu.be/BZtTvNs4faA) · 4:41
+- [Avoid Last-Minute Christmas Chaos with Mass Production 3D Printing](https://youtu.be/3F1abwlw12U) · 3:01
+- [What We Are Doing is Impossible... But Here's How We Do It](https://youtu.be/zRKbQmanies) · 6:16
+- [Slant 3D Official Music Video | A Giant 3D Print Farm Song](https://youtu.be/M6dXt-GWfFY) · 1:37
+- [The Future 3D Printing Will ACTUALLY Create](https://youtu.be/BBWlqAJ2x24) · 5:42
+- [Please Steal These App Ideas From Us | 3D Printing API](https://youtu.be/Vi-X-dLWyPI) · 5:07
+- ["Never-Before-Seen" Look at Our Latest 3D Printer Design | Mass Production 3D Print Farm](https://youtu.be/swcseIW-ODU) · 1:21
+- [Build Any Application On Top of Our 3D Print Farm | Slant 3D Printing API Beta Launch](https://youtu.be/kIfxotdf7AU) · 7:11
+- [Easy Print on Demand with Our 3D Printing Etsy Plugin | Version 3 Upgrades](https://youtu.be/j_IJ5o-DGD8) · 4:45
+- [We're Making Our Giant 3D Print Farm Even Bigger | 2024 Goals](https://youtu.be/sksLSj8nTZs) · 6:49
+- [We Are Making Filament for Print Farms | BIG Tangled Filament Update | The Road to $10 Filament](https://youtu.be/E1rXNWnPGgA) · 4:52
+- [Slant 3D in 2023 | Year in Review](https://youtu.be/vGLFDUj75zI) · 4:41
+- [We're Building a 3D Printing Testing Lab](https://youtu.be/Hqw3UBRyg4c) · 6:04
+- [A Warehouse Where the Shelves Make the Products | Digital Warehousing | Print on Demand](https://youtu.be/m22LKTDl6Ng) · 4:30
+- [Plug a Print Farm into Your 3D Printing Etsy Store | Version 2 Upgrades](https://youtu.be/Pty4Nr8WSGM) · 3:41
+- [You Shouldn't Have to Build Your Own Print Farm](https://youtu.be/qpS-UwUQyfM) · 2:57
+- [Why We Only Use FDM Printing for Mass Production](https://youtu.be/QOaHPO6Mxdo) · 6:17
+- [Turn Trending Moments into Etsy Profits with 3D Print On-Demand](https://youtu.be/RFU886HqXt8) · 4:05
+- [The Competitive Advantages of Mass Production 3D Printing](https://youtu.be/JM7QpcQEdY8) · 5:33
+- [Connect Your 3D Printing Etsy Store To Our Giant 3D Print Farms for Free](https://youtu.be/lG_s8RpYfx0) · 4:43
+- [Our Evil Plan to Make Great $10 Filament](https://youtu.be/OQyICyo10Ak) · 15:03
+- [3D Print D&D Terrain Without a 3D Printer](https://youtu.be/yHXhnDBTcao) · 2:22
+- [Shopify App Promo](https://youtu.be/v9WukpJqW1I) · 1:12
+- [How-to Design a Product for Kickstarter with Mass Production 3D Printing | Massage Roller Kits](https://youtu.be/u97dyLy_FuE) · 8:22
+- [How to Get a 3D Print Without a 3D Printer | Slant 3D Print on Demand](https://youtu.be/K9jXc5ASeAw) · 4:18
+- [Everything You Need to Know About a Giant 3D Print Farm | Slant 3D](https://youtu.be/gA_pred4CBI) · 5:40
+- [We Made a 3D Printed Squirt Gun and Put it on Kickstarter. Here's What Happened](https://youtu.be/mXkGvX3PdQg) · 5:00
+- [We Launched a 3D Print On Demand Software](https://youtu.be/AcgWtkdUg4U) · 5:15
+- [How To Get Your Spare Parts with Mass Production 3D Printing](https://youtu.be/CQrN3RLF1gY) · 8:16
+- [Slant 3D | Mass Production 3D Printing](https://youtu.be/fjptK6v2s6Q) · 30
+- [Slant 3D Mass Production 3D Printing  Onboarding Process](https://youtu.be/fcaFITl27t4) · 7:35
+- [Slant 3D Mass Production 3D Printing Quoting Process](https://youtu.be/_3XYHbOjfcQ) · 4:38
+- [How We Built a GIANT 3D Print Farm | The Slant 3D Story...so far](https://youtu.be/AjlSTJ_oF5U) · 16:51
+- [Reduce Your Tooling Costs with Mass Production 3D Printing](https://youtu.be/u52ypRRQV3c) · 4:02
+- [We Made the COOLEST Play Button to Celebrate 10K Subscribers](https://youtu.be/H2QR2IDrf6E) · 2:23
+- [First Filament Launch! The Road to $10 Filament](https://youtu.be/pAq48rKGh2k) · 5:45
+- [Slant 3D Filament Launching THIS SATURDAY | First Step to $10 Filament](https://youtu.be/CzzFuE0RU40) · 3:29
+- [Projects We Killed | Iterations at a Startup](https://youtu.be/nZBrXPMydEI) · 8:58
+- [The Cost of Updating Injection Molded Designs](https://youtu.be/sYINVFCm-zI) · 23
+- [The Future of Youtube Merch is 3D Printed](https://youtu.be/QBIULYwYCy0) · 2:47
+- [Filament Spools Suck. So We Made a Better One](https://youtu.be/y9EBTua_lss) · 7:38
+- [What is Angled.io? Free and Unlimited Manufacturing](https://youtu.be/6tFtMuMy6oE) · 5:12
+- [Real 3D Printed Products: LittleBots | 10 Original Robotics Products in 2 Years](https://youtu.be/plzcdgsNn4M) · 6:29
+- [How to Get a Job in 3d Printing](https://youtu.be/gKczfa3tXBo) · 6:06
+- [We made a MISTAKE! ..........................................(ON APRIL 1ST)](https://youtu.be/qOWqKVNtcEM) · 2:31
+- [We'll Pay You $100 to Start an Etsy Store](https://youtu.be/jgAXbOZepxk) · 5:40
+- [So You Wanna Build a GIANT 3D Print Farm?](https://youtu.be/_4d4Nn8tIfw) · 8:23
+- [Robots that Run 3D Printer Farms](https://youtu.be/rJZQ3lTIkpw) · 6:11
+- [We are Launching a 3D Printing API](https://youtu.be/2JdSw0hxvs4) · 8:01
+- [Is This Robot Going to Takeover Our 3D Print Farm?](https://youtu.be/GeFzJ7teFjk) · 1:30
+- [How Much Filament Does a Giant 3D Print Farm Use?](https://youtu.be/DNp6T611j3g) · 3:15
+- [Challenges of Creating a Hardware Startup | Slant 3D x Joule Case | Boise Entrepreneur Week 2022](https://youtu.be/S_FUH5VnFPE) · 38:43
+- [Mass Production 3D Printing - Production Manufacuting without the Molds](https://youtu.be/45_k5IJg7Oo) · 57
+- [The Future of Slant 3D: What Changes Are We Making At Our Giant 3D Print Farm?](https://youtu.be/5JKKIn1X1tQ) · 6:10
+- [The Future of Slant 3D: We are going to Start Making Some Changes](https://youtu.be/Inh6jZHAJOw) · 4:58
+- [What Are We Doing with a Giant 3D Print Farm?](https://youtu.be/Mka_MJmrgW0) · 3:46
+- [Empty Mega 3D Printing Farm Tour](https://youtu.be/htol2PMhSuE) · 7:45
+- [Why We Decided To Build Print Farms](https://youtu.be/aCH9iYOfiwM) · 8:49
+- [Slant 3D: Our Services](https://youtu.be/a_I98wqlpsU) · 1:06
+- [This Giant 3D Printer Farm Is The Future Of Manufacturing](https://youtu.be/JLnnQsMaJKY) · 2:04
+- [Moving a Giant 3D Printing Farm (Hundreds of 3D Printers)](https://youtu.be/IFGshDyDodU) · 2:27
+- [This Giant 3D Printing Farm is Too Small](https://youtu.be/x13YcJTmaI8) · 3:37
+- [How Does Slant 3D Manage So Many Machines?](https://youtu.be/ws-ae8krKV4) · 2:47
+- [How Does Slant 3D Keep Products Consistent?](https://youtu.be/wuoF0xLxZcM) · 4:25
+- [How Does Slant 3D Ensure Part Quality?](https://youtu.be/qD0vnoo5kh0) · 2:16
+- [NA](https://youtu.be/5me3iqpgB7I) · NA
+
+## How-to Design for Mass Production 3D Printing (174)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ9zfaZxqL4AHBrGHqTaU9lo
+
+- [Why 3D print layer lines are a gift](https://youtu.be/-jAf_tMPg0U) · 46
+- [Why 3D printing loves thick parts](https://youtu.be/zkRk1LsAFtw) · 1:25
+- [All the 3D Printing Tips](https://youtu.be/9Hp-VRO1hVQ) · 29:14
+- [For Hardware Founders](https://youtu.be/7gtWSciKZck) · 25:07
+- [Real 3D Printed Products  Cole Porter](https://youtu.be/WRcEK6OzMfY) · 8:01
+- [Real 3D Printed Products: Luke Edwin Action Cam Accessories](https://youtu.be/q-_HcS7_IY8) · 11:00
+- [When I Built Robots, I Couldn't Get Wheels](https://youtu.be/lzfQkK5Vg9g) · 10:56
+- [Real 3D Printed Products Lucky Critter](https://youtu.be/AhjcoZHJcxk) · 8:00
+- [Real 3D Printed Products Tidy Tool](https://youtu.be/GWUe3-7JpJU) · 12:30
+- [Why Did We Change the OilStick](https://youtu.be/KGfaM-p34PA) · 27
+- [Stop Using Supports for Overhangs](https://youtu.be/sk05HL0RLII) · 1:01
+- [Stop Letting Supports Fail Here](https://youtu.be/UP-GoonYvZk) · 54
+- [Force Solid Areas With This CAD Trick](https://youtu.be/CH0i818wz1o) · 1:13
+- [The Seven Deadly Sins of 3D Printing](https://youtu.be/iiCsQIN_PyQ) · 11:56
+- [Custom 3D Printed LEGO](https://youtu.be/3N4-VrLidX4) · 31
+- [Precision Printed Hull Lines](https://youtu.be/7HCY1GX6iTc) · 34
+- [Made to Fit Perfectly, 3D Printed Lids](https://youtu.be/DYnvg47Dn9E) · 24
+- [Most People Design 3D Printed Holes Wrong](https://youtu.be/8QT-Am7tQJ8) · 31
+- [The Best Way to Put Magnets in 3D Prints](https://youtu.be/PrDyMPC_lDg) · 28
+- [The Smart Way to Add Magnets to 3D Prints](https://youtu.be/oqEEq4sY6RI) · 31
+- [3D Printing Is More Than Just Printers](https://youtu.be/DzEmwTBdFwU) · 36
+- [Make Your 3D Printed Lids Fit Better](https://youtu.be/xXI3Qg_D8eU) · 26
+- [This Makes 3D Printed Lids Fit Better](https://youtu.be/hrpYulJLnQY) · 29
+- [Stop Gluing Magnets Into Your 3D Prints](https://youtu.be/BwUzOJ8B_H0) · 12:05
+- [We Stole This YouTuber's Product...To Optimize It](https://youtu.be/sVajcUicFjs) · 14:34
+- [10 Ways to Make Perfect 3D Printed Holes](https://youtu.be/3BIvSiuQVWQ) · 13:10
+- [What We Do At Slant 3D](https://youtu.be/ZhKbYk1geqQ) · 12:56
+- [6 Rafts You Have Never Seen! | Design for Additive Manufacturing](https://youtu.be/4LTkVb6rP84) · 15:45
+- [You are Designing Rafts Wrong!](https://youtu.be/QxQza5NMtXo) · 15:45
+- [How to Design Better Support Fins for 3D Printing](https://youtu.be/vnn4XeKQobs) · 16:48
+- [The Correct Way to Design Holes for 3D Printing](https://youtu.be/ip70-Tw6tBE) · 18:41
+- [6 Ways To Make Snap Fits for 3D Printing](https://youtu.be/rsfZgT3ZEI8) · 14:33
+- [You're Designing Handles Wrong | Design Better Handles for Mass Production 3D Printing](https://youtu.be/CjDpfGzLTmY) · 21:59
+- [Injection Molding is Killing Products](https://youtu.be/kQxuTknqNVI) · 16:31
+- [Why Slant 3D Needs to Build 1.5 Million 3D Printers](https://youtu.be/XLRMVVxOrcM) · 13:02
+- [We Made a Fake Dinosaur Fossil for a Bone Company](https://youtu.be/jIuApMPDcOc) · 19:28
+- [We May Have Made Print Farms Obsolete | SlantBox On Demand Inventory](https://youtu.be/4iqmtTk20ls) · 9:25
+- [How to Design Text for Mass Production 3D Printing](https://youtu.be/upf9ixYtDG4) · 18:13
+- [3D Printing Texturing  Premium Parts, Zero Extra Cost!](https://youtu.be/kP-ZjuBbRcg) · 39
+- [3D Printing Texture  Cut vs  Addition Explained](https://youtu.be/bahEMp0dTas) · 53
+- [3D Print Texture Hacks Premium Prints!](https://youtu.be/gzwY8Lqb9AU) · 16
+- [I Made a Round Ruler | Design for 3D Printing](https://youtu.be/Ilw96xcxDz4) · 23:56
+- [You Don't Use Fins Enough](https://youtu.be/6gPPAiqSkBc) · 9:00
+- [Some Gifts for Your 3D Printing Business](https://youtu.be/3mNjb7WEkZk) · 7:52
+- [How to Design a Cookie Cutter for Mass Production 3D Printing](https://youtu.be/oz51t5p9gXo) · 8:13
+- [NEVER Let Your Parts Warp Again](https://youtu.be/iPZoDltS30A) · 11:08
+- [Holes That Won't Break | Design for 3D Printing](https://youtu.be/UfJIMn4nvsA) · 6:11
+- [Hacking the IKEA SKADIS Pegboard | Design for 3D Printing](https://youtu.be/EoIlALcMJB8) · 10:59
+- [Can We 3D Print a Perfect Sphere?](https://youtu.be/m3Cxw-j19bU) · 12:28
+- [Can I Design a Perfect iPhone Standby Dock](https://youtu.be/QcqTncnBDAw) · 12:17
+- [Design Compliant Lids for Perfect Tolerance Every Time | Design for 3D Printing: Lids: Vol. 2](https://youtu.be/IZKh6lo9SP4) · 6:17
+- [Horizontal Pins with Perfect Tolerance | Design for 3D Printing](https://youtu.be/Iyxp_Rjz3wo) · 8:06
+- [Design Unbreakable Pins with Perfect Tolerances](https://youtu.be/uMA-Wt-z_BU) · 7:31
+- [How to Design a Print with Perfect Tolerance EVERY Time](https://youtu.be/XKrDUnZCmQQ) · 12:35
+- [10 Ways to Hide Layer Lines | Design 3D Printed Textures](https://youtu.be/pUabxkiJAdE) · 8:20
+- [The Easiest Way to Instantly 10x Your Print Quality](https://youtu.be/scv4am8kbqs) · 4:38
+- [How a Pro Designs a Cube for 3D Printing](https://youtu.be/3VUQd_Tl5x0) · 5:49
+- [Stop Using Slicer Supports | Design for 3D Printing](https://youtu.be/_R2E8VwyNz0) · 12:17
+- [STOP Filling Your Build Plate | Design for 3D Printing](https://youtu.be/ZpmiK0aY9VM) · 8:47
+- [Stop Needing Slicers](https://youtu.be/vWKBcGFmX3Y) · 14:29
+- [Is This the Perfect 3D Print?](https://youtu.be/JuJEnuLlJgk) · 8:13
+- [3D Print Better Fan Blades Without Wasting Filament | Design for 3D Printing](https://youtu.be/SWOnmWCi6bY) · 4:11
+- [How-to Make Your 3D Prints Heavy (Without Wasting Filament)](https://youtu.be/d0BGz4nRjus) · 6:58
+- [Best AI Tools for Designing 3D Printed Products](https://youtu.be/nYdWINEzRFs) · 8:53
+- [How-to Design Print in Place Hinges | Design for Mass Production 3D Printing](https://youtu.be/BWsUk1xSSn4) · 8:22
+- [Watch This Before You Sell 3D Printed Lamps](https://youtu.be/4WIfbKN-vkg) · 8:08
+- [We Created a Belt Holster for Your ZYN Can | Design for 3D Print on Demand](https://youtu.be/0mti_RY2WnA) · 4:33
+- [Design Your Own Snow Globes Using 3D Printing | DIY Snow Globe Kits](https://youtu.be/9GF9I_6FVdw) · 3:30
+- [We 3D Printed a Screwdriver Case for Linus Tech Tips | LTT Precision Multi-bit Screwdriver](https://youtu.be/-Ryo2uWkC4I) · 10:16
+- [Design Custom Cabinet Knobs Using 3D Printing](https://youtu.be/qXHjM_L3vi0) · 8:04
+- [Design Stronger Vase Mode Prints Using This Secret Technique | 3D Printed Blocks](https://youtu.be/mHRQkreuuDA) · 8:11
+- [This Box Keeps Out Water Without a Seal | Design for Mass Production 3D Printing](https://youtu.be/prMUfQ9y7Rk) · 4:30
+- [3D Printed Prosthetics: Affordable Solutions & New Business Opportunities](https://youtu.be/tt8dhTg-ysg) · 9:27
+- [Slant 3D Sample Brick Explained | Design for Mass Production 3D Printing](https://youtu.be/aWz1mz4hhu8) · 9:04
+- [Water-Resistant Vents for Industrial Applications | Design for Mass Production 3D Printing](https://youtu.be/bO39lWkaspA) · 9:55
+- [We Made Tinker Toys for Adults | 3D Printed Extrusion Brackets](https://youtu.be/csUGcIPNNkk) · 8:06
+- [Top 4 Springs You Can Design with 3D Printing](https://youtu.be/wpriGP45Unw) · 7:11
+- [Can We 3D Print Better Pumpkin Carving Tools?](https://youtu.be/yFUBXBoDT4I) · 9:39
+- [This Failed Shark Tank Product Could've Saved $750,000 with 3D Printing | Lugbug](https://youtu.be/BTIoITF3P8U) · 8:47
+- [We Solved Simone Giertz's Problem | 3D Printed Folding Hanger](https://youtu.be/GDEMxa4WdRw) · 12:29
+- [Designing an Ice Cream Scoop for Mass Production 3D Printing](https://youtu.be/fsCu2GKvoWI) · 8:12
+- [STOP Using Brims. CAD is So Much Better | Stop Using Slicer Settings](https://youtu.be/4GxZXxNraY0) · 9:48
+- [How to Make 3D Printed Feet for Your Designs](https://youtu.be/hSP9CkqhZSQ) · 5:04
+- [A Closer Look at Scott Yu-Jan's 3D Printed iPhone Dock | Real 3D Printed Products](https://youtu.be/b1RBo7f0Zb0) · 8:18
+- [Design Perfect Scoops for Mass Production 3D Printing](https://youtu.be/aih9ctXS0uU) · 8:16
+- [Design Rafts in CAD | Stop Using Slicer Settings](https://youtu.be/7KVh19WpOcc) · 8:03
+- [Reinforce Your Side Loops for Durable 3D Printed Parts](https://youtu.be/m1HG1nBTD0E) · 2:44
+- [Make the Best Organizer | Design for Mass Production 3D Printing](https://youtu.be/enj80Vc7i0s) · 4:23
+- [Dear Amazon: Here's Why Your 3D Printing Service Flopped and How We Can Fix It](https://youtu.be/1Qtw8SoL3u0) · 6:57
+- [You're Designing Parts Too Thin | Designing for Mass Production 3D Printing](https://youtu.be/as84ZBjdmxU) · 4:13
+- [How to Make a Good Product...with Calculators](https://youtu.be/MK90srPx8wI) · 29:29
+- [Sell MagSafe Charger Stands with 3D Print On Demand](https://youtu.be/kIFGtNMmxuM) · 5:03
+- [Types of Lids | Design for Mass Production 3D Printing](https://youtu.be/7YAylxQFe3k) · 5:51
+- [Print in Place Latch Mechanism | Design for Mass Production 3D Printing](https://youtu.be/4wRKmcWXEkw) · 7:09
+- [Mounted Enclosure Boxes | Design for Mass Production 3D Printing](https://youtu.be/lGnpz8q4STw) · 4:59
+- [3x Part Strength Without Slicer Settings | Design for Mass Production 3D Printing](https://youtu.be/Lq-SoGgKOcQ) · 4:07
+- [Stop Snapping Your Snap Fits | Design for Mass Production 3D Printing](https://youtu.be/_y8Yvu1FQIE) · 5:05
+- [Design & Sell a Minimalist Coffee Stand Using 3D Printing](https://youtu.be/Jps5YPF2iRU) · 4:57
+- [Create 3D Printed Clocks Easily | Design for Mass Production 3D Printing](https://youtu.be/Y0bk47STUf0) · 6:18
+- [Stop Gluing Your Prints the Old Way | Design for Mass Production 3D Printing](https://youtu.be/Nsv3YSTDYmA) · 5:24
+- [We 3D Printed a Coffee Maker | Design for Mass Production 3D Printing](https://youtu.be/QBg63t-Gk7s) · 5:40
+- [Secrets to Better 3D Printed Domes | Design for Mass Production 3D Printing](https://youtu.be/udEeJjzEQZI) · 4:18
+- [Camouflaging Electrical Enclosures | Design for Mass Production 3D Printing](https://youtu.be/mV-FWHjlwBk) · 4:07
+- [We Fixed the Dune Popcorn Bucket | Design for Mass Production 3D Printing](https://youtu.be/chULpzksGSQ) · 5:56
+- [Connect 3D Printed Parts | Design for Mass Production 3D Printing](https://youtu.be/djm5tCFn9S0) · 4:31
+- [We made a Better Piggy Bank | Design for 3D Print on Demand](https://youtu.be/KbKeCcvn6_s) · 7:28
+- [Simplify Assembly with Glue Slots | Design for Mass Production 3D Printing](https://youtu.be/qV1xXXbzM4Y) · 4:04
+- [Basic Design Tips to Lower Your Manufacturing Costs | High-Volume 3D Printing](https://youtu.be/-gm6hzbAqLk) · 3:06
+- [We Made a Better Spoon | Design for Mass Production 3D Printing](https://youtu.be/uCxRJxvsoe0) · 4:48
+- [We Made a Better Football  | Design for Mass Production 3D Printing](https://youtu.be/gPLX-qVDc-o) · 8:40
+- [Design Indestructible Enclosures | Design for Mass Production 3D Printing](https://youtu.be/3WvN8uVnSpU) · 5:22
+- [We Made a Better Stanley Cup | Design for Mass Production 3D Printing](https://youtu.be/hVPvaLmO8bo) · 6:30
+- [The Correct Orientation to Print Boxes | Design for Mass Production 3D Printing](https://youtu.be/8NKVNwVaZU0) · 5:59
+- [Designing Wheels Using Shapr3D's Parametric Modeling | Design for Mass Production 3D Printing](https://youtu.be/id_b-5kcIpo) · 18:19
+- [Better Horizontal Mounting Features | Design for Mass Production 3D Printing](https://youtu.be/FF4D_Moywgk) · 3:58
+- [Designing a Tape Dispenser for Mass Production 3D Printing](https://youtu.be/B6r8m93MNGQ) · 6:05
+- [Design Better Fillets for Mass Production 3D Printing](https://youtu.be/IrvxX0MtGMM) · 3:00
+- [8 Essential Design Rules for Mass Production 3D Printing](https://youtu.be/1n_R8shlGcs) · 5:47
+- [Threaded Holes & Inserts | Design for Mass Production 3D Printing](https://youtu.be/sza8wg5FIxQ) · 6:28
+- [Optimizing Your First Layer For Mass Production | Design for Mass Production 3D Printing](https://youtu.be/X8kqMaxwB4M) · 5:04
+- [The Secret Inside Mark Rober’s 3D Printed Nerf Blaster | Design of Compliant Mechanisms](https://youtu.be/O33g62Kwq9s) · 8:19
+- [Rods | Design for Mass Production 3D Printing](https://youtu.be/WfP-ZOnlFPM) · 3:48
+- [Impossible Gears | Design for Mass Production 3D Printing](https://youtu.be/vsYtffk44J0) · 8:49
+- [Design Better Holes | Improve Tolerances | Reduce Sagging | Design for Mass Production 3D Printing](https://youtu.be/Bd7Yyn61XWQ) · 7:49
+- [Upgrading Filament Extrusion Line | Design for Mass Production 3D Printing](https://youtu.be/oUTYhkFzn3w) · 4:57
+- [Improving Curved Surfaces | Design for Mass Production 3D Printing](https://youtu.be/ujAwxSx63FE) · 5:53
+- [Designing Panel Covers for Mass Production 3D Printing](https://youtu.be/DnPu7slvBVk) · 6:46
+- [Secrets to Better Surface Finish for 3D Printed Electrical Enclosures](https://youtu.be/W5WdUF4Y_FI) · 6:01
+- [Rounded Electrical Enclosures | Design for Mass Production 3D Printing](https://youtu.be/m20UPm0TOto) · 12:23
+- [We Made Dyson's Bladeless Fan for $25 | Design for Mass Production 3D Printing](https://youtu.be/VUjzKhgDdzk) · 7:38
+- [Ribs | Design for Mass Production 3D Printing](https://youtu.be/8vz9b0zNMVg) · 6:17
+- [Command Strip Wall Hooks | Design for Mass Production 3D Printing](https://youtu.be/W45TqjY51Zg) · 5:59
+- [Customizable Organizer Drawers | Design for Mass Production 3D Printing](https://youtu.be/CpQGNRWWXs8) · 11:49
+- [How-to Design a Product for Kickstarter with Mass Production 3D Printing | Massage Roller Kits](https://youtu.be/u97dyLy_FuE) · 8:22
+- [Can you 3D Print a Water Bottle? | Design for Mass Production 3D Printing](https://youtu.be/7-LP9UcdAWc) · 9:07
+- [Create Premium Retail Packaging | Design for Mass Production 3D Printing](https://youtu.be/WnkdxhW6TN0) · 6:05
+- [Command Strip Handles | Design for Mass Production 3D Printing](https://youtu.be/tb1yqVOyAM8) · 14:43
+- [Joining Features | Design for Mass Production 3D Printing](https://youtu.be/RTQjvYENR7w) · 9:25
+- [Birdhouses | Design for Mass Production 3D Printing](https://youtu.be/reIXSlL6mKA) · 10:25
+- [Corner Brackets | Design for Mass Production 3D Printing](https://youtu.be/NLeTvSaPJIs) · 8:41
+- [Lid Loops | Design for Mass Production 3D Printing](https://youtu.be/oYEV-ndgwdk) · 5:41
+- [These Cooling Vents are Impossible | Design for Mass Production 3D Printing](https://youtu.be/vcgsQyMSSiY) · 11:05
+- [3D Printed Golf Tees: Better, Stronger, and More Cost-Effective | Manufacturing Products](https://youtu.be/yz8bgl1qnMc) · 8:43
+- [Handle Variations Part 2: Design for Mass Production 3D Printing](https://youtu.be/ofUlxe7GfKI) · 10:42
+- [We 3D Printed a Hammer that Actually Works](https://youtu.be/qDcskdl16UM) · 9:43
+- [How Strong is a 3D Printed Ax?](https://youtu.be/4VU59XYuyhw) · 15:45
+- [3D Printing Basics: Understanding and Managing Support Material](https://youtu.be/WYQbxIVLz6Y) · 7:53
+- [Design Stronger 3D Printed Handles for Mass Production 3D Printing](https://youtu.be/lae6pyQQhrs) · 5:17
+- [Unique Handle Variations: Design for Mass Production 3D Printing](https://youtu.be/rUUq4kgi7t4) · 10:18
+- [Cavities Don't Help: Design for Mass Production 3D Printing](https://youtu.be/AURCtaRrUGM) · 6:43
+- [Designing Text for Mass Production 3D Printing](https://youtu.be/TH82TSjI67I) · 7:39
+- [Design Snap Fits for Mass Production 3D Printing](https://youtu.be/6DkCCOc5O1Y) · 4:25
+- [3D Printing Surface Finishes for Mass Production 3D Printing](https://youtu.be/FVZ5wAzNAB0) · 4:19
+- [Make any Wheel Your Need with Mass Production 3D Printing](https://youtu.be/0wXasxfPBi4) · 5:06
+- [5 Living Hinges for Mass Production 3D Printing](https://youtu.be/TiEyFle6lTM) · 6:05
+- [The Cost of Updating Injection Molded Designs](https://youtu.be/sYINVFCm-zI) · 23
+- [Alternative to Pins and Holes: Design for Mass Production 3D Printing](https://youtu.be/xog9YlMt9UU) · 5:41
+- [Design for Mass Production 3D Printing: Spool Holder Exploration](https://youtu.be/YMk7EfbemGY) · 35:34
+- [Design a Lamp for Mass Production 3D Printing](https://youtu.be/xEjtyA2b5I0) · 18:59
+- [Stop Tall Prints From Falling Over - Design for Mass Production 3D Printing](https://youtu.be/3Acks3Wzjjo) · 3:56
+- [Design Custom Electrical Enclosures for Mass Production 3D Printing](https://youtu.be/9ERY20MRJPo) · 11:59
+- [Design for Mass Production 3D Printing: Ethernet Switch Bracket](https://youtu.be/Wd0MR4sPcK0) · 9:22
+- [Layer Lines Don't Matter | Design Textures for Mass Production 3D Printing](https://youtu.be/jIanWhvsWMc) · 4:31
+- [3D Printing vs Injection Molding: From Design to Price](https://youtu.be/t0mCGcM2w7g) · 7:12
+- [These Free STL's are Better than Tree Supports](https://youtu.be/YL5lYEXbLDo) · 8:06
+- [Stop Using Brims, Do This Instead](https://youtu.be/MCcFMDv_4eo) · 4:33
+- [Easiest Way to Eliminate Supports | 3D Printing Design for Beginners](https://youtu.be/FMs-VGAu_PQ) · 4:03
+- [3D Printed Parts as Strong As Molded: Design for Mass Production 3D Printing](https://youtu.be/p-GuXDxQYkA) · 5:36
+- [How to Improve The Design of Your 3D Printed Parts Using Fillets](https://youtu.be/C0H_4fOm9CQ) · 4:04
+- [How to Design 3D Printed Parts for Auto Ejection | Design for Mass Production 3D Printing](https://youtu.be/SZwXREFoWKA) · 6:52
+- [The Power of Diagonals: Design for Mass Production 3D Printing 1](https://youtu.be/8TIhkxQNINY) · 5:46
+- [Design for 3D Printing: Grip Fins](https://youtu.be/yzg_NXM-NRs) · 5:21
+- [Best Design Tips for 3D Printing Production](https://youtu.be/NaQ_Sa1BaqU) · 6:31
+- [How to Design a Good Product](https://youtu.be/XszFvO1jiOo) · 4:33
+
+## 3D Printing Industry News (29)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ9EEh_ecnwBo0crt6ZzO0pW
+
+- [The Biggest 3D Print Farms in 2025](https://youtu.be/Mkg0bnbCDKo) · 12:16
+- [Filament Spools Suck. So We Made a Better One](https://youtu.be/y9EBTua_lss) · 7:38
+- [Bambu Lab's X1-Carbon 3D Printer: Who is this Company?](https://youtu.be/q9ILxNfLuME) · 6:39
+- [High Volume Resin 3D Printing - Formlabs Automation Ecosystem](https://youtu.be/VLpKiu2Epnc) · 6:52
+- [How to Get a Job in 3d Printing](https://youtu.be/gKczfa3tXBo) · 6:06
+- [The Story of Desktop Metal ($DM) - Building a Giant 3D Printing Company](https://youtu.be/zi7ZvhiVqNw) · 6:21
+- [Fast Radius Declares Bankruptcy - 3D Printing News](https://youtu.be/Z821LhRr4tg) · 6:04
+- [Creality Announces K1 Series | Markforged Infringement Cases | 3D Printing in Military Sectors](https://youtu.be/lJ99ytunTzk) · 3:40
+- [We'll Pay You $100 to Start an Etsy Store](https://youtu.be/jgAXbOZepxk) · 5:40
+- [Carbon 3D Debuts New Automation Suite for Dental Labs | 3D Printing Industry News](https://youtu.be/QsO0HFFHgMk) · 2:11
+- [Ghost Kitchens Meet Ghost Factories: How Mr Beast Could Change Manufacturing](https://youtu.be/wDyDxCO4W1U) · 2:18
+- [This 3D Printing Company is Using YOU for Free Marketing](https://youtu.be/AHnO7pWL-CM) · 2:16
+- [3D Printing's High-Speed Future | CBAM 25 Release | Wohlers Report 2023 | 3D Printing News Roundup](https://youtu.be/WsOpTRl8s9Y) · 4:22
+- [3D Hubs: The Fall of Crowdsourced 3D Printing](https://youtu.be/YVDWiyT8Adc) · 4:33
+- [The Story of Prusa Research](https://youtu.be/yoRJZEnmH2E) · 12:32
+- [Massivit 3D Secures $4.95M in Capital Raising | 3D Printing Industry News](https://youtu.be/7q9rfbSvZwc) · 1:40
+- [Reacting to the LTT Screwdriver: Making Products](https://youtu.be/F9k8MFvd-5g) · 21:26
+- [Should We Start Making Filament, 3D Systems' Fined, & Stratasys Buyout Attempt](https://youtu.be/wbOSENFpuz4) · 19:45
+- [Can 3D Printing Solve America's Labor Crisis?](https://youtu.be/Xb-NOpQNok0) · 6:28
+- [3D Printing A Rocket | Relativity Space And How to Turn Thousands of Parts in a Couple Days](https://youtu.be/JjRqbu54r6Y) · 6:36
+- [We are Launching a 3D Printing API](https://youtu.be/2JdSw0hxvs4) · 8:01
+- [Cut Costs & Reduce Waste: The 3D Printing Solution for Toy Manufacturing](https://youtu.be/s-S4AFi2HX8) · 7:26
+- [That Time FDM 3D Printing Saved Tesla's Model Y](https://youtu.be/aV2tv7GJ1-s) · 3:05
+- [Meta 3D Printing VR Goggles for the Metaverse? Can We Use More Buzzwords?](https://youtu.be/3uV9lyeRvnY) · 5:44
+- [Did Patents Slow Innovation in 3D Printing?](https://youtu.be/cN0Qm8b0kRs) · 4:20
+- [What Does AI Generated Art Mean for 3D Printing?](https://youtu.be/hMIqAHtL9Do) · 4:54
+- [3D Printing Is Legal Now!?](https://youtu.be/RQ-4nwl6ino) · 2:27
+- [First Thoughts on Ultimaker/Makerbot Merger](https://youtu.be/nzmjNOvCidQ) · 3:11
+- [Hasbro Will Turn You Into An Action Figure](https://youtu.be/0vJYEkyvHDQ) · 2:32
+
+## Tips for Building 3D Print Farms (73)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ_8uuNGONP1IoGw5Use91-D
+
+- [The Biggest 3D Print Farms in 2025](https://youtu.be/Mkg0bnbCDKo) · 12:16
+- [Layer Lines Don't Matter | Design Textures for Mass Production 3D Printing](https://youtu.be/jIanWhvsWMc) · 4:31
+- [Why We Only Use FDM Printing for Mass Production](https://youtu.be/QOaHPO6Mxdo) · 6:17
+- [What If We Made a 3D Printer?](https://youtu.be/eZ7iU2Sqk9Q) · 17:41
+- [White Filament Will Destroy Your 3D Printer](https://youtu.be/22p4ThOfEO0) · 3:31
+- [S25 Desktop Filament Extruder - A Year Later](https://youtu.be/uziOmehaQpE) · 4:24
+- [We Solved the Biggest Problem in 3D Printing](https://youtu.be/RUnvd3xVbpk) · 6:28
+- [These Free STL's are Better than Tree Supports](https://youtu.be/YL5lYEXbLDo) · 8:06
+- [5 Filament Flaws Killing the 3D Printing Industry](https://youtu.be/uIYkOlyEXJM) · 12:13
+- [So You Wanna Build a GIANT 3D Print Farm?](https://youtu.be/_4d4Nn8tIfw) · 8:23
+- [Those Clicks!! Get your Oil Sticks Today!](https://youtu.be/KDVwSQX2uQ8) · 6
+- [The Oil Stick Click!](https://youtu.be/jepQIisqVmY) · 7
+- [Is Makerworld a SCAM?](https://youtu.be/Qs7vzcpKm70) · 18:15
+- [Why is Filament so Expensive? Explained](https://youtu.be/qJ_EXlgd17c) · 4:50
+- ["Never-Before-Seen" Look at Our Latest 3D Printer Design | Mass Production 3D Print Farm](https://youtu.be/swcseIW-ODU) · 1:21
+- [This Filament Extruder Costs $12,000...How Well Does It Work?](https://youtu.be/ONAVJE4iE1A) · 5:37
+- [Home 3D Printers Will Never Work](https://youtu.be/zj5Ow9_g6Mw) · 3:43
+- [The Thing Stopping 3D Printed Spare Parts](https://youtu.be/7MujrVzznRY) · 5:24
+- [Mass Producing 100,000 Parts and Beyond with 3D Printing](https://youtu.be/38yDjGnfugo) · 2:30
+- [The Problem With "Bed Slinger" 3D Printers](https://youtu.be/iWHBH_T-xqI) · 4:36
+- [Prototypes are Easy. Production is Hard.](https://youtu.be/zgqsxcreqBs) · 3:47
+- [The Cost of Mass Production 3D Printing Explained](https://youtu.be/0zLWaEarbj4) · 7:37
+- [How to Get a Job in 3d Printing](https://youtu.be/gKczfa3tXBo) · 6:06
+- [Prototyping is the Worst 3D Printing Business](https://youtu.be/XMRzugdqqM0) · 3:43
+- [Design for Mass Production 3D Printing: Ethernet Switch Bracket](https://youtu.be/Wd0MR4sPcK0) · 9:22
+- [3D Printed Parts as Strong As Molded: Design for Mass Production 3D Printing](https://youtu.be/p-GuXDxQYkA) · 5:36
+- [Revolutionary Oil Stick  Smooth, Mess Free Lubrication Solved!](https://youtu.be/r4ohwW2YFiU) · 37
+- [Oil Stick Putting In The Work Around The Factory!](https://youtu.be/GwgOOfkE6j8) · 9
+- [Why Large-Scale 3D Print on Demand is So Hard](https://youtu.be/aXWTpiT87PY) · 6:29
+- [Pie's the Limit: The Recipe to a Bigger Future in 3D Printing](https://youtu.be/l6yfOYDKwvM) · 1:57
+- [AVOID These Common Mistakes with 3D Printed Products](https://youtu.be/sQflKQHDGsI) · 4:58
+- [Making More Oil Sticks!](https://youtu.be/I13XtzzHF9U) · 18
+- [Even The Coding Machine Needs Oil Sometimes!](https://youtu.be/DQiUhQwYqbc) · 12
+- [A Bunch of 3D Printers do not a Print Farm Make](https://youtu.be/tnWW0kZw8OY) · 4:09
+- [How to Design 3D Printed Parts for Auto Ejection | Design for Mass Production 3D Printing](https://youtu.be/SZwXREFoWKA) · 6:52
+- [How To Use PETG in Mass Production 3D Printing](https://youtu.be/vE0806yUq7U) · 5:47
+- [How Much Filament Does a Giant 3D Print Farm Use?](https://youtu.be/DNp6T611j3g) · 3:15
+- [This 3D Printing Company is Using YOU for Free Marketing](https://youtu.be/AHnO7pWL-CM) · 2:16
+- [Customizability in 3D Printing is kind of Pointless.](https://youtu.be/lnVX6dRx8ig) · 4:48
+- [Testing the OilStick in Random Places.](https://youtu.be/Dqla0Zv3Jyw) · 13
+- [The Engineering Miracle of Mass Production](https://youtu.be/9JC8KOVKoIE) · 9:03
+- [How to Lower Your Mass Production 3D Printing Costs](https://youtu.be/5GnzmeDFNGk) · 4:55
+- [The Problems with "Made in the USA"](https://youtu.be/NQxWgWtbUpI) · 9:39
+- [Oil Stick Putting In The Work Around The Factory!](https://youtu.be/mlPHSUoSQUo) · 18
+- [Best Design Tips for 3D Printing Production](https://youtu.be/NaQ_Sa1BaqU) · 6:31
+- [CAD vs Slicer. What to rely on when mass producing a part with 3D Printing.](https://youtu.be/rszX16LFW3U) · 3:13
+- [Why We Turn Down Clients](https://youtu.be/aoUGs_k_Oq8) · 7:14
+- [Things to Consider When Using PLA For Mass Production 3D Printing](https://youtu.be/GRlX27WgySQ) · 5:00
+- [In Honor of the Mundane | Manufacturing Quality Products](https://youtu.be/saWY5c_CcFg) · 6:12
+- [Smart Oil Dispenser: No Drips, Perfect Pour!](https://youtu.be/CdZbzIlmr4g) · 43
+- [Mass Production 3D Printing With Ultraviolet Resistant Materials](https://youtu.be/nF5k_tmQ7k0) · 3:45
+- [The Future of Youtube Merch is 3D Printed](https://youtu.be/QBIULYwYCy0) · 2:47
+- [Mass Producing Custom Electronics Enclosures With 3D Printing Farms](https://youtu.be/MiCRp2uV1MM) · 7:46
+- [The Problem With Mass Production Metal 3D Printing](https://youtu.be/iCIUWumbdmE) · 6:00
+- [Why Print Farms Need to Build Their Own Printers](https://youtu.be/hjRn8-5y4ck) · 4:17
+- [Some Notes on NDAs & Trust in Manufacturing](https://youtu.be/A4IEE2dWWMI) · 4:45
+- [Avoid These Common Mistakes for a Better Manufacturing Partnership](https://youtu.be/EWFushoVoc4) · 6:33
+- [How Does Slant 3D Manage So Many Machines?](https://youtu.be/ws-ae8krKV4) · 2:47
+- [Why FDM Printer Farms For Mass Production](https://youtu.be/3WyRaZF5Dig) · 8:18
+- [What are the Most Common Materials Used in 3D Printing?](https://youtu.be/ELnO2c1nF8U) · 3:16
+- [Why Slant 3D Uses an FDM Printing Process](https://youtu.be/ID--lh1LEnE) · 3:00
+- [Challenges of Creating a Hardware Startup | Slant 3D x Joule Case | Boise Entrepreneur Week 2022](https://youtu.be/S_FUH5VnFPE) · 38:43
+- [There Is Not A 3D Printer Made For 3D Printer Farms](https://youtu.be/0flrGublPIE) · 4:26
+- [How Does Slant 3D Keep Products Consistent?](https://youtu.be/wuoF0xLxZcM) · 4:25
+- [How Does Slant 3D Ensure Part Quality?](https://youtu.be/qD0vnoo5kh0) · 2:16
+- [3D Printing Has A BIG Supply Problem...But It's Not What You Think It Is.](https://youtu.be/DiupjIdI3KQ) · 5:37
+- [Does Slant3D Do Mass Production Metal 3D Printing?](https://youtu.be/AM3wRfSvtLs) · 7:20
+- [How 3D Printing Can Use the Same Material but Create Different Properties.](https://youtu.be/pZLxi9OaFLg) · 2:32
+- [Why FDM is the Cheapest Form of 3D Printing](https://youtu.be/wTuWXqdfJ7s) · 2:39
+- [Every Primary 3D Printing Process Explained](https://youtu.be/udWS6ZKoKZY) · 3:21
+- [NA](https://youtu.be/5me3iqpgB7I) · NA
+- [Print Farms With More Than 1000 Machines! The Biggest 3D Print Farms in 2026](https://youtu.be/CPj4tsABUiU) · 12:07
+- [We Built a Fake Competitor | 3D Printer Bans | Slant Podcast Ep. 186](https://youtu.be/ylQCGHWdZIQ) · 1:11:13
+
+## Troubleshooting 3D Printing Problems (6)
+https://www.youtube.com/playlist?list=PLkUv8_afCbJ8Wq5kij8iuNhLIZTMklnbi
+
+- [Troubleshooting 21 Different 3D Printing Problems](https://youtu.be/ZgrlGfftm0k) · 23:48
+- [3D Printer Problems: How To Fix Print Separation](https://youtu.be/Z-HMXuXWBfk) · 1:25
+- [3D Printer Problems: How To Fix Prints Not Sticking To The Print Bed](https://youtu.be/fYOHFutTgT0) · 2:07
+- [3D Printer Problems: How To Fix Extrusion Skipping](https://youtu.be/abFAQGlhTgk) · 1:19
+- [3D Printer Problems: How To Fix Single Layer Skipping](https://youtu.be/H5zCxJJy3Ks) · 1:27
+- [3D Printer Problems: How To Deal With Overhangs](https://youtu.be/sZZyOd1iYcM) · 1:39
+
+## Tutti i video (dal più recente)
+
+- [Print Farms With More Than 1000 Machines! The Biggest 3D Print Farms in 2026](https://youtu.be/CPj4tsABUiU) · 12:07
+- [AI 3D Models are Getting SUPER Cheap | 3D Printing Thousands of Parts Per Day | Slant Podast 185](https://youtu.be/sNILlMuEMt8) · 44:32
+- [Is Makerworld a SCAM?](https://youtu.be/Qs7vzcpKm70) · 18:15
+- [Bambu Didn't Do Anything | Warren Buffet | How Fast Does a Company Need to Grow | Slant Podcast #184](https://youtu.be/YT6E2a5umbY) · 56:00
+- [What If We Made a 3D Printer?](https://youtu.be/eZ7iU2Sqk9Q) · 17:41
+- [Bambu Lab P3C | Black Friday | The Founder Paradox | Slant Podcast Ep. 183](https://youtu.be/2Sme59AeC5U) · 46:43
+- [Why Every 3D Printing Company Fails](https://youtu.be/R5hYsWMXZ6c) · 21:24
+- [WE STOLE OUR PRODUCT BACK](https://youtu.be/FE_LlGFYsvw) · 2:06
+- [Bambu Circle | AI Built a 3D Printing Business in a Weekend | Ep  182](https://youtu.be/I1i07whXw9k) · 56:04
+- [10x The Strength of Your 3D Prints](https://youtu.be/9-7Ky6kjXkk) · 10:38
+- [WE GOT ROBBED!](https://youtu.be/UJl3w7Ety88) · 2:28
+- [$15M 3D Printing Facility | Bambu for Clicks | Nikon & Army | Ep. 181](https://youtu.be/654Q8w4CMZE) · 38:39
+- [How We Built OilStick in the USA](https://youtu.be/XmECuT7beQg) · 24:45
+- [H3C Reaction | We Paid $10K to Portals Designers | MultiColor Doesn't Work | Slant 3D Podcast Ep.180](https://youtu.be/vkPNTEQhTz8) · 49:21
+- [We Cloned Every Model Generation Tool and Made Them Free](https://youtu.be/SD8ji9fRXeU) · 8:06
+- [Vertical Integration is Stoopid | Bambu H3C | Slant 3D Podcast Ep: 179](https://youtu.be/qKPc4PHGXPY) · 41:13
+- [How The Banana Became The Best Product Ever](https://youtu.be/9vWNItdEBrM) · 16:28
+- [AI Made a Free Clone of Fusion | 1 Million 3D Printed Parts | Ep. 178](https://youtu.be/EffPB8N9Mj0) · 45:14
+- [Compliant Hinges: Design for Mass Production 3D Printing](https://youtu.be/YG_8wYoxVfs) · 15:02
+- [Formlabs' $700 Resin Printer | 15,000 Machine Chinese Print Farms | Slant 3D Podcast Ep. 177](https://youtu.be/C1Dewgx3BPU) · 50:19
+- [From Photo to 3D Printed Product With AI](https://youtu.be/HTw6nbUBWdw) · 9:41
+- [Excellence is not Hard | Bambu Wins Lawsuit | Slant 3D Podcast Ep. 176](https://youtu.be/NvFNqueWDSk) · 36:55
+- [All the 3D Printing Tips](https://youtu.be/9Hp-VRO1hVQ) · 29:14
+- [Flying Wings and AI Is Replacing the Software We Use | Slant 3D Podcast Ep. 175](https://youtu.be/3cjnyL0_fMI) · 59:36
+- [For Hardware Founders](https://youtu.be/7gtWSciKZck) · 25:07
+- [Bambu Lab Is Leaving 3D Printing? | AI Management | Slant 3D Podcast Ep. 174](https://youtu.be/g8tBM83Ml24) · 53:13
+- [Real 3D Printed Products  Cole Porter](https://youtu.be/WRcEK6OzMfY) · 8:01
+- [Manufacturing Is 5 Years Behind | AI CAD Is Getting Real | Slant 3D Podcast Ep. 173](https://youtu.be/9YjYcNXRS30) · 1:00:52
+- [Real 3D Printed Products: Luke Edwin Action Cam Accessories](https://youtu.be/q-_HcS7_IY8) · 11:00
+- [Elon Said I'm Wrong | Print Software Sucks | Interview with 3D Print Stop | Slant 3D Podcast Ep. 172](https://youtu.be/eABVqXxEMlQ) · 1:42:17
+- [When I Built Robots, I Couldn't Get Wheels](https://youtu.be/lzfQkK5Vg9g) · 10:56
+- [Simplicity Requires Killing Your Ego | AI, 3D Printing Growth | Slant 3D Podcast 171](https://youtu.be/hv83hyGrG18) · 1:00:09
+- [Real 3D Printed Products Lucky Critter](https://youtu.be/AhjcoZHJcxk) · 8:00
+- [AI 3D Models Are About to Get Good | Bambu UV Printers | Slant 3D Podcast Ep. 170](https://youtu.be/9Ig8pCYZuQs) · 49:43
+- [Real 3D Printed Products Tidy Tool](https://youtu.be/GWUe3-7JpJU) · 12:30
+- [Making a Full-Time Income on Portals | Luke Edwin Interview | Slant 3D Podcast Ep. 169](https://youtu.be/hjOy_v8d9BQ) · 1:52:09
+- [The Seven Deadly Sins of 3D Printing](https://youtu.be/iiCsQIN_PyQ) · 11:56
+- [OilStick Can't Stay in Stock | Interview with a 3D Printing Retail Store | Slant 3D Podcast 168](https://youtu.be/FrHKtC6wK0E) · 50:48
+- [Life on the Farm #1 | What Slant 3D Does all Week](https://youtu.be/3rMisng-_4w) · 9:55
+- [LEGO vs Injection Molding | 3D Systems CEO Steps Down | AI CAD Advances | Slant 3D Podcast 167](https://youtu.be/v0g0VyVdfGI) · 33:53
+- [We Made a Better LEGO (For 3D Printing)](https://youtu.be/7SY4Vd8Gb80) · 17:27
+- [Bambu For Clicks | Meshy Undervalued at 1.5 Billion | Carbon Fiber in Portals | Slant 3D Podcast 166](https://youtu.be/Eken0Tw6PQQ) · 34:18
+- [We Made a Knob for SmarterEveryDay to Print Millions](https://youtu.be/F3ViXSLH_ZM) · 12:51
+- [INDX Leaked | Does Spool Recycling Work? | Interview with Womp | Slant Podcast Ep. 165](https://youtu.be/Yc3sJO6uKjg) · 1:11:57
+- [Functional Prints We Use In Our Print Farm Everyday](https://youtu.be/KRsRfyCOXZg) · 9:47
+- [Vibe Coded TinkerCAD | Adidas Flubbed 3D Printed Shoes | 20% Price Cut | Slant Podcast Ep. 164](https://youtu.be/Zung_-1QS5w) · 33:57
+- [Stop Gluing Magnets Into Your 3D Prints](https://youtu.be/BwUzOJ8B_H0) · 12:05
+- [What Would It Take to Build a 3D Printer Fully in the USA | Slant Podcast Ep 163](https://youtu.be/qNSk1rNlniA) · 43:37
+- [We Stole This YouTuber's Product...To Optimize It](https://youtu.be/sVajcUicFjs) · 14:34
+- [3D Prints without Supports | Customer Service Isn’t a Cost | Slant Podcast Ep. 162](https://youtu.be/GXRoIB1BNXs) · 49:53
+- [Slant 3D Reacting to Negative Comments](https://youtu.be/6WqCXSoTlbc) · 29:31
+- [First 3D Print Sale in 7 Days | China Export Ban | Manufacturing Boom | Slant 3D Podcast Ep 161](https://youtu.be/IFuykMlUYNk) · 48:05
+- [10 Ways to Make Perfect 3D Printed Holes](https://youtu.be/3BIvSiuQVWQ) · 13:10
+- [3D Printing Will Replace Injection Molding | Interview with InventWithMe | Slant3D Podcast Ep 160](https://youtu.be/6brR9qTiwsc) · 1:37:33
+- [What We Do At Slant 3D](https://youtu.be/ZhKbYk1geqQ) · 12:56
+- [Teleport Gets More Colors | 3D Printed Humanoids and Datacenters | Slant 3D Podcast 159](https://youtu.be/l8ElaiQgAp0) · 26:28
+- [6 Rafts You Have Never Seen! | Design for Additive Manufacturing](https://youtu.be/4LTkVb6rP84) · 15:45
+- [Selling Your 3D Printing Business | Slant3D + ToolTrace.ai | Jury Duty  | Slant 3D Podcast Ep 158](https://youtu.be/JQ9XlY02FtY) · 1:16:58
+- [How to Design Better Support Fins for 3D Printing](https://youtu.be/vnn4XeKQobs) · 16:48
+- [We Will Replace Bambu...Advertising Dollars | Dealing with CopyCats | Slant 3D Podcast Ep 157](https://youtu.be/wFzF6Jn5A64) · 50:27
+- [The Correct Way to Design Holes for 3D Printing](https://youtu.be/ip70-Tw6tBE) · 18:41
+- [3D Printed Rockets | SendCutSend Raises $110M | Slant 3D Podcast Ep 156](https://youtu.be/bPoZ204QrIA) · 41:06
+- [6 Ways To Make Snap Fits for 3D Printing](https://youtu.be/rsfZgT3ZEI8) · 14:33
+- [BambuLab Went Too Far | Peopoly Giga | Slant 3D Printer? | Slant 3D Podcast Ep 155](https://youtu.be/UO4CplEhdaE) · 43:04
+- [You're Designing Handles Wrong | Design Better Handles for Mass Production 3D Printing](https://youtu.be/CjDpfGzLTmY) · 21:59
+- [Portals Pay’s $2K to Designers | Biggest Mistakes | 3D Printing News | Podcast Ep 154](https://youtu.be/e6ZFwmuACAg) · 51:00
+- [Injection Molding is Killing Products](https://youtu.be/kQxuTknqNVI) · 16:31
+- [Talking BumpMesh and Youtube with CNC Kitchen | 3D Printing News |  Slant 3D Podcast Ep 153](https://youtu.be/2tgZWCoPZOw) · 1:22:12
+- [Why Slant 3D Needs to Build 1.5 Million 3D Printers](https://youtu.be/XLRMVVxOrcM) · 13:02
+- [We Made a Fake Dinosaur Fossil for a Bone Company](https://youtu.be/jIuApMPDcOc) · 19:28
+- [We Built a Parts Platform for Robot AI Companies | Print Farms Are Dead | Slant 3D Podcast Ep 151](https://youtu.be/M5RPQFsS1Js) · 42:56
+- [We May Have Made Print Farms Obsolete | SlantBox On Demand Inventory](https://youtu.be/4iqmtTk20ls) · 9:25
+- [NanoDimension Becomes Markforged? | Bambu in Title for Clicks | Shipping Oilsticks | Ep 150](https://youtu.be/JRDS2CrqOZI) · 37:06
+- [How to Design Text for Mass Production 3D Printing](https://youtu.be/upf9ixYtDG4) · 18:13
+- [X1 Is Dead | AI 3D Models Are Rising | Patents Don’t Matter | Slant 3D Podcast Ep 149](https://youtu.be/Ju9YqTfexSI) · 39:02
+- [OilStick 3D Printer Lube | $13 PCTG Progress Tangled Tuff | Slant 3D Podcast Ep 148](https://youtu.be/oDlEFrOx2Jc) · 46:52
+- [We Solved the Biggest Problem in 3D Printing](https://youtu.be/RUnvd3xVbpk) · 6:28
+- [Are 2KG Spools Better? | 3D Printing $110 Billion |  Slant 3D Podcast 147](https://youtu.be/m0IwEejOz4I) · 44:30
+- [Vibe Coding 5 Apps Using a 3D Printing API](https://youtu.be/94OHmmC8-PE) · 22:33
+- [What is Teleport by Slant 3D?](https://youtu.be/Hza4xhLRFns) · 6:12
+- [Apple Might 3D Print the iPhone | Is Teleport Too Early? | Slant 3D Podcast 146](https://youtu.be/HULuyEVVVP0) · 52:13
+- [I Made a Round Ruler | Design for 3D Printing](https://youtu.be/Ilw96xcxDz4) · 23:56
+- [A Few Terrible US Manufacturing Stories! (Also Labubu is Suing Bambu) | Slant 3D Podcast 145](https://youtu.be/kxLVFTNPHPk) · 40:57
+- [Ribs and Trusses are Made Wrong in 3D Printing](https://youtu.be/OcxfQeeKn-s) · 5:11
+- [What is Slant 3D's Evil Masterplan? | 10K Print Farms Becoming Common  | Slant 3D Podcast 144](https://youtu.be/qA40bnZD1g8) · 51:28
+- [Scrub Daddy, We Designed Some New Products For You!](https://youtu.be/BK9EYa8_xYY) · 8:32
+- [Toy of the Year is 3D Printed | Lululemon Added 3D Printed Items to Stores | Slant 3D Podcast 143](https://youtu.be/J8SdnHrjyIM) · 26:05
+- [18 Million Dollar Fidget Toys | Real 3D Printed Products: Wigglitz](https://youtu.be/ofFRB6MfbZs) · 9:29
+- [Stop Pausing to Insert Stuff](https://youtu.be/WMbmDfGEygk) · 7:49
+- [AI 3D Modeling is Really Good! But robots no work | Slant 3D Podcast 142](https://youtu.be/sK6dxSQBAU0) · 48:27
+- [We Made 10 New Products for This Brand](https://youtu.be/hEosNrWR0LA) · 14:03
+- [You Don't Use Fins Enough](https://youtu.be/6gPPAiqSkBc) · 9:00
+- [Royalties for 3D Printed Products | $13 PCTG aka TUFF Filament | Slant 3D Podcast 141](https://youtu.be/6fdfwGulpfM) · 54:59
+- [We Redesigned This Injection Molded Product for Mass-Production 3D Printing](https://youtu.be/uvnJ9E7_VWA) · 9:10
+- [This Will Stop 3D Model Theft](https://youtu.be/yzsVy1KTsyI) · 9:42
+- [5 Million Printers Shipped Last Year! | We Are Making PCTG | Slant 3D Podcast 140](https://youtu.be/PCwRMYFdsZE) · 39:25
+- [We Redesigned This Viral 3D Printed Koozie](https://youtu.be/cbtVDk3R6XI) · 9:36
+- [We dropped 100 Free Cookie Cutter Files in Teleport | 3D Printing Pew Bill Explained |Podcast Ep 139](https://youtu.be/CotLZE7-ca8) · 42:00
+- [We Redesigned This YouTuber’s Product — Evariste](https://youtu.be/vkMYsbhfVbg) · 11:02
+- [These Industrial 3D Printed Mixers are Impossible  | How To Do Sales | Slant 3D Podcast Ep 138](https://youtu.be/422Tlfy5520) · 47:42
+- [How to Eliminate Shrink Lines](https://youtu.be/d61u_lKFa-U) · 11:38
+- [I Tried to Design the Perfect 3D Printed Drawer | Design for Mass Production 3D Printing](https://youtu.be/cdyqNocFCpQ) · 11:23
+- [Slant 3D 2025 Report Card | What’s Next in 2026 | Slant 3D Podcast Ep 137](https://youtu.be/sWsb3V3y2aU) · 34:23
+- [10 Hours of How to Design for Mass Production Printing | Product Design and DFAM](https://youtu.be/Neop_O2jMkk) · 10:56:03
+- [A Brief Look at 2025 | Slant 3D Podcast Ep 136](https://youtu.be/ZLompiopmBI) · 13:38
+- [Some Gifts for Your 3D Printing Business](https://youtu.be/3mNjb7WEkZk) · 7:52
+- [How to Design a Cookie Cutter for Mass Production 3D Printing](https://youtu.be/oz51t5p9gXo) · 8:13
+- [$300K Per Month 3D Printing Business | Interview with STLFlix Founder | Podcast Ep 135](https://youtu.be/b85kIuNkgk4) · 2:05:43
+- [Is There Lead in 3D Printed Cookie Cutters?](https://youtu.be/2lccrQTAu5A) · 10:27
+- [We Rebuilt the Teleport 3D Print Service 6 Times](https://youtu.be/g_1Q3A8DgYw) · 11:29
+- [Unboxing 3D Printed Etsy Products | Interview with Mitch Debora CEO of Mosaic | Podcast Ep 134](https://youtu.be/YHDcBUwsGuU) · 1:43:52
+- [Make Prints Super Strong without Slicer Settings - Compilation of Micro Features](https://youtu.be/R0w4GmVX7xM) · 41:00
+- [Brims, Rafts & Supports — The RIGHT Way to Design 3D Printed Parts](https://youtu.be/3AZWuVRUh2c) · 30:10
+- [Does Campbells 3D Print Chicken? E3D High Flow Nozzle | Pawel Slusarczyk | Podcast Ep 133](https://youtu.be/e-yIth7XZgc) · 1:39:46
+- [Gyraline: 3D Printed Part Beats a $100K Tool | Massive 3D Printing Changes | Podcast Ep 132](https://youtu.be/lSCcJ2oTZZY) · 1:10:32
+- [5 Real 3D Printed Products You Didn’t Know Existed](https://youtu.be/4jCKAiTWJB8) · 34:52
+- [INDX vs Vortek | 3D Printed Apple Watch | Zach Hartley Interview | Podcast Ep 131](https://youtu.be/WE7ayz_FmZo) · 1:10:07
+- [Ultimate Guide to Connecting 3D Printed Parts | Pins, Fins, Slots, & Snaps](https://youtu.be/vsHpiHhB3RU) · 32:30
+- [3D Printing API | Lots of News and No News | Shopnation Redux | Your Questions | Podcast Ep 130](https://youtu.be/llK_ck71iy0) · 1:46:34
+- [20+ Ways to Make Your 3D Prints Stronger | Design for 3D Print on Demand](https://youtu.be/81qmDc5unYM) · 22:49
+- [This 3D Printing Company Sold for $100 Million | Interviewing a Yamaha Engineer | Podcast Ep 129](https://youtu.be/jmRLRmpUuTc) · 1:53:13
+- [Designing Everyday Products for 3D Printing](https://youtu.be/rNTBjT49OqU) · 29:56
+- [3D Prints in Target | There's So Much to Create | 3D Printed Shoes | Podcast Ep 128](https://youtu.be/WRBxra7-rUI) · 44:00
+- [NEVER Let Your Parts Warp Again](https://youtu.be/iPZoDltS30A) · 11:08
+- [Holes That Won't Break | Design for 3D Printing](https://youtu.be/UfJIMn4nvsA) · 6:11
+- [Why Portals Will Fail | Internships at Slant 3D | Phillips Lamp Factory | 3D Print Podcast Ep 127](https://youtu.be/h53UDSZvBuQ) · 53:32
+- [Bambu Lab P2S | Teleport & Portals Got WAY Better | Productive Creativity | 3D Print Podcast Ep 126](https://youtu.be/bv3srstvuEQ) · 42:24
+- [Hacking the IKEA SKADIS Pegboard | Design for 3D Printing](https://youtu.be/EoIlALcMJB8) · 10:59
+- [AI... Also $1,000 to Students | 3D Printing Podcast Ep 125](https://youtu.be/a9jZh2cXbRk) · 1:00:50
+- [3D Printed Sneakers | 3D Printed Rocket | Why Do Ads Suck? | 3D Printing Podcast Ep 124](https://youtu.be/UbIdvfGDG-E) · 48:07
+- [Can 3D Printing Save the NFL?](https://youtu.be/nmLX3M13ctY) · 13:57
+- [Can We 3D Print a Perfect Sphere?](https://youtu.be/m3Cxw-j19bU) · 12:28
+- [Designers Are Undervalued. | Portals Got a Lot Better | Tangled Scale Up | Podcast Ep 123](https://youtu.be/HOtNgp3T4Xs) · 35:41
+- [Can I Design a Perfect iPhone Standby Dock](https://youtu.be/QcqTncnBDAw) · 12:17
+- [Desktop Metal Back! | Marketing Your 3D Printing Business | 3D Printing Podcast Ep 122](https://youtu.be/W5SY1jSN46I) · 39:11
+- [Redesigning YouTuber Products for 3D Print on Demand](https://youtu.be/SiGoPAGXuKM) · 22:48
+- [This is 800 Products in One | Real 3D Printed Products | Chin Mounts](https://youtu.be/HfFPf5YLobQ) · 8:20
+- [Talking Portals | New Tangled Material? | Bambu Lab Fires Back | 3D Printing News | Podcast Ep 121](https://youtu.be/0P05u0w3VHE) · 45:11
+- [We Spent 5 Years Making a Replacement for Etsy](https://youtu.be/OvVC7sDiIQk) · 10:43
+- [This is Portals](https://youtu.be/WBkQZJxgeGk) · 7:55
+- [Bambu Lab H2S & Vortek Hotend | Turn On Your Etsy Ads | 3D Printing News | Podcast Ep 120](https://youtu.be/py1Se0IanVQ) · 32:54
+- [Design Compliant Lids for Perfect Tolerance Every Time | Design for 3D Printing: Lids: Vol. 2](https://youtu.be/IZKh6lo9SP4) · 6:17
+- [Sued for Pirated 3DPrint? | We're Selling PETG | Portals Release | 3D Printing News | Podcast Ep 119](https://youtu.be/envkPbYLO5E) · 52:04
+- [A Teleport User wanted to see the quality of our print farm.](https://youtu.be/vpC4-_QoQNw) · 27
+- [Horizontal Pins with Perfect Tolerance | Design for 3D Printing](https://youtu.be/Iyxp_Rjz3wo) · 8:06
+- [It's Almost Here | Tangled's Back | Bambu Lab H2D Pro | 3D Systems Financials | Podcast Ep 118](https://youtu.be/dJWC7seCmEQ) · 49:46
+- [Design Unbreakable Pins with Perfect Tolerances](https://youtu.be/uMA-Wt-z_BU) · 7:31
+- [Desktop Metal Bankruptcy | Bambu Lab Crowdfunding | Printed Molds | Pellet Printers | Podcast Ep 117](https://youtu.be/EHrkeZ1eodU) · 1:03:40
+- [This 3D Printed Product is Saving Lives | MedicMate](https://youtu.be/X1c1Xp45U1E) · 4:33
+- [How to Design a Print with Perfect Tolerance EVERY Time](https://youtu.be/XKrDUnZCmQQ) · 12:35
+- [Why Variation is Bad | Multipurpose Machines are a Bad Sign | 3D Printing News | Podcast Ep 115](https://youtu.be/6uQx1NHVi5w) · 57:23
+- [We Designed the Perfect Snack Tray for Oreos & Milk | Design for 3D Printing](https://youtu.be/O7uwXBGHN3g) · 5:35
+- [Did Prusa Declare War on Bambu Lab? | Tangled Subscriptions | Prioritizing Projects | Podcast Ep 114](https://youtu.be/71x1nlEsfKk) · 1:06:07
+- [10 Ways to Hide Layer Lines | Design 3D Printed Textures](https://youtu.be/pUabxkiJAdE) · 8:20
+- [Largest Kickstarter Ever | How to Deal with Competition | Bambu Lab Farm Manager | Podcast Ep. 113](https://youtu.be/AROD5OXCuF0) · 37:25
+- [The Ultimate 3D Printing Egg Drop Challenge](https://youtu.be/I8-FADDae8M) · 20:12
+- [Our Quarterly Shareholder Letter | Tangled catching up |  3D Printing Retail Shops | Podcast Ep. 112](https://youtu.be/zAdF7SiFsBs) · 56:08
+- [The Easiest Way to Instantly 10x Your Print Quality](https://youtu.be/scv4am8kbqs) · 4:38
+- [Nike 3D Printed a Sports Bra | Koobz 3D Printed Footwear | 3D Printing News | Podcast Ep. 111](https://youtu.be/NWCMQp_pgtk) · 1:03:07
+- [How Parts are Made in a Giant 3D Print Farm | How Slant 3D Does Quality Checks](https://youtu.be/vpKJZOfMO0c) · 6:29
+- [Should We Replace Etsy? | Limiting Tangled Orders | Rocket Engines | 3D Printing News Ep 110](https://youtu.be/F_PuaNIvAkU) · 28:58
+- [How a Pro Designs a Cube for 3D Printing](https://youtu.be/3VUQd_Tl5x0) · 5:49
+- [3D Printed Submarines, Supercars, & Server Farms | NDAs Are a Red Flag | Podcast Ep 109](https://youtu.be/7h026n0uzDU) · 1:15:39
+- [Perry Parts are a Masterclass in 3D Printing Design | Real 3D Printed Products](https://youtu.be/Lmr4LKI0Hfc) · 11:28
+- [3D Printing a Human Ear | We Solved a Giant Problem with Extrusion | Podcast Ep 108](https://youtu.be/D7WBH9nDJuY) · 1:10:06
+- [A Totally Unbiased Review of Slant 3D](https://youtu.be/U-SvCTKehlY) · 19:23
+- [What I Learned at Buc-ee's | A Cool Filament | BCN3D Shutting Down | Podcast Ep 107](https://youtu.be/Q3KPTmWJUxk) · 35:12
+- [How We Would Make a Product for Mr. Beast](https://youtu.be/9ItEMRg8cxg) · 8:04
+- [Teleport Version 2 | Catching Up on Questions | 3D Printing News | Podcast Ep. 106](https://youtu.be/dIQN11iqphw) · 44:25
+- [Stop Using Slicer Supports | Design for 3D Printing](https://youtu.be/_R2E8VwyNz0) · 12:17
+- [Slant 3D Company Culture | Podcast Ep. 105](https://youtu.be/pw002X6wzGU) · 1:00:11
+- [3D Printed Flying Cars & Failing Companies | 1908 Was a Great Year | 3D Printing News | Podcast 104](https://youtu.be/_Od94-c4rvc) · 38:28
+- [STOP Filling Your Build Plate | Design for 3D Printing](https://youtu.be/ZpmiK0aY9VM) · 8:47
+- [That Slate Pickup is Dumb | Everything is Our Fault | Podcast Ep 103](https://youtu.be/k-OMJnIkrnc) · 38:12
+- [Learn 15 Print-in-Place Mechanisms in 15 Minutes](https://youtu.be/AAKsl8zW-Ds) · 17:22
+- [3D Printed Starbucks | Why Hardware is Hard | 3D Printing News | Slant 3D Printing Podcast Ep 102](https://youtu.be/vVDYytF2qqg) · 1:00:39
+- [Stop Needing Slicers](https://youtu.be/vWKBcGFmX3Y) · 14:29
+- [350 Million 3D Printing Company? | Who Can Work at Slant 3D | 3D Printing News | Podcast Ep 101](https://youtu.be/fvkuu3ZqBcg) · 58:13
+- [What We Do at Slant 3D](https://youtu.be/jj4qkWtrVIc) · 6:16
+- [It’s Our 100th Podcast | Everything Will Go Wrong | 3D Printing News | Podcast Ep 100](https://youtu.be/RriWZzQAWJ8) · 45:13
+- [Is This the Perfect 3D Print?](https://youtu.be/JuJEnuLlJgk) · 8:13
+- [Would you Start a 3D printing Business for $1,000 | Taxes for 3D Print Businesses | Podcast Ep 99](https://youtu.be/YAByJWoNTy8) · 1:03:01
+- [We'll Pay You $1,000 to Start Your 3D Printing Side Hustle](https://youtu.be/BZtTvNs4faA) · 4:41
+- [We Made $1 Filament](https://youtu.be/7EXcCx2wpm0) · 1:18
+- [Bambu Lab H2D | Nano Dimension & Desktop Metal | Formlabs vs Injection Molding | Podcast Ep 98](https://youtu.be/aY4Y8NSLFVI) · 35:38
+- [How 3D Printing Reinvented the Fishing Reel | Crystal Creek GoReel | Real 3D Printed Products](https://youtu.be/eDgY9_JC7sM) · 5:58
+- [Doing more with $10 Filament | Boise Startup Culture | 3D Printing News | Podcast Ep 97](https://youtu.be/TqmLkCQ8g_0) · 1:12:37
+- [3D Print Better Fan Blades Without Wasting Filament | Design for 3D Printing](https://youtu.be/SWOnmWCi6bY) · 4:11
+- [Selling 3D Prints in Stores | Ex-Google CEO's Buy 3D Printing | 3D Printing News | Podcast Ep. 96](https://youtu.be/qhF3RgAB0n8) · 1:07:58
+- [The Biggest 3D Print Farms in 2025](https://youtu.be/Mkg0bnbCDKo) · 12:16
+- [AutoDesk Job Cuts | 3D Scan to CAD File | Starting a 3D Print Business| Podcast Ep. 95](https://youtu.be/wx-l8pHAGC4) · 53:44
+- [How-to Make Your 3D Prints Heavy (Without Wasting Filament)](https://youtu.be/d0BGz4nRjus) · 6:58
+- [Making 1.6 Million 3D Printers | Bambu Lab Memberships | EasyPrint | 3D Printing Podcast Ep. 94](https://youtu.be/iayKnNF36lY) · 34:30
+- [5 Companies Making Real Products with 3D Printing](https://youtu.be/cBVgwIjP02w) · 17:20
+- [ICON Raises 56 Million | Scaling Up Tangled | 3D Printing News | Podcast Ep.93](https://youtu.be/-iZV0i78P-w) · 47:07
+- [How Teleport Saved This Viral 3D Printing Business](https://youtu.be/KrHY6LNxY8Q) · 6:54
+- [How do we pick product features | Regulating Stolen Models | Thingiverse & AI | Podcast Ep. 92](https://youtu.be/oL9Ies82FwA) · 43:54
+- [Going Full-time with 3D Printed Coffee Accessories | Real 3D Printed Products](https://youtu.be/bWz7eJBvFpc) · 10:30
+- [Best AI Tools for Designing 3D Printed Products](https://youtu.be/nYdWINEzRFs) · 8:53
+- [I've Been Kicked By a Horse | Lawyers Suing Clients | Stratasys Raises $120M | Slant Podcast Ep. 91](https://youtu.be/2Rj5Yj2inmM) · 1:16:35
+- [How-to Design Print in Place Hinges | Design for Mass Production 3D Printing](https://youtu.be/BWsUk1xSSn4) · 8:22
+- [No Bambu Lab in this video | Trump and Additive | Is 3D Printing Investable? | Podcast Ep. 90](https://youtu.be/An_of-5yZjY) · 30:54
+- [Can ChatGPT 3D Model Better than Me?](https://youtu.be/QKDgeSi_4K4) · 49:11
+- [Thoughts on Bambu Labs | What to Build in 3D Printing | Tangled Subscriptions | Podcast Ep. 89](https://youtu.be/K0JrTLJgQwk) · 41:18
+- [The CostCo Business Model | Shipstation Fees | $10 Filament | 3D Print News | Podcast Ep. 88](https://youtu.be/GBGyAcCgOcQ) · 40:27
+- [Watch This Before You Sell 3D Printed Lamps](https://youtu.be/4WIfbKN-vkg) · 8:08
+- [We Made $10 Filament...Here's How](https://youtu.be/4SPc0XptnQk) · 11:08
+- [Use Our Videos | Teleport 3rd Party Parts | Icon Layoffs | 3D Print News | Podcast Ep. 87](https://youtu.be/TkEyIHchC50) · 43:41
+- [We Created a Belt Holster for Your ZYN Can | Design for 3D Print on Demand](https://youtu.be/0mti_RY2WnA) · 4:33
+- [Real 3D Printed Products on Teleport | 2024 Recap | If I Didn't Run a Print Farm | Podcast Ep. 86](https://youtu.be/EoiZCkDAbec) · 34:51
+- [Step-by-Step: How-to Turn Your 3D Printed Design into a REAL PRODUCT](https://youtu.be/AQKGvPmz0eQ) · 22:33
+- [Print Farm or 3D Printing Service? Which is Better?](https://youtu.be/UOVpkXdrPDo) · 14:41
+- [The Race to the Bottom | Teleport Signups are OPEN | AI Text to 3D Model | Podcast Ep. 85](https://youtu.be/foQ6EBuMzDk) · 34:11
+- [Raising a Series A | Hey Shapeways, Call Us | Tangled Memberships | 3D Print News | Podcast Ep. 84](https://youtu.be/lMtTU3vTf20) · 27:04
+- [Design Your Own Snow Globes Using 3D Printing | DIY Snow Globe Kits](https://youtu.be/9GF9I_6FVdw) · 3:30
+- [Dbrand Has a Great Business Model | Carbon 3D Goes Public | 3D Printing News | Podcast Ep. 83](https://youtu.be/q956KKU9r0E) · 30:44
+- [We 3D Printed a Screwdriver Case for Linus Tech Tips | LTT Precision Multi-bit Screwdriver](https://youtu.be/-Ryo2uWkC4I) · 10:16
+- [Printed Reef's Aquarium Accessories | Real 3D Printed Products](https://youtu.be/tGfErEfxXeA) · 5:12
+- [The Only Successful 3D Printing Business Model | 3D Printing Business Tips](https://youtu.be/9qu3ufunXxs) · 8:19
+- [Nexa3D Absent | What Business Would I Make | Teleport 3D POD App | 3D Printing News | Podcast Ep. 82](https://youtu.be/RhSHZP_V0b4) · 31:03
+- [Design Custom Cabinet Knobs Using 3D Printing](https://youtu.be/qXHjM_L3vi0) · 8:04
+- [Borrow 100 3D Printers for Black Friday](https://youtu.be/tEuhNZpYHEo) · 3:56
+- [It Took 2 Years to Build This 3D Printing Service for Ecommerce | Teleport POD](https://youtu.be/P4IddaSjbM4) · 15:22
+- [AI 3D Model by US and HP | Prusa Core One | We Screw Up | 3D Printing News | Podcast Ep. 81](https://youtu.be/G8XNssgv-nQ) · 33:29
+- [Design Stronger Vase Mode Prints Using This Secret Technique | 3D Printed Blocks](https://youtu.be/mHRQkreuuDA) · 8:11
+- [This Box Keeps Out Water Without a Seal | Design for Mass Production 3D Printing](https://youtu.be/prMUfQ9y7Rk) · 4:30
+- [This App Lets You Sell 3D Printed Products Without Owning a Printer | Teleport POD](https://youtu.be/ejducULR6cg) · 6:24
+- [Answering Frequently Asked Questions About our Teleport 3D Printing Service](https://youtu.be/Uu6qM7bsunw) · 13:03
+- [Connect Any 3D Printing Business to a Giant 3D Printing Farm](https://youtu.be/Nd7-1dxR2Fo) · 4:30
+- [3D Printed Prosthetics: Affordable Solutions & New Business Opportunities](https://youtu.be/tt8dhTg-ysg) · 9:27
+- [Slant 3D Sample Brick Explained | Design for Mass Production 3D Printing](https://youtu.be/aWz1mz4hhu8) · 9:04
+- [Bring Back 3d Printed Prosthetics? | 3D Printed Lamps at the Grammys | Aerospace 3D Printing News](https://youtu.be/7x7TrjPMGO0) · 37:53
+- [Water-Resistant Vents for Industrial Applications | Design for Mass Production 3D Printing](https://youtu.be/bO39lWkaspA) · 9:55
+- [We Made Tinker Toys for Adults | 3D Printed Extrusion Brackets](https://youtu.be/csUGcIPNNkk) · 8:06
+- [What Additive Needs to Grow | Bambu Lab Sets Record | Metal 3D Printing News](https://youtu.be/I-jEfxyNsQs) · 40:11
+- [Top 4 Springs You Can Design with 3D Printing](https://youtu.be/wpriGP45Unw) · 7:11
+- [Metal 3D Printing Is Stupid! l Getting What Are Good 3D Printed Products? | 3D Printing News](https://youtu.be/_Sbm1RFlH2Y) · 29:28
+- [Can We 3D Print Better Pumpkin Carving Tools?](https://youtu.be/yFUBXBoDT4I) · 9:39
+- [The Easiest Way to Offer Free Shipping in the U.S. | 3D Print on Demand](https://youtu.be/NBPfw9v8Ris) · 4:38
+- [We'll Buy Your Etsy Product l Getting Your First Sale on Etsy | 3D Printing News | Meta 3D Data](https://youtu.be/tKB3yNfs40o) · 23:03
+- [Calculating the REAL Per Part Cost for Injection Molding vs 3D Printing](https://youtu.be/qhxlT4hIm94) · 7:27
+- [This Failed Shark Tank Product Could've Saved $750,000 with 3D Printing | Lugbug](https://youtu.be/BTIoITF3P8U) · 8:47
+- [Markforged Been Bought l Getting Etsy Stores Ready For Christmas | 3D Printing News](https://youtu.be/mLiHm9-73mQ) · 30:01
+- [How Wooj is Designing Premium Lamps with 3D Printing | Real 3D Printed Products](https://youtu.be/XzcIRxbbICI) · 5:49
+- [How to Price Your 3D Printed Products | New Materials in Plugins | Markforged | 3D Printing News](https://youtu.be/bp8tKt5kiXc) · 33:44
+- [Is This ChatGPT for 3D Printing? | Create Printable 3D Models in SECONDS](https://youtu.be/thfXHrAZVJI) · 10:09
+- [Major Software Update! Colors and PETG! 3D Printing Service for Etsy, Shopify and API](https://youtu.be/WWVdmQ26aoI) · 5:48
+- [We Fixed Morley Kert's OneWheel Stand for Mass Production 3D Printing](https://youtu.be/boN1uiaIdVA) · 9:54
+- [Gabe Loves Airships | Pausing Tangled Filament | PETG Added to API | 3D Printing News](https://youtu.be/i3VtoRC_pe4) · 41:53
+- [We Solved Simone Giertz's Problem | 3D Printed Folding Hanger](https://youtu.be/GDEMxa4WdRw) · 12:29
+- [Designing an Ice Cream Scoop for Mass Production 3D Printing](https://youtu.be/fsCu2GKvoWI) · 8:12
+- [Why We Advertise Our Competitors | We will pay you $10 | Walmart 3D Printing | 3D Printing News](https://youtu.be/pGWpfe1HZe4) · 59:53
+- [STOP Using Brims. CAD is So Much Better | Stop Using Slicer Settings](https://youtu.be/4GxZXxNraY0) · 9:48
+- [We Need More Competition | Company Updates | 3D Printing News](https://youtu.be/lHfpVLqe1FU) · 27:57
+- [How to Make 3D Printed Feet for Your Designs](https://youtu.be/hSP9CkqhZSQ) · 5:04
+- [A Closer Look at Scott Yu-Jan's 3D Printed iPhone Dock | Real 3D Printed Products](https://youtu.be/b1RBo7f0Zb0) · 8:18
+- [Design Perfect Scoops for Mass Production 3D Printing](https://youtu.be/aih9ctXS0uU) · 8:16
+- [How Large Can The 3D Printing Industry Be | Shopify FAQs | 3D Printing News](https://youtu.be/cfVIEZATm5o) · 47:48
+- [Can 3D Printing Solve America's Labor Crisis?](https://youtu.be/Xb-NOpQNok0) · 6:28
+- [How to Prepare Your Parts for 3D Print on Demand & Reduce Costs](https://youtu.be/f4fJ5AbUF6Q) · 6:20
+- [We Made a 3D Printing Shopify Plugin: The Future of Print On-Demand](https://youtu.be/5nkU2RFiA2U) · 5:30
+- [How to Structure Your Day | Tangled Membership | Shopify 3D printing plugin??  |  3D Printing News](https://youtu.be/ZQTHhzm5aHE) · 40:09
+- [Marketing 101 for 3D Printed Products](https://youtu.be/UIzyJBuzAyQ) · 5:27
+- [The Shop Nation Formula: 3D Printing for Products, YouTube for Sales | 3D Printed Woodworking](https://youtu.be/e60zWOicBFk) · 7:17
+- [Etsy 3D Printing Plugin Explanation](https://youtu.be/N3ZKC8bhEok) · 1:51
+- [3D Modelers Are Important | Stratasys Sues Bambu | Kathy Woods on 3D Printing | 3D Printing News](https://youtu.be/OFWgVLn5QfI) · 45:06
+- [Design Rafts in CAD | Stop Using Slicer Settings](https://youtu.be/7KVh19WpOcc) · 8:03
+- [Here is a Solution to Stop STL Theft](https://youtu.be/Hr9Gvaob5QY) · 7:57
+- [Things to Build on a 3D Printing API | Spooless and Next Color | Shopify Plugin | 3D Printing News](https://youtu.be/OZiGnTf-Wq0) · 39:07
+- [Reinforce Your Side Loops for Durable 3D Printed Parts](https://youtu.be/m1HG1nBTD0E) · 2:44
+- [Make the Best Organizer | Design for Mass Production 3D Printing](https://youtu.be/enj80Vc7i0s) · 4:23
+- [Avoid Last-Minute Christmas Chaos with Mass Production 3D Printing](https://youtu.be/3F1abwlw12U) · 3:01
+- [Tangled Spooless Filament | Updates to our 3D Printing API | 3D Printers Coming Back to Stores](https://youtu.be/N7qqox_RdLQ) · 29:32
+- [Dear Amazon: Here's Why Your 3D Printing Service Flopped and How We Can Fix It](https://youtu.be/1Qtw8SoL3u0) · 6:57
+- [You're Designing Parts Too Thin | Designing for Mass Production 3D Printing](https://youtu.be/as84ZBjdmxU) · 4:13
+- [3D Printed Accessories Are an Infinite Money Glitch](https://youtu.be/H78cHfY7I3E) · 3:59
+- [Can We Replace Shapeways | How to Fund a Startup | Testing Lab | 3D Printing News](https://youtu.be/VMMl-ZhwRZ8) · 38:48
+- [How to Make a Good Product...with Calculators](https://youtu.be/MK90srPx8wI) · 29:29
+- [McDonalds Putting 3D Printed Lamps in Stores | Real 3D Printed Products](https://youtu.be/URB_nk12eHo) · 4:30
+- [How to Make a Million Parts with 3D Printing](https://youtu.be/bgHToGAuU4E) · 7:03
+- [We Need Your Opinion | Gray Filament Release | 100k Subs | 3D Printing News](https://youtu.be/ZeRlsk6rfb4) · 34:23
+- [Sell MagSafe Charger Stands with 3D Print On Demand](https://youtu.be/kIFGtNMmxuM) · 5:03
+- [Why Systems Integrators Should Use Mass Production 3D Printing](https://youtu.be/TtxYoSsMB-g) · 4:36
+- [How We "Scammed" another YouTuber | Tangled Filament Updates | API Improvements | 3D Printing News](https://youtu.be/YTTKwqiDBvY) · 33:41
+- [Types of Lids | Design for Mass Production 3D Printing](https://youtu.be/7YAylxQFe3k) · 5:51
+- [5 Everyday Products Redesigned with 3D Printing](https://youtu.be/WVTJOAeZLQ8) · 17:48
+- [We Made a Tangled Filament Ad](https://youtu.be/YrcX23zlZl0) · 3:44
+- [NanoDimension Buys Desktop Metal | Working on July 5th | 3D Printing API Update |  3D Printing News](https://youtu.be/5KJrSQmI1lU) · 25:48
+- [Create 3D Printed Products without Any CAD | 3D Print on Demand](https://youtu.be/hUapiZIbleY) · 6:52
+- [Print in Place Latch Mechanism | Design for Mass Production 3D Printing](https://youtu.be/4wRKmcWXEkw) · 7:09
+- [Cheap Breeds Quality | PETG, Spooless, and Gray | Shopify Plugin Beta | 3D Printing News](https://youtu.be/L6brkZAVogM) · 40:19
+- [Is 3D Printing Scalable?](https://youtu.be/Lh6mZNeYSfg) · 5:45
+- [Mounted Enclosure Boxes | Design for Mass Production 3D Printing](https://youtu.be/lGnpz8q4STw) · 4:59
+- [What We Are Doing is Impossible... But Here's How We Do It](https://youtu.be/zRKbQmanies) · 6:16
+- [Shop Nation Interview | Print with Moon Rocks | We're Going Spooless | 3D Printing News](https://youtu.be/yuCfKXjH86o) · 1:20:58
+- [Why You Should 3D Print Your Electrical Enclosures](https://youtu.be/jNguIjkLo6g) · 5:21
+- [Slant 3D Official Music Video | A Giant 3D Print Farm Song](https://youtu.be/M6dXt-GWfFY) · 1:37
+- [We Made Orange Filament | How to Build an MVP | Tangled Memberships | 3D Printing News](https://youtu.be/Wias1eVys7g) · 37:55
+- [Start a 3D Printing Etsy Store From Scratch | Things You Should Know](https://youtu.be/a4UQAHgFYpg) · 13:52
+- [Wild Customer Support | Etsy Plugin New Features | Experimenting with Content | 3D Printing News](https://youtu.be/A_qWXAtv-Z8) · 29:29
+- [Most 3D Printing Services Die | Tangled Filament Updates | Tangled Testing Videos | 3D Printing News](https://youtu.be/8egkncxcO0E) · 39:58
+- [3D Printed Building in Austin](https://youtu.be/HuXmGO2O1bg) · 1:57
+- [3D Printing Industry News | We're Cancelling Tangled Filament Subscriptions | No Pain, No Gain](https://youtu.be/SY1RQN56WfY) · 20:08
+- [3x Part Strength Without Slicer Settings | Design for Mass Production 3D Printing](https://youtu.be/Lq-SoGgKOcQ) · 4:07
+- [The Future 3D Printing Will ACTUALLY Create](https://youtu.be/BBWlqAJ2x24) · 5:42
+- [3D Printing News | Beef with Scott Galloway | 10kg Spools? | Tensile Tester is Here](https://youtu.be/yLiKZ9FzN68) · 26:30
+- [Tips from Million Dollar 3D Printing Stores | Reviewing 3D Printed Etsy Products](https://youtu.be/A88dY3EFZZ4) · 42:09
+- [Stop Snapping Your Snap Fits | Design for Mass Production 3D Printing](https://youtu.be/_y8Yvu1FQIE) · 5:05
+- [Why Did the Military Spend $10k on a Toilet Seat? | Real 3D Printed Products](https://youtu.be/esmf3iOvtGo) · 7:33
+- [3D Printing News | The Story of the Apple Keyboard | Why Etsy Catalog is Important | Tangled Updates](https://youtu.be/x2x4knewhu8) · 28:22
+- [Design & Sell a Minimalist Coffee Stand Using 3D Printing](https://youtu.be/Jps5YPF2iRU) · 4:57
+- [Level Unlocked $15 3D Printer Filament | The Road to $10 Filament](https://youtu.be/SamdLpKWyP4) · 5:55
+- [Double Your Etsy Listings Instantly | 3D Printing Etsy Plugin | Corduroy Update](https://youtu.be/1uDm7GeZ2k0) · 3:13
+- [How-to Grow Your Etsy Store | Your Grandma Was Right | Getting to $15 Filament | Etsy Corduroy](https://youtu.be/_AaCxOBNNt8) · 39:54
+- [$1 Million 3D Printed Pistol Grips](https://youtu.be/wK-C1fznLZA) · 3:03
+- [3D Printing Will Be Bigger Than Amazon](https://youtu.be/zZxFX2lBT10) · 3:10
+- [Create 3D Printed Clocks Easily | Design for Mass Production 3D Printing](https://youtu.be/Y0bk47STUf0) · 6:18
+- [Food-Safe 3D Printing | State of the Industry 2024 | 3D Printers in Ukraine | 3D Printing Podcast](https://youtu.be/LAGc4GKDeoU) · 38:23
+- [Stop Gluing Your Prints the Old Way | Design for Mass Production 3D Printing](https://youtu.be/Nsv3YSTDYmA) · 5:24
+- [We 3D Printed a Coffee Maker | Design for Mass Production 3D Printing](https://youtu.be/QBg63t-Gk7s) · 5:40
+- [Secrets to Better 3D Printed Domes | Design for Mass Production 3D Printing](https://youtu.be/udEeJjzEQZI) · 4:18
+- [Boston Dynamics New Robot | Formlabs Form 4 | Relativity Space Air Force Deal | Markforged Lawsuit](https://youtu.be/4IUonweOJVk) · 37:15
+- [I Hated 3D Printing...Until I Learned This](https://youtu.be/J6CN1ybkVs8) · 6:50
+- [Camouflaging Electrical Enclosures | Design for Mass Production 3D Printing](https://youtu.be/mV-FWHjlwBk) · 4:07
+- [How to Ask Good Questions | Filamentive PLA Recycling | Austin Farm Open House | 3D Printing Podcast](https://youtu.be/49qxSoQjzWY) · 34:44
+- [How 3D Printing Got Stress Nut into Walmart | Real 3D Printed Products](https://youtu.be/G0QAsBj7j5k) · 4:59
+- [Misconceptions About Timelines | Wohlers Report 2024 | Fathom Merger | 3D Printing Podcast](https://youtu.be/hYiRoZgLKVI) · 31:05
+- [The Wrong Way to Make Filament | Road to $10 Filament](https://youtu.be/bJ6qxg3hccM) · 11:08
+- [Please Steal These App Ideas From Us | 3D Printing API](https://youtu.be/Vi-X-dLWyPI) · 5:07
+- ["Never-Before-Seen" Look at Our Latest 3D Printer Design | Mass Production 3D Print Farm](https://youtu.be/swcseIW-ODU) · 1:21
+- [The 3D Printed Product Urban Outfitters Sold Out 4 Times | Jointlockers](https://youtu.be/PbGnxQifEq0) · 9:01
+- [We Fixed the Dune Popcorn Bucket | Design for Mass Production 3D Printing](https://youtu.be/chULpzksGSQ) · 5:56
+- [This Filament Costs $1000 | We Released An API | FormLabs Texture Engine | Desktop Metal Financials](https://youtu.be/9T_GGIT9PKo) · 31:08
+- [The Most Profitable 3D Printed Products | 3D Printed Apple Vision Pro Stand](https://youtu.be/AM4AvCb-KKE) · 5:23
+- [Build Any Application On Top of Our 3D Print Farm | Slant 3D Printing API Beta Launch](https://youtu.be/kIfxotdf7AU) · 7:11
+- [Connect 3D Printed Parts | Design for Mass Production 3D Printing](https://youtu.be/djm5tCFn9S0) · 4:31
+- [Worst Client We Ever Had | Etsy v3 Comments | Filament Almost Fixed | 3D Printing News](https://youtu.be/z906iNp1Z7Q) · 48:40
+- [Everything You Need to Know About Our Etsy Plugin | 3D Print on Demand](https://youtu.be/FMgWaHKKVc0) · 9:55
+- [We made a Better Piggy Bank | Design for 3D Print on Demand](https://youtu.be/KbKeCcvn6_s) · 7:28
+- [Easy Print on Demand with Our 3D Printing Etsy Plugin | Version 3 Upgrades](https://youtu.be/j_IJ5o-DGD8) · 4:45
+- [The Problems with "Hustle Culture" | Figure Humanoid Robot | Busy Week in 3D Printing](https://youtu.be/WMgkm0ltKR4) · 19:16
+- [3D Printing for CFO's | Financial Advantages of Mass Production 3D Printing](https://youtu.be/jot3NNv_tpI) · 8:53
+- [Pie's the Limit: The Recipe to a Bigger Future in 3D Printing](https://youtu.be/l6yfOYDKwvM) · 1:57
+- [3D Print Farms are the Most Reliable Supply Chain | High-Volume 3D Printing](https://youtu.be/_M1gfVaXIVs) · 5:55
+- [Massivit 3D Secures $4.95M in Capital Raising | 3D Printing Industry News](https://youtu.be/7q9rfbSvZwc) · 1:40
+- [Carbon 3D Debuts New Automation Suite for Dental Labs | 3D Printing Industry News](https://youtu.be/QsO0HFFHgMk) · 2:11
+- [The Dirty Secret with Tesla | Carbon 3D Automates Printing | Massivit Raises $5 Million](https://youtu.be/_3S99P5b9C4) · 34:06
+- [Simplify Assembly with Glue Slots | Design for Mass Production 3D Printing](https://youtu.be/qV1xXXbzM4Y) · 4:04
+- [Basic Design Tips to Lower Your Manufacturing Costs | High-Volume 3D Printing](https://youtu.be/-gm6hzbAqLk) · 3:06
+- [We Made a Better Spoon | Design for Mass Production 3D Printing](https://youtu.be/uCxRJxvsoe0) · 4:48
+- [21 Million 3D Printing Models | Paul Powers CEO of Thangs and Physna](https://youtu.be/5SkEJwKSgAw) · 1:50:12
+- [The Impact of Infill Density on 3D Printed Beams | Bending Test](https://youtu.be/ZNX7Mzjq_fk) · 7:17
+- [We Made a Better Football  | Design for Mass Production 3D Printing](https://youtu.be/gPLX-qVDc-o) · 8:40
+- [Subscribe to Tangled Testing | Selling STL's Sucks | 3D Printing News](https://youtu.be/IB71pjLYy48) · 38:36
+- [Design Indestructible Enclosures | Design for Mass Production 3D Printing](https://youtu.be/3WvN8uVnSpU) · 5:22
+- [How to Get 70,000 Subs | Stratasys New Investor | First Metal 3D Printer in Space | 3D Printing News](https://youtu.be/rEa98RFcrjA) · 1:17:13
+- [We Made a Better Stanley Cup | Design for Mass Production 3D Printing](https://youtu.be/hVPvaLmO8bo) · 6:30
+- [These 3D Printed Shoes Are Worth $15 MILLION | Real 3D Printed Products](https://youtu.be/VaYoKDKv3No) · 5:30
+- [We're Making Our Giant 3D Print Farm Even Bigger | 2024 Goals](https://youtu.be/sksLSj8nTZs) · 6:49
+- [Founders & Goals | 4kg Spool Update | Desktop Metal Layoffs | MIT’s New Printing Process](https://youtu.be/QyzrYV7MQRs) · 26:37
+- [Infinite Inventory with 3D Printed Lamps: Uncommon Lamps | Real 3D Printed Products](https://youtu.be/PURB80OolQo) · 4:21
+- [The Correct Orientation to Print Boxes | Design for Mass Production 3D Printing](https://youtu.be/8NKVNwVaZU0) · 5:59
+- [Designing Wheels Using Shapr3D's Parametric Modeling | Design for Mass Production 3D Printing](https://youtu.be/id_b-5kcIpo) · 18:19
+- [Testing Lab Funded | Tangled 4kg Spools | Robotic Arm Printer | Nexa & Essentium | 3D Printing News](https://youtu.be/1FyhGGhl6F8) · 28:21
+- [Making TPU Hard and Soft | 3D Printing Testing Lab](https://youtu.be/3gxsLZITN2c) · 6:34
+- [We Are Making Filament for Print Farms | BIG Tangled Filament Update | The Road to $10 Filament](https://youtu.be/E1rXNWnPGgA) · 4:52
+- [Better Horizontal Mounting Features | Design for Mass Production 3D Printing](https://youtu.be/FF4D_Moywgk) · 3:58
+- [3D Printing at CES | Hubs is Back | UV Resistance | Patents & NDA's | 3D Printing News](https://youtu.be/neAnnfjGpSk) · 54:02
+- [Designing a Tape Dispenser for Mass Production 3D Printing](https://youtu.be/B6r8m93MNGQ) · 6:05
+- [Putting 3D Printing Materials in a Blender | 3D Printing vs Blender](https://youtu.be/rYjZvSz2O_M) · 7:15
+- [Slant 3D in 2023 | Year in Review](https://youtu.be/vGLFDUj75zI) · 4:41
+- [3D Printing Industry in 2024 | Manufacturing Filament | Lionel Messi Got a Box](https://youtu.be/NDGIU9J_loI) · 47:42
+- [How Strong Are Common 3D Printing Materials?](https://youtu.be/5CFVcPYFEiE) · 6:12
+- [Louis Vuitton Cobra | Nano Dimension is Back | Velo3D Funding | Testing Lab | 3D Printing News](https://youtu.be/wfP6pXKaSVc) · 22:12
+- [How Does Wall Thickness Affect 3D Printed Part Strength? | 3D Printing Testing Lab](https://youtu.be/PQHKQH5imkI) · 3:55
+- [Twas the Podcast Before Christmas | Velo3D | Sandy Munro & Tesla | 3D Printing Podcast](https://youtu.be/wwI1-D2iiOM) · 20:35
+- [3D Printed Christmas Ornaments: Design for Mass Production 3D Printing](https://youtu.be/Iauvzy5mR90) · 16:05
+- [Design Better Fillets for Mass Production 3D Printing](https://youtu.be/IrvxX0MtGMM) · 3:00
+- [Ocado's 3D Printed Robots Are Reshaping Warehousing | Real 3D Printed Products](https://youtu.be/gHJtFfH8B88) · 3:22
+- [Going Spool-less? | Bambu Labs A1 | How to Write a Good Email | Testing Lab Kickstarter](https://youtu.be/PKNjUsr4ZTY) · 37:16
+- [We're Building a 3D Printing Testing Lab](https://youtu.be/Hqw3UBRyg4c) · 6:04
+- [Markforged & Formlabs | Bambu Labs & E3D | Testing Lab Kickstarter](https://youtu.be/js8kTXFgxeM) · 23:30
+- [How 3D Printing Reduces Carbon Footprint | Sustainable Manufacturing](https://youtu.be/OzYn0IXyxas) · 7:09
+- [A Warehouse Where the Shelves Make the Products | Digital Warehousing | Print on Demand](https://youtu.be/m22LKTDl6Ng) · 4:30
+- [Responding to Comments | Fixing Filament Production | BigRep SPAC Merger | 3D Printing Podcast](https://youtu.be/v1KfoipdntM) · 48:16
+- [Etsy 3D Printing: Avoid Vacation Mode During High-Demand Seasons](https://youtu.be/_ntJaqbYfJo) · 3:03
+- [3D Printing Will Obviously Replace Injection Molding](https://youtu.be/lVRLuCScRdE) · 6:44
+- [Big Weekend at OpenAI | Slow Growth in 3D Printing | Software Updates | Changes to Tangled PLA](https://youtu.be/Gb6sn35lPeA) · 30:38
+- [3D Printing Engineer Reacts To Raspberry Pi Cases | Design for Mass Production 3D Printing](https://youtu.be/31FVZIg4rDs) · 17:21
+- [This is the Best Time To Be Alive | 3D Printing Podcast](https://youtu.be/1o831Q8k8Ss) · 21:11
+- [8 Essential Design Rules for Mass Production 3D Printing](https://youtu.be/1n_R8shlGcs) · 5:47
+- [Etsy 3D Printing: "Ship" to the USA with ZERO International Fee's](https://youtu.be/A99OYlujQE0) · 3:40
+- [Threaded Holes & Inserts | Design for Mass Production 3D Printing](https://youtu.be/sza8wg5FIxQ) · 6:28
+- [Nexa Acquires Essentium | Etsy v2 is Out | 50K Subscribers | Replacing Bad Spools | We're on Twitter](https://youtu.be/fZ59IZ7Wz9w) · 22:55
+- [Plug a Print Farm into Your 3D Printing Etsy Store | Version 2 Upgrades](https://youtu.be/Pty4Nr8WSGM) · 3:41
+- [Optimizing Your First Layer For Mass Production | Design for Mass Production 3D Printing](https://youtu.be/X8kqMaxwB4M) · 5:04
+- [Let's Talk About Pie | Robots and People | Etsy v2 Launching | Tangled Filament Updates](https://youtu.be/7esKDEUy3tI) · 19:22
+- [We Made The Biggest Branding Mistake | Mosaic Releases Automated Print System | Unscientific Testing](https://youtu.be/1CeSJvdZrYc) · 23:57
+- [You Shouldn't Have to Build Your Own Print Farm](https://youtu.be/qpS-UwUQyfM) · 2:57
+- [Which Infill Pattern is the STRONGEST? | 3D Printing Testing Lab](https://youtu.be/IIS9UagZaWI) · 5:35
+- [China is NOT Cheaper | 3D Printing is NOT Dead | Filament & Software Update](https://youtu.be/SW1mQrwnCNE) · 35:18
+- [3D Printing Engineer Reacts to Phone Stands: Design for Mass Production 3D Printing](https://youtu.be/d6bt-QtZhqI) · 22:55
+- [From 10% to 100%: Infill Compression Strength](https://youtu.be/-LHQtlxYQII) · 7:40
+- [Filament Troubles | Testing Lab | AnkerMake | Sculpteo | 3D Printing Podcast](https://youtu.be/LK4GZ_Co4nc) · 34:28
+- [The Secret Inside Mark Rober’s 3D Printed Nerf Blaster | Design of Compliant Mechanisms](https://youtu.be/O33g62Kwq9s) · 8:19
+- [Why We Only Use FDM Printing for Mass Production](https://youtu.be/QOaHPO6Mxdo) · 6:17
+- [Smile Direct Club Bankruptcy | Stratasys & Desktop Metal Deal | Testing Lab | Tangled Filament](https://youtu.be/LPLwoLx7xQ8) · 31:10
+- [The Art & Science of Adidas' 3D Printed Shoes | Real 3D Printed Products](https://youtu.be/NnefRfnG9l8) · 10:07
+- [Turn Trending Moments into Etsy Profits with 3D Print On-Demand](https://youtu.be/RFU886HqXt8) · 4:05
+- [NOT a Bambu Labs A1 Mini Review | 3D Printing Podcast](https://youtu.be/Vo_c738Qrk8) · 23:37
+- [Learn How Infill Patterns Behave Under Stress | 3D Printing Experiment](https://youtu.be/SEfEicLNAfc) · 6:09
+- [Rods | Design for Mass Production 3D Printing](https://youtu.be/WfP-ZOnlFPM) · 3:48
+- [Bambu Labs A1 Mini | Tangled Preorders | Issues With STL Licensing | 3D Printing Podcast](https://youtu.be/UtNTjy3R9B8) · 24:24
+- [Prototypes are Easy. Production is Hard.](https://youtu.be/zgqsxcreqBs) · 3:47
+- [Impossible Gears | Design for Mass Production 3D Printing](https://youtu.be/vsYtffk44J0) · 8:49
+- [Design Better Holes | Improve Tolerances | Reduce Sagging | Design for Mass Production 3D Printing](https://youtu.be/Bd7Yyn61XWQ) · 7:49
+- [The Competitive Advantages of Mass Production 3D Printing](https://youtu.be/JM7QpcQEdY8) · 5:33
+- [Connect Your 3D Printing Etsy Store To Our Giant 3D Print Farms for Free](https://youtu.be/lG_s8RpYfx0) · 4:43
+- [Misconceptions About MVP's | Company Updates | Christmas Content Schedule | 3D Printing Podcast](https://youtu.be/s7fnYdYvtyQ) · 18:31
+- [Upgrading Filament Extrusion Line | Design for Mass Production 3D Printing](https://youtu.be/oUTYhkFzn3w) · 4:57
+- [How 3D Printing Saves Ford MILLIONS at One Factory](https://youtu.be/-zpe5HqNeug) · 8:46
+- [Improving Curved Surfaces | Design for Mass Production 3D Printing](https://youtu.be/ujAwxSx63FE) · 5:53
+- [Filament & Software | Stratasys & Desktop Metal Deal | Christmas Preparations | 3D Printing Podcast](https://youtu.be/0pFPiD8JFnk) · 25:14
+- [Our Evil Plan to Make Great $10 Filament](https://youtu.be/OQyICyo10Ak) · 15:03
+- [3D Print D&D Terrain Without a 3D Printer](https://youtu.be/yHXhnDBTcao) · 2:22
+- [Designing Panel Covers for Mass Production 3D Printing](https://youtu.be/DnPu7slvBVk) · 6:46
+- [Secrets to Better Surface Finish for 3D Printed Electrical Enclosures](https://youtu.be/W5WdUF4Y_FI) · 6:01
+- [Filament Batch Coming SOON | Apple & 3D Printing | Bladeless Fan Recap | 3D Printing Podcast](https://youtu.be/rS7KI_ZMWBs) · 20:19
+- [Rounded Electrical Enclosures | Design for Mass Production 3D Printing](https://youtu.be/m20UPm0TOto) · 12:23
+- [We Made Dyson's Bladeless Fan for $25 | Design for Mass Production 3D Printing](https://youtu.be/VUjzKhgDdzk) · 7:38
+- [Ribs | Design for Mass Production 3D Printing](https://youtu.be/8vz9b0zNMVg) · 6:17
+- [3D Printing Expert Answers Beginner Questions | 3D Printing Podcast](https://youtu.be/-YyvDoIPl9U) · 36:22
+- [Command Strip Wall Hooks | Design for Mass Production 3D Printing](https://youtu.be/W45TqjY51Zg) · 5:59
+- [Customizable Organizer Drawers | Design for Mass Production 3D Printing](https://youtu.be/CpQGNRWWXs8) · 11:49
+- [How We Made $11K on Kickstarter | BagClamp | Real 3D Printed Products](https://youtu.be/TEpAQjXNssk) · 6:18
+- [How-to Design a Product for Kickstarter with Mass Production 3D Printing | Massage Roller Kits](https://youtu.be/u97dyLy_FuE) · 8:22
+- [Bambu Labs Cloud Glitch | Filament Update | Starting a 2nd Channel? | 3D Printing Podcast](https://youtu.be/0kSB9VHF_cE) · 14:10
+- [Can you 3D Print a Water Bottle? | Design for Mass Production 3D Printing](https://youtu.be/7-LP9UcdAWc) · 9:07
+- [Create Premium Retail Packaging | Design for Mass Production 3D Printing](https://youtu.be/WnkdxhW6TN0) · 6:05
+- [Command Strip Handles | Design for Mass Production 3D Printing](https://youtu.be/tb1yqVOyAM8) · 14:43
+- [Joining Features | Design for Mass Production 3D Printing](https://youtu.be/RTQjvYENR7w) · 9:25
+- [Birdhouses | Design for Mass Production 3D Printing](https://youtu.be/reIXSlL6mKA) · 10:25
+- [Masterful Manufacturing of Nerf Mods & Blasters | Out of Darts | Real 3D Printed Products](https://youtu.be/BBtazZdPQvE) · 10:16
+- [How to Get a 3D Print Without a 3D Printer | Slant 3D Print on Demand](https://youtu.be/K9jXc5ASeAw) · 4:18
+- [Corner Brackets | Design for Mass Production 3D Printing](https://youtu.be/NLeTvSaPJIs) · 8:41
+- [Could We Crowdsource Another Extruder? | Raspberry Pi's | 3D Printing Podcast](https://youtu.be/JyePdt0Eqh4) · 18:46
+- [Why We have So Many Raspberry Pi's](https://youtu.be/feEcuQWkmxk) · 4:45
+- [In Honor of the Mundane | Manufacturing Quality Products](https://youtu.be/saWY5c_CcFg) · 6:12
+- [Lid Loops | Design for Mass Production 3D Printing](https://youtu.be/oYEV-ndgwdk) · 5:41
+- [Apple Using 3D Printing | Shopify App Coming | 3D Printing Podcast](https://youtu.be/-IFyJBtpWDg) · 17:14
+- [These Cooling Vents are Impossible | Design for Mass Production 3D Printing](https://youtu.be/vcgsQyMSSiY) · 11:05
+- [3D Printing a 452-Piece Building Kit for Amazon | Snaphouse | Real 3D Printed Products](https://youtu.be/NUdVFoPgNOU) · 5:13
+- [3D Printed Golf Tees: Better, Stronger, and More Cost-Effective | Manufacturing Products](https://youtu.be/yz8bgl1qnMc) · 8:43
+- [Push Plastic 3D Printer Filament | Partners of Slant 3D](https://youtu.be/QGwWiQfnLkw) · 5:39
+- [The Truth About PLA+ | Open-Source Doesn't Work | Stratasys & Nano Dimensions | 3D Printing Podcast](https://youtu.be/S51BpxkIM6Q) · 25:05
+- [Handle Variations Part 2: Design for Mass Production 3D Printing](https://youtu.be/ofUlxe7GfKI) · 10:42
+- [Everything You Need to Know About a Giant 3D Print Farm | Slant 3D](https://youtu.be/gA_pred4CBI) · 5:40
+- [Custom 3D Printed Casts | Real 3D Printed Products | ActivArmor](https://youtu.be/eqwCBV0rydk) · 4:28
+- [We Made a 3D Printed Squirt Gun and Put it on Kickstarter. Here's What Happened](https://youtu.be/mXkGvX3PdQg) · 5:00
+- [We 3D Printed a Hammer that Actually Works](https://youtu.be/qDcskdl16UM) · 9:43
+- [3D Printed Ax Recap | App Feedback | 3D Printing Podcast](https://youtu.be/MFZdPQE2G8Y) · 23:45
+- [Why Large-Scale 3D Print on Demand is So Hard](https://youtu.be/aXWTpiT87PY) · 6:29
+- [How Strong is a 3D Printed Ax?](https://youtu.be/4VU59XYuyhw) · 15:45
+- [We Launched a 3D Print On Demand Software](https://youtu.be/AcgWtkdUg4U) · 5:15
+- [Optimizing Wall Mounted Electrical Enclosures | Design for Mass Production 3D Printing](https://youtu.be/SSHoQLuVJFk) · 8:23
+- [How To Get Your Spare Parts with Mass Production 3D Printing](https://youtu.be/CQrN3RLF1gY) · 8:16
+- [3D Printing Basics: Understanding and Managing Support Material](https://youtu.be/WYQbxIVLz6Y) · 7:53
+- [Software is Very Close | Filament Update | New Content Coming | 3D Printing Podcast](https://youtu.be/UIMYjbmNsws) · 27:06
+- [Design Stronger 3D Printed Handles for Mass Production 3D Printing](https://youtu.be/lae6pyQQhrs) · 5:17
+- [Unique Handle Variations: Design for Mass Production 3D Printing](https://youtu.be/rUUq4kgi7t4) · 10:18
+- [Superpowers of Mass Production 3D Printing](https://youtu.be/nRfx5Z8DkKQ) · 5:35
+- [Cavities Don't Help: Design for Mass Production 3D Printing](https://youtu.be/AURCtaRrUGM) · 6:43
+- [Slant 3D | Mass Production 3D Printing](https://youtu.be/fjptK6v2s6Q) · 30
+- [Angled.io: Fake Reviews You Can Trust](https://youtu.be/tWlzE-qwk9Y) · 31
+- [Designing Text for Mass Production 3D Printing](https://youtu.be/TH82TSjI67I) · 7:39
+- [Slant 3D Mass Production 3D Printing  Onboarding Process](https://youtu.be/fcaFITl27t4) · 7:35
+- [Filament & Software Update | Apple Vision Pro | Stratasys Buyout | 3D Printing Podcast](https://youtu.be/J-DtAN92Row) · 24:02
+- [Design Snap Fits for Mass Production 3D Printing](https://youtu.be/6DkCCOc5O1Y) · 4:25
+- [This 3D Print is Worth $26 MILLION | Haddington Dynamics Dexter Robot Arm](https://youtu.be/pSw7d8slIhI) · 6:07
+- [Slant 3D Mass Production 3D Printing Quoting Process](https://youtu.be/_3XYHbOjfcQ) · 4:38
+- [3D Printing Surface Finishes for Mass Production 3D Printing](https://youtu.be/FVZ5wAzNAB0) · 4:19
+- [Make any Wheel Your Need with Mass Production 3D Printing](https://youtu.be/0wXasxfPBi4) · 5:06
+- [Bakers Street's Giant Etsy Print on Demand Store | Real 3D Printed Products](https://youtu.be/pJF44dCsNlU) · 4:37
+- [How We Built a GIANT 3D Print Farm | The Slant 3D Story...so far](https://youtu.be/AjlSTJ_oF5U) · 16:51
+- [Mass Producing 100,000 Parts and Beyond with 3D Printing](https://youtu.be/38yDjGnfugo) · 2:30
+- [Minimize Risks in Mass Production 3D Printing](https://youtu.be/6pO9gcTnSb0) · 3:46
+- [Reduce Your Tooling Costs with Mass Production 3D Printing](https://youtu.be/u52ypRRQV3c) · 4:02
+- [Prusa Printables Subscription | Filament Challenges | New Design Series | 3D Printing Podcast](https://youtu.be/8XpMKK9GLqA) · 20:35
+- [Real 3D Printed Products: Tons Cycling Stands | Elevating 3D Printed Components](https://youtu.be/9qe-_ClObaw) · 4:33
+- [A Bunch of 3D Printers do not a Print Farm Make](https://youtu.be/tnWW0kZw8OY) · 4:09
+- [Debunking 3 Common Myths About Mass Production 3D Printing](https://youtu.be/FaFY1mIVBvw) · 7:44
+- [Thank You to Our Filament Supporters | Next Steps for Filament | 3D Printing Podcast](https://youtu.be/s0JOjfdEgwE) · 20:14
+- [Why Do Most 3D Print Farms Make So Few Parts?](https://youtu.be/VMjnPH-_Gew) · 4:50
+- [We Made the COOLEST Play Button to Celebrate 10K Subscribers](https://youtu.be/H2QR2IDrf6E) · 2:23
+- [First Filament Launch! The Road to $10 Filament](https://youtu.be/pAq48rKGh2k) · 5:45
+- [Real 3D Printed Products: Wacky Bobbers](https://youtu.be/cbxD8Oz9L8Q) · 5:58
+- [The Leaky Roof Episode | Filament Details | Answering Comments | 3D Printing Podcast](https://youtu.be/wqL4OPGgMFU) · 30:45
+- [CAD vs Slicer. What to rely on when mass producing a part with 3D Printing.](https://youtu.be/rszX16LFW3U) · 3:13
+- [Slant 3D Filament Launching THIS SATURDAY | First Step to $10 Filament](https://youtu.be/CzzFuE0RU40) · 3:29
+- [Avoid These Common Mistakes for a Better Manufacturing Partnership](https://youtu.be/EWFushoVoc4) · 6:33
+- [What is a Digital Warehouse? How 3D Printing Transforms Inventory Management](https://youtu.be/2UX7X_5dfvQ) · 3:50
+- [3D Printing's High-Speed Future | CBAM 25 Release | Wohlers Report 2023 | 3D Printing News Roundup](https://youtu.be/WsOpTRl8s9Y) · 4:22
+- [Filament is Almost Ready | Nexa XiP Pro | RAPID Coming Up](https://youtu.be/f2PPISdhs9Q) · 18:32
+- [Projects We Killed | Iterations at a Startup](https://youtu.be/nZBrXPMydEI) · 8:58
+- [How to Lower Your Mass Production 3D Printing Costs](https://youtu.be/5GnzmeDFNGk) · 4:55
+- [The Engineering Miracle of Mass Production](https://youtu.be/9JC8KOVKoIE) · 9:03
+- [Worlds 1st 3D Printed Boxing Glove | Medical Grade 3D Printing | 4 Million YouTube Views](https://youtu.be/m9LJfxrodKc) · 30:47
+- [Real 3D Printed Products Using Vase Mode | Bene bFRIENDS | Design For Production 3D Printing](https://youtu.be/tlol_taTNnU) · 2:54
+- [5 Living Hinges for Mass Production 3D Printing](https://youtu.be/TiEyFle6lTM) · 6:05
+- [Ghost Kitchens Meet Ghost Factories: How Mr Beast Could Change Manufacturing](https://youtu.be/wDyDxCO4W1U) · 2:18
+- [Alternative to Pins and Holes: Design for Mass Production 3D Printing](https://youtu.be/xog9YlMt9UU) · 5:41
+- [Master Spools Don't Work, Slant 3D Updates](https://youtu.be/uv9pN0Ty3YI) · 19:21
+- [This 3D Printing Company is Using YOU for Free Marketing](https://youtu.be/AHnO7pWL-CM) · 2:16
+- [The Future of Youtube Merch is 3D Printed](https://youtu.be/QBIULYwYCy0) · 2:47
+- [Design for Mass Production 3D Printing: Spool Holder Exploration](https://youtu.be/YMk7EfbemGY) · 35:34
+- [Filament Spools Suck. So We Made a Better One](https://youtu.be/y9EBTua_lss) · 7:38
+- [Creality Announces K1 Series | Markforged Infringement Cases | 3D Printing in Military Sectors](https://youtu.be/lJ99ytunTzk) · 3:40
+- [Thoughts on the MK4, Fabbaloo Partnership, Filament Update](https://youtu.be/qXGMN1U4jBs) · 13:22
+- [What is Angled.io? Free and Unlimited Manufacturing](https://youtu.be/6tFtMuMy6oE) · 5:12
+- [Real 3D Printed Products: LittleBots | 10 Original Robotics Products in 2 Years](https://youtu.be/plzcdgsNn4M) · 6:29
+- [3D Printing Will Change E-commerce Forever](https://youtu.be/JbVi9Jucv88) · 5:04
+- [How to Get a Job in 3d Printing](https://youtu.be/gKczfa3tXBo) · 6:06
+- [Slant 3D Filament Update, 3D Printed Molds are Silly, Comments on Layer Lines Video](https://youtu.be/9LZwEYIS0cA) · 13:35
+- [Design a Lamp for Mass Production 3D Printing](https://youtu.be/xEjtyA2b5I0) · 18:59
+- [Stop Tall Prints From Falling Over - Design for Mass Production 3D Printing](https://youtu.be/3Acks3Wzjjo) · 3:56
+- [We made a MISTAKE! ..........................................(ON APRIL 1ST)](https://youtu.be/qOWqKVNtcEM) · 2:31
+- [Design Custom Electrical Enclosures for Mass Production 3D Printing](https://youtu.be/9ERY20MRJPo) · 11:59
+- ["I have Never Printed a Benchy." Slant 3D Making Filament, Framework and Ford Utilizing 3D Printing](https://youtu.be/NwLIRZAQ2g8) · 10:12
+- [Design for Mass Production 3D Printing: Ethernet Switch Bracket](https://youtu.be/Wd0MR4sPcK0) · 9:22
+- [Why We Turn Down Clients](https://youtu.be/aoUGs_k_Oq8) · 7:14
+- [Some Notes on NDAs & Trust in Manufacturing](https://youtu.be/A4IEE2dWWMI) · 4:45
+- [The Problems with "Made in the USA"](https://youtu.be/NQxWgWtbUpI) · 9:39
+- [Layer Lines Don't Matter | Design Textures for Mass Production 3D Printing](https://youtu.be/jIanWhvsWMc) · 4:31
+- [5 Filament Flaws Killing the 3D Printing Industry](https://youtu.be/uIYkOlyEXJM) · 12:13
+- [Should We Start Making Filament, 3D Systems' Fined, & Stratasys Buyout Attempt](https://youtu.be/wbOSENFpuz4) · 19:45
+- [AVOID These Common Mistakes with 3D Printed Products](https://youtu.be/sQflKQHDGsI) · 4:58
+- [3D Printing vs Injection Molding: From Design to Price](https://youtu.be/t0mCGcM2w7g) · 7:12
+- [3D Printing A Rocket | Relativity Space And How to Turn Thousands of Parts in a Couple Days](https://youtu.be/JjRqbu54r6Y) · 6:36
+- [The Thing Stopping 3D Printed Spare Parts](https://youtu.be/7MujrVzznRY) · 5:24
+- [Why is Filament so Expensive? Explained](https://youtu.be/qJ_EXlgd17c) · 4:50
+- [Wilson 3D Printed Basketball, 3D Print News, and Why We Don't Share Every Secret](https://youtu.be/epEkkLxPakU) · 19:51
+- [3D Hubs: The Fall of Crowdsourced 3D Printing](https://youtu.be/YVDWiyT8Adc) · 4:33
+- [So You Wanna Build a GIANT 3D Print Farm?](https://youtu.be/_4d4Nn8tIfw) · 8:23
+- [Robots that Run 3D Printer Farms](https://youtu.be/rJZQ3lTIkpw) · 6:11
+- [We are Launching a 3D Printing API](https://youtu.be/2JdSw0hxvs4) · 8:01
+- [Desktop Metal Layoffs, Prusa XL, and AI Making You More 3D Models.](https://youtu.be/vAs0RmFSv84) · 28:09
+- [How 3D Printing is Faster than Injection Molding](https://youtu.be/GlCNrwAsx1k) · 5:41
+- [These Free STL's are Better than Tree Supports](https://youtu.be/YL5lYEXbLDo) · 8:06
+- [The Cost of Mass Production 3D Printing Explained](https://youtu.be/0zLWaEarbj4) · 7:37
+- [Bambu Lab's X1-Carbon 3D Printer: Who is this Company?](https://youtu.be/q9ILxNfLuME) · 6:39
+- [We are Mass Producing 3D Printed Foam](https://youtu.be/YIoWGJ5rK78) · 6:06
+- [Cut Costs & Reduce Waste: The 3D Printing Solution for Toy Manufacturing](https://youtu.be/s-S4AFi2HX8) · 7:26
+- [Is This Robot Going to Takeover Our 3D Print Farm?](https://youtu.be/GeFzJ7teFjk) · 1:30
+- [Stop Using Brims, Do This Instead](https://youtu.be/MCcFMDv_4eo) · 4:33
+- [Totally Unique Promotional Products With 3d Printing](https://youtu.be/h6NTkRoNdMQ) · 2:34
+- [Meta 3D Printing VR Goggles for the Metaverse? Can We Use More Buzzwords?](https://youtu.be/3uV9lyeRvnY) · 5:44
+- [High Volume Resin 3D Printing - Formlabs Automation Ecosystem](https://youtu.be/VLpKiu2Epnc) · 6:52
+- [S25 Desktop Filament Extruder - A Year Later](https://youtu.be/uziOmehaQpE) · 4:24
+- [That Time FDM 3D Printing Saved Tesla's Model Y](https://youtu.be/aV2tv7GJ1-s) · 3:05
+- [This Filament Extruder Costs $12,000...How Well Does It Work?](https://youtu.be/ONAVJE4iE1A) · 5:37
+- [The Story of Desktop Metal ($DM) - Building a Giant 3D Printing Company](https://youtu.be/zi7ZvhiVqNw) · 6:21
+- [Customizability in 3D Printing is kind of Pointless.](https://youtu.be/lnVX6dRx8ig) · 4:48
+- [How Much Filament Does a Giant 3D Print Farm Use?](https://youtu.be/DNp6T611j3g) · 3:15
+- [Did Patents Slow Innovation in 3D Printing?](https://youtu.be/cN0Qm8b0kRs) · 4:20
+- [The Main Reason 3D Printing will Replace Injection Molding](https://youtu.be/2TS2sv22Bl4) · 3:43
+- [Prototyping is the Worst 3D Printing Business](https://youtu.be/XMRzugdqqM0) · 3:43
+- [This Bowl Holds Your Nuts but Hides the Shells](https://youtu.be/rgV_mtfRLB0) · 3:22
+- [Easiest Way to Eliminate Supports | 3D Printing Design for Beginners](https://youtu.be/FMs-VGAu_PQ) · 4:03
+- [Home 3D Printers Will Never Work](https://youtu.be/zj5Ow9_g6Mw) · 3:43
+- [Awesome 3D Printed Lamps - Gantri](https://youtu.be/mO5FyRsFh3A) · 2:50
+- [Manufacturers are Your BIGGEST Investors](https://youtu.be/-v76W_AMKjE) · 3:33
+- [Fast Radius Declares Bankruptcy - 3D Printing News](https://youtu.be/Z821LhRr4tg) · 6:04
+- [Reacting to the LTT Screwdriver: Making Products](https://youtu.be/F9k8MFvd-5g) · 21:26
+- [3D Printed Parts as Strong As Molded: Design for Mass Production 3D Printing](https://youtu.be/p-GuXDxQYkA) · 5:36
+- [Giant Machine or Giant 3D Print Farm? Which Wins?](https://youtu.be/nfXzj2zNclc) · 4:31
+- [Challenges of Creating a Hardware Startup | Slant 3D x Joule Case | Boise Entrepreneur Week 2022](https://youtu.be/S_FUH5VnFPE) · 38:43
+- [3D Printing is 1000x Better Than Injection Molding](https://youtu.be/rKCWJj4E2gg) · 5:57
+- [White Filament Will Destroy Your 3D Printer](https://youtu.be/22p4ThOfEO0) · 3:31
+- [How to Improve The Design of Your 3D Printed Parts Using Fillets](https://youtu.be/C0H_4fOm9CQ) · 4:04
+- [How to Design 3D Printed Parts for Auto Ejection | Design for Mass Production 3D Printing](https://youtu.be/SZwXREFoWKA) · 6:52
+- [7 GIGANTIC 3D Printer Farms Making Millions of Parts](https://youtu.be/XF_zGIUzYaI) · 7:41
+- [The Power of Diagonals: Design for Mass Production 3D Printing 1](https://youtu.be/8TIhkxQNINY) · 5:46
+- [The Problem With "Bed Slinger" 3D Printers](https://youtu.be/iWHBH_T-xqI) · 4:36
+- [The Story of Prusa Research](https://youtu.be/yoRJZEnmH2E) · 12:32
+- [What Does AI Generated Art Mean for 3D Printing?](https://youtu.be/hMIqAHtL9Do) · 4:54
+- [Mass Production 3D Printing - Production Manufacuting without the Molds](https://youtu.be/45_k5IJg7Oo) · 57
+- [The Future of Slant 3D: What Changes Are We Making At Our Giant 3D Print Farm?](https://youtu.be/5JKKIn1X1tQ) · 6:10
+- [The Future of Slant 3D: We are going to Start Making Some Changes](https://youtu.be/Inh6jZHAJOw) · 4:58
+- [What Are We Doing with a Giant 3D Print Farm?](https://youtu.be/Mka_MJmrgW0) · 3:46
+- [What is the Difference Between 3D Printing and Additive Manufacturing?](https://youtu.be/nRoXA8CM9XE) · 2:31
+- [What Is Additive Manufacturing?](https://youtu.be/ZzXT33dp6FE) · 4:05
+- [Is 3D Printing Food Safe?](https://youtu.be/g6U5jQXlWU4) · 3:34
+- [How To Use PETG in Mass Production 3D Printing](https://youtu.be/vE0806yUq7U) · 5:47
+- [This 3D Printed Squirt Gun Puts a New Spin on Water Fights](https://youtu.be/x8rkRHyLr9c) · 58
+- [Things to Consider When Using PLA For Mass Production 3D Printing](https://youtu.be/GRlX27WgySQ) · 5:00
+- [3D Printing Is Legal Now!?](https://youtu.be/RQ-4nwl6ino) · 2:27
+- [3D Printer Problems: How To Deal With Overhangs](https://youtu.be/sZZyOd1iYcM) · 1:39
+- [3D Printer Problems: How To Fix Single Layer Skipping](https://youtu.be/H5zCxJJy3Ks) · 1:27
+- [Empty Mega 3D Printing Farm Tour](https://youtu.be/htol2PMhSuE) · 7:45
+- [Why FDM Printer Farms For Mass Production](https://youtu.be/3WyRaZF5Dig) · 8:18
+- [Why We Decided To Build Print Farms](https://youtu.be/aCH9iYOfiwM) · 8:49
+- [Slant 3D: Our Services](https://youtu.be/a_I98wqlpsU) · 1:06
+- [The Problem With Mass Production Metal 3D Printing](https://youtu.be/iCIUWumbdmE) · 6:00
+- [Hasbro Will Turn You Into An Action Figure](https://youtu.be/0vJYEkyvHDQ) · 2:32
+- [3D Printer Problems: How To Fix Extrusion Skipping](https://youtu.be/abFAQGlhTgk) · 1:19
+- [3D Printer Problems: How To Fix Prints Not Sticking To The Print Bed](https://youtu.be/fYOHFutTgT0) · 2:07
+- [3D Printer Problems: How To Fix Print Separation](https://youtu.be/Z-HMXuXWBfk) · 1:25
+- [Does Slant3D Do Mass Production Metal 3D Printing?](https://youtu.be/AM3wRfSvtLs) · 7:20
+- [Mass Production 3D Printing With Ultraviolet Resistant Materials](https://youtu.be/nF5k_tmQ7k0) · 3:45
+- [Design for 3D Printing: Grip Fins](https://youtu.be/yzg_NXM-NRs) · 5:21
+- [Are You Having Trouble Finding Spare Parts?](https://youtu.be/kUS0YDPkVAA) · 2:32
+- [Troubleshooting 21 Different 3D Printing Problems](https://youtu.be/ZgrlGfftm0k) · 23:48
+- [Mass Producing Custom Electronics Enclosures With 3D Printing Farms](https://youtu.be/MiCRp2uV1MM) · 7:46
+- [3d Printing is More Environmentally Friendly than Injection Molding](https://youtu.be/4JSU7tJsRXo) · 4:27
+- [There Is Not A 3D Printer Made For 3D Printer Farms](https://youtu.be/0flrGublPIE) · 4:26
+- [3D Printing Has A BIG Supply Problem...But It's Not What You Think It Is.](https://youtu.be/DiupjIdI3KQ) · 5:37
+- [This Giant 3D Printer Farm Is The Future Of Manufacturing](https://youtu.be/JLnnQsMaJKY) · 2:04
+- [Can 3D Printed Parts be Waterproof?](https://youtu.be/Yk0I4Tf-E8c) · 3:16
+- [First Thoughts on Ultimaker/Makerbot Merger](https://youtu.be/nzmjNOvCidQ) · 3:11
+- [Best Design Tips for 3D Printing Production](https://youtu.be/NaQ_Sa1BaqU) · 6:31
+- [Moving a Giant 3D Printing Farm (Hundreds of 3D Printers)](https://youtu.be/IFGshDyDodU) · 2:27
+- [This Giant 3D Printing Farm is Too Small](https://youtu.be/x13YcJTmaI8) · 3:37
+- [How Does Slant 3D Manage So Many Machines?](https://youtu.be/ws-ae8krKV4) · 2:47
+- [How Does Slant 3D Keep Products Consistent?](https://youtu.be/wuoF0xLxZcM) · 4:25
+- [How Does Slant 3D Ensure Part Quality?](https://youtu.be/qD0vnoo5kh0) · 2:16
+- [Step by Step: How to Integrate Your Etsy Store with Slant 3D](https://youtu.be/fSqufB0cUQw) · 7:40
+- [Why Print Farms Need to Build Their Own Printers](https://youtu.be/hjRn8-5y4ck) · 4:17
+- [Why is 3D Printing So Much Cheaper Than Injection Molding?](https://youtu.be/Hg0YVPPnf_0) · 2:30
+- [Is 3D Printing Worse Than Injection Molding? Not At All](https://youtu.be/ylqsMbUyYs4) · 2:34
+- [How 3D Printing Can Use the Same Material but Create Different Properties.](https://youtu.be/pZLxi9OaFLg) · 2:32
+- [What are the Most Common Materials Used in 3D Printing?](https://youtu.be/ELnO2c1nF8U) · 3:16
+- [Why FDM is the Cheapest Form of 3D Printing](https://youtu.be/wTuWXqdfJ7s) · 2:39
+- [Why Slant 3D Uses an FDM Printing Process](https://youtu.be/ID--lh1LEnE) · 3:00
+- [Every Primary 3D Printing Process Explained](https://youtu.be/udWS6ZKoKZY) · 3:21
+- [How to Build a Print Farm...Without Actually Building a Print Farm](https://youtu.be/S3nh7aASfa8) · 1:49
+- [What are the Benefits of Carbon Fiber Printing?](https://youtu.be/0rdIIvhLghw) · 2:12
+- [Are Carbon Fiber 3D Prints as strong as Aluminum?](https://youtu.be/kQ8FkVi-Kes) · 1:48
+- [Manufacturing Promotional Items with 3D Printing](https://youtu.be/bgiAxMEjr2I) · 2:26
+- [How Many Parts Can Be Made with 3D Printing?](https://youtu.be/ZE2fM1YIvGM) · 3:55
+- [3D Printing VS Injection Molding: Manufacturing Textures](https://youtu.be/RAn2FP-d21I) · 3:01
+- [3D Printing VS Injection Molding: Manufacturing Solid Objects](https://youtu.be/t122wEA5Aj8) · 2:11
+- [Is 3D Printing Cheaper than Injection Molding?](https://youtu.be/CbdLP8wiJ6M) · 6:31
+- [Mass Producing Rubber Parts with 3D Printing](https://youtu.be/XtU0p-bdZMo) · 3:04
+- [Twist 3D Printing Service - 3D Print any Model for $29](https://youtu.be/HZHe54GvlrA) · 31
+- [Bakers Cube All-in-one  Measuring Cups](https://youtu.be/ybggGmRGo-Y) · 40
+- [Mason 3D Printer Printing Upside Down and Sideways](https://youtu.be/YMOVa26t48Q) · 1:25
+- [BagClamp: Put a Lid on Your Bags](https://youtu.be/xVkB7boVds8) · 1:01
+- [Tools to Open a Open a Door Without Touching It](https://youtu.be/qglAb6NUyuw) · 30
+- [Production 3D Printing by Slant 3D](https://youtu.be/SDUv3WbR8iQ) · 2:07
+- [Production 3D Printing. An Alternative to Injection Molding](https://youtu.be/9owBe4_DVHQ) · 1:33
+- [How to Level the Mason 3D Printer Bed](https://youtu.be/2gx8AlYYODc) · 1:23
+- [How to Change the Nozzle on Your Mason 3D Printer](https://youtu.be/ta2dUKVrfek) · 1:27
+- [Remove Filament From Extruder Head of Mason 3D Printer](https://youtu.be/OsUSB9RTTIs) · 35
+- [Loading Filament Into your Mason 3D Printer](https://youtu.be/XN_SOaJfwlc) · 53
+- [Walkthrough of Cura 4.0 Print Settings](https://youtu.be/qpo4WsEeYJo) · 9:04
+- [Import Material Settings to Cura  for Mason 3D Printer](https://youtu.be/NGb-IYt5qYU) · 2:18
+- [Create Mason 3D Printer Profile in Cura 4.0](https://youtu.be/XR7xrZvIkVA) · 2:18
+- [Download Cura 4.0 for the Mason 3D Printer](https://youtu.be/h1MRL12PZ60) · 2:50
+- [Mason 3D Printer Initial Preview](https://youtu.be/WRl0PCLMtd8) · 1:26
+- [Imagine Making Thousands of Parts, without a Mold](https://youtu.be/7G4gNzVi-j8) · 2:00
+- [The Slant 3D Reusable Filament Spool Intro](https://youtu.be/JwY6bPyBw5s) · 3:17
+- [Slant 3D: Production Manufacturing Without the Molds](https://youtu.be/Mam0pV0eRsM) · 1:30

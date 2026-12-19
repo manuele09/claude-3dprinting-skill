@@ -1,0 +1,13 @@
+# Contenuti di terzi (trascrizioni, video, fotogrammi): solo in locale
+fonti/_media/
+
+# Output rigenerabili delle prove (si ricreano dagli script)
+*.stl
+*.step
+*.3mf
+*.glb
+*.vtu
+prove/**/fea_*/
+
+__pycache__/
+.venv/

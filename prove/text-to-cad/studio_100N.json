@@ -1,0 +1,4 @@
+{
+  "fixtures": [{"faces": ["gancio/f:gancio_body.corpo_nmhape_cut1~94fcd3559e71"], "type": "fixed"}],
+  "loads": [{"faces": ["gancio/f:gancio_body.corpo_ejojpe~1ba1f2dd2ea7", "gancio/f:gancio_body.corpo_nmhape_cut1~2dda8a711a16", "gancio/f:gancio_body.corpo_nmhape_cut1~8b68d34827df"], "type": "force", "vector_N": [0, -100, 0]}]
+}
