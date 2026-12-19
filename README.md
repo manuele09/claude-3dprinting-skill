@@ -20,12 +20,13 @@ Modelling, printability (DFM) and strength (FEA) checks are delegated to the
 | `INDICE.md` | Index of cards and rules |
 | `schede/` | Topic cards, plus `_modello.md` (card template) |
 | `regole/` | Cross-cutting design rules |
-| `fonti/youtube/` | One note per studied video: what it covers, which cards it fed |
-| `fonti/registro.md` | History of every evaluated video: studied, partial or rejected, and what it fed |
-| `fonti/lacune.md` | Topics searched without finding a good source |
+| `fonti/youtube/`, `fonti/web/` | One note per studied source: what it covers, which cards it fed |
+| `fonti/registro.md` | History of every evaluated source: candidate, studied, partial or rejected, and what it fed |
+| `fonti/lacune.md` | Missing topics: expected, searched without a source, filled |
 | `fonti/cataloghi/` | Video lists of the monitored channels (no Shorts) |
-| `studia-video.md` | How to study a video and turn it into a card |
-| `strumenti/video.py` | Helper: search, channel catalog, transcript, contact sheets, frames (yt-dlp + ffmpeg) |
+| `studia-video.md` | How to study a source and turn it into a card |
+| `strumenti/db.py` | All mechanical steps: search with status, registry, notes, index, consistency check, transcripts with timestamps, quotes, contact sheets, frames |
+| `tests/` | Offline tests for `db.py` (`python3 -m unittest discover tests`) |
 | `prove/` | Test models built from the cards |
 
 Third-party material (transcripts, video frames) is kept locally in `fonti/_media/` and is not part of
@@ -40,5 +41,10 @@ claude plugin marketplace add earthtojake/text-to-cad#latest
 claude plugin install text-to-cad@earthtojake
 ```
 
-`strumenti/video.py` needs `yt-dlp` (with a JavaScript runtime such as Deno) and `ffmpeg`; `uv` is used
-for the transcript fallback.
+`strumenti/db.py` needs Python 3.10+; the commands that reach YouTube also need `yt-dlp` (with a
+JavaScript runtime such as Deno) and `ffmpeg`. If `uv` is installed, the transcript fallback runs
+`uvx --from youtube-transcript-api`, which downloads that package on first use.
+
+Every claim in a card is tagged with its origin (said, seen, measured, deduced, checked in CAD, checked
+by printing) and, when it comes from a video, links to the exact minute. `db.py verifica` checks these
+links in both directions.

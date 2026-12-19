@@ -6,8 +6,7 @@
 - **Pubblicato:** 2026-11-20
 - **Studiato il:** 2026-12-05
 - **CAD nel video:** Autodesk Fusion
-- **Schede:** [gancio a parete](../../schede/gancio-a-parete.md)
-- **Regole:** [orientamento e carichi](../../regole/orientamento-e-carichi.md), da O1 a O10
+- **Contributi:** [gancio-a-parete](../../schede/gancio-a-parete.md), [orientamento-e-carichi](../../regole/orientamento-e-carichi.md) (O1–O10)
 
 ## Struttura
 
@@ -22,10 +21,10 @@ Il video parte da un gancio a L che si rompe e lo migliora per passi successivi:
 
 | Tratto | Contenuto |
 |---|---|
-| 0:00–7:19 | Iterazioni intermedie. Utili solo per i motivi delle feature e per la regola O10 (micro-feature) |
-| **7:19–8:49** | **Versione finale** |
-| 8:49–9:39 | Riepilogo dei principi |
-| 9:39–10:38 | Promozione dei servizi Slant 3D, senza contenuto tecnico |
+| [0:00](https://youtu.be/9-7Ky6kjXkk?t=0)–[7:19](https://youtu.be/9-7Ky6kjXkk?t=439) | Iterazioni intermedie. Utili solo per i motivi delle feature e per la regola O10 (micro-feature) |
+| **[7:19](https://youtu.be/9-7Ky6kjXkk?t=439)–[8:49](https://youtu.be/9-7Ky6kjXkk?t=529)** | **Versione finale** |
+| [8:49](https://youtu.be/9-7Ky6kjXkk?t=529)–[9:39](https://youtu.be/9-7Ky6kjXkk?t=579) | Riepilogo dei principi |
+| [9:39](https://youtu.be/9-7Ky6kjXkk?t=579)–10:38 | Promozione dei servizi Slant 3D, senza contenuto tecnico |
 
 ## Note
 - Il video ha tracce doppiate in molte lingue: usare la trascrizione `en-orig`.

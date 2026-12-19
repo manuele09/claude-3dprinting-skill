@@ -11,3 +11,5 @@ prove/**/fea_*/
 
 __pycache__/
 .venv/
+*.sc
+prove/confronto/solidcraft/*_out.json

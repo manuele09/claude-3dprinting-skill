@@ -1,6 +1,9 @@
 # Catalogo: https://www.youtube.com/@CNCKitchen
+Canale: CNC Kitchen
+Note: Prove di resistenza misurate (inserti filettati, viti, orientamento, riempimento, pareti): fonte di dati [M] per le regole, meno per la geometria. Playlist chiave: 3D Printing for Engineers, Strength Tests, 3D Printing Tips
+Aggiornato: 2026-12-19
 
-233 video lunghi, 11 playlist (Shorts esclusi).
+233 video lunghi, 10 playlist (Shorts esclusi).
 
 
 ## Events (16)
@@ -30,12 +33,6 @@ https://www.youtube.com/playlist?list=PLEOQTmIWJ_rmLuSFF7CUjQTWaMWJoNS49
 - [3D Printed Color Images! #MRRF2022](https://youtu.be/ULK1XiMbelU) · 6:36
 - [The Toolchanger that ROTATES! #MRRF2022](https://youtu.be/xXM4liUgNNU) · 4:41
 - [Minimalistic CNC Router makes incredible parts! #MRRF2022](https://youtu.be/eN3LsQfmXSo) · 5:40
-
-## Shorts (2)
-https://www.youtube.com/playlist?list=PLEOQTmIWJ_rn_NbeXgyi5dIsJf2K7KB3S
-
-- [Can you burn out a REVO nozzle? #shorts](https://youtu.be/fHHR1EuinpI) · 1:00
-- [Russland probt Atomwaffeneinsatz](https://youtu.be/BZL3GNEVZQs) · 1:23
 
 ## Reviews (46)
 https://www.youtube.com/playlist?list=PLEOQTmIWJ_rn_xDNG8-70YIi5mbruqAYg

@@ -1,15 +1,17 @@
 # Catalogo: https://www.youtube.com/@MakersMuse
+Canale: Maker's Muse
+Note: Tutorial CAD passo passo per la stampa: cerniere stampabili, prove di tolleranza e gioco. Playlist chiave: Advanced CAD tutorials (Fusion), 3D Modelling - CAD for 3D Printing, CAD For Newbies, 3D Printing 101
+Aggiornato: 2026-12-19
 
-654 video lunghi, 13 playlist (Shorts esclusi).
+650 video lunghi, 13 playlist (Shorts esclusi).
 
 
-## 3D Printing Mastery (4)
+## 3D Printing Mastery (3)
 https://www.youtube.com/playlist?list=PLd7YwDftJv6o
 
 - [What infill should you use? 3D Printing Mastery](https://youtu.be/vAA0YSE2r_o) · 5:53
 - [What layer height should you use? 3D Printing Mastery](https://youtu.be/0TLCu7qG3Rg) · 8:46
 - [Beginner's guide to slicing (using OrcaSlicer) - 3D Printing Mastery](https://youtu.be/AZNaGiMkKns) · 14:26
-- [You Can’t Kill the Dancing Crab Robot](https://youtu.be/TYbseqHezaw) · 28
 
 ## Advanced CAD tutorials for 3D Printing using Autodesk Fusion (8)
 https://www.youtube.com/playlist?list=PLTCCNNvHC8PBFwVx0KMq2UspGe5Kweygs
@@ -462,7 +464,6 @@ https://www.youtube.com/playlist?list=PLTCCNNvHC8PDtvoalZ7GK7Sco7xI2-Hix
 - [Designing a Cyberpunk Headphone Holder (With RGB!)](https://youtu.be/FN8TnS9lf4g) · 11:36
 - [Wrap Text in Fusion 360 using Emboss (FINALLY!!!)](https://youtu.be/Taymf_INu_U) · 13:11
 - [DIY Studio Monitors - LBM MKII Kit Review](https://youtu.be/G6Fx3lfUvjU) · 10:49
-- [Popeye breaks the puzzle.](https://youtu.be/1b6w3ww14d0) · 23
 - [Upgrade your Desk with 3D Printing (MUST HAVE MODS)](https://youtu.be/A95tIwBaDMk) · 16:17
 - [Is this the future of footwear?](https://youtu.be/PNn3DM2JUpQ) · 9:38
 - [Maintain your 3D Printer and get great prints!](https://youtu.be/v8SwY8yveqc) · 16:11
@@ -568,7 +569,6 @@ https://www.youtube.com/playlist?list=PLTCCNNvHC8PDtvoalZ7GK7Sco7xI2-Hix
 - [Can you leave 3D Prints outside? PLA in the sun for a year!](https://youtu.be/qqNfa_zExRU) · 6:18
 - [How to hide geometry within .stl files for 3D Printing](https://youtu.be/ElJHM6IMIMg) · 13:53
 - [When your projects FAIL (and why that's a good thing!)](https://youtu.be/936QVti0MGY) · 10:03
-- [Welcome to Maker's Muse - Trailer](https://youtu.be/iiMX4IdrYyI) · 28
 - [Incredible Rolling Objects which aren't Spheres!](https://youtu.be/fRqwYsfiME8) · 7:26
 - [Turn ANYTHING into a 3x3 Twisty Puzzle - Full Tutorial](https://youtu.be/ift2S2awm18) · 40:06
 - [3D Printing Questions?](https://youtu.be/IqolPUf-Vvw) · 2:18
@@ -807,7 +807,6 @@ https://www.youtube.com/playlist?list=PLTCCNNvHC8PDtvoalZ7GK7Sco7xI2-Hix
 - [Fixing impossible STL's with Meshmixer 3.1.118 BETA](https://youtu.be/8ECNP3WN_-Q) · 19:32
 - [$60K of 3D Printers Stolen, questions and updates - Vlog June 2016](https://youtu.be/gIr6wVXdSIU) · 5:35
 - [CEL Robox 3D Printer Review - 2016](https://youtu.be/TluyP-PK_3o) · 16:32
-- [No stream tomorrow due to Robot Overlords](https://youtu.be/tbJpfg-ND_U) · 28
 - [$89 LED Projector - The BlitzWolf BW-MP1](https://youtu.be/al8GsnHYPC8) · 5:46
 - [Robowars Sydney 2016 - Watch Combat Robots Live this Sunday](https://youtu.be/9Fxs5i9JV4I) · 2:03
 - [What 3D Printer should you Buy?](https://youtu.be/tFB0sSKUN1w) · 3:18
@@ -888,7 +887,6 @@ https://www.youtube.com/playlist?list=PLTCCNNvHC8PDtvoalZ7GK7Sco7xI2-Hix
 - [#3DPrintingOnYoutube - Q&A - 2015](https://youtu.be/JA16O8diANI) · 3:47
 - [Wanhao Duplicator i3 3D Printer Review - 2015](https://youtu.be/wzhttJ1h5OY) · 7:28
 - [Turn your head into a Zombie Candy Bowl! Maker's Muse Halloween Special - 2015](https://youtu.be/oWdKZhQU6cY) · 3:26
-- [What Maker's Muse is all About! - 2015](https://youtu.be/DdS16CN2E1I) · 57
 - [3D Print in ANY COLOUR with this Super Easy Hack](https://youtu.be/nwqjz5nxOw0) · 3:10
 - [Rigid.Ink PLA Filament Review - 2015](https://youtu.be/CS_T1Eg-E5I) · 4:00
 - [Is this the best 3D Scanner of 2015? Einscan S Review - 2015](https://youtu.be/9GNG_yF_u3c) · 9:03

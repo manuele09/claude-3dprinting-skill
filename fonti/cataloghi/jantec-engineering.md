@@ -1,4 +1,7 @@
 # Catalogo: https://www.youtube.com/@JanTecEngineering
+Canale: JanTec Engineering
+Note: Canale piccolo: hardware inserito durante la stampa, superfici lisce, prove di filamenti
+Aggiornato: 2026-12-19
 
 34 video lunghi, 4 playlist (Shorts esclusi).
 

@@ -1,6 +1,9 @@
 # Catalogo: https://www.youtube.com/@Factorian_Designs
+Canale: Factorian Designs
+Note: Quasi solo Shorts (esclusi): restano pochi video lunghi, soprattutto tutorial di slicer
+Aggiornato: 2026-12-19
 
-10 video lunghi, 2 playlist (Shorts esclusi).
+10 video lunghi, 1 playlist (Shorts esclusi).
 
 
 ## Slicer Tutorials for 3D printing (12)

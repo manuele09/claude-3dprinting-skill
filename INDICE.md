@@ -1,31 +1,36 @@
 # Indice
 
-Una riga per voce. Cerca per argomento o sinonimo, poi apri **solo** i file che servono.
+Generato da `strumenti/db.py indice`: non modificarlo a mano. Cerca per argomento o sinonimo,
+poi apri **solo** i file che servono.
 
-Storico dei video valutati: [fonti/registro.md](fonti/registro.md) · Argomenti cercati senza fonte: [fonti/lacune.md](fonti/lacune.md)
+Storico delle fonti: [fonti/registro.md](fonti/registro.md) · Argomenti mancanti: [fonti/lacune.md](fonti/lacune.md)
 
 ## Schede (per argomento)
 
-| Argomento | Sinonimi | File | Fonti |
-|---|---|---|---|
-| Gancio a parete robusto | gancio, appendiabiti, wall hook, coat hook, sbalzo, cantilever, mensola | [schede/gancio-a-parete.md](schede/gancio-a-parete.md) | Slant 3D 9-7Ky6kjXkk |
+| Argomento | Sinonimi | File | Fonti | Stato |
+|---|---|---|---|---|
+| Gancio a parete robusto | gancio, appendiabiti, wall hook, coat hook, supporto a sbalzo, mensola a sbalzo, cantilever | [schede/gancio-a-parete.md](schede/gancio-a-parete.md) | Slant 3D 9-7Ky6kjXkk | provata-cad |
 
 ## Regole trasversali
 
-| Tema | Copre | File |
-|---|---|---|
-| Orientamento e carichi | anisotropia, strati, fori e viti, sezioni piene, concentrazione degli sforzi, nervature, micro-feature, spigoli a lama | [regole/orientamento-e-carichi.md](regole/orientamento-e-carichi.md) |
+| Tema | Sinonimi | File | Fonti |
+|---|---|---|---|
+| Orientamento e carichi | anisotropia, strati, layer, fori e viti, sezioni piene, concentrazione degli sforzi, nervature, micro-feature, spigoli a lama | [regole/orientamento-e-carichi.md](regole/orientamento-e-carichi.md) | Slant 3D 9-7Ky6kjXkk |
 
-## Canali monitorati (si interrogano con `video.py trova`)
+## Canali monitorati
 
-| Canale | File | Note |
-|---|---|---|
-| Slant 3D | [fonti/cataloghi/slant3d.md](fonti/cataloghi/slant3d.md) | Playlist utili: "How-to Design for Mass Production 3D Printing" (174), "Design Your Own Supports" (9), "Stop Using Slicer Settings" (5), "Testing Lab" (9). Taglio da produzione in serie: niente supporti, costo per pezzo |
-| CNC Kitchen | [fonti/cataloghi/cnc-kitchen.md](fonti/cataloghi/cnc-kitchen.md) | Playlist utili: "3D Printing for Engineers" (69), "Strength Tests" (55), "3D Printing Tips" (43). Prove di resistenza misurate: inserti filettati, viti, orientamento, riempimento, pareti; anche filetti stampati modellati in Fusion. Fonte per i numeri delle regole, meno per la geometria |
-| Maker's Muse | [fonti/cataloghi/makers-muse.md](fonti/cataloghi/makers-muse.md) | Playlist utili: "Advanced CAD tutorials for 3D Printing using Autodesk Fusion" (8), "3D Modelling - CAD for 3D Printing" (12), "CAD For Newbies" (14), "3D Printing 101" (48). Tutorial CAD passo passo: cerniere stampabili, prove di tolleranza e gioco |
-| JanTec Engineering | [fonti/cataloghi/jantec-engineering.md](fonti/cataloghi/jantec-engineering.md) | Canale piccolo (34 video). Playlist "Beginner friendly 3D Printing videos" (24), "Filament Tests" (8). Hardware inserito durante la stampa, superfici lisce |
-| Factorian Designs | [fonti/cataloghi/factorian-designs.md](fonti/cataloghi/factorian-designs.md) | Quasi solo Shorts (10 video lunghi). Playlist "Design Shorts" (18), "Slicer Tutorials" (14). Trucchi di design brevi: utili per idee, poveri di costruzione |
+Non leggere i cataloghi: si interrogano con `strumenti/db.py trova`.
 
-## Argomenti da coprire (richieste previste, nessuna scheda ancora)
+| Canale | Video lunghi | Aggiornato | Note |
+|---|---|---|---|
+| [CNC Kitchen](https://www.youtube.com/@CNCKitchen) | 233 | 2026-12-19 | Prove di resistenza misurate (inserti filettati, viti, orientamento, riempimento, pareti): fonte di dati [M] per le regole, meno per la geometria. Playlist chiave: 3D Printing for Engineers, Strength Tests, 3D Printing Tips |
+| [Factorian Designs](https://www.youtube.com/@Factorian_Designs) | 10 | 2026-12-19 | Quasi solo Shorts (esclusi): restano pochi video lunghi, soprattutto tutorial di slicer |
+| [JanTec Engineering](https://www.youtube.com/@JanTecEngineering) | 34 | 2026-12-19 | Canale piccolo: hardware inserito durante la stampa, superfici lisce, prove di filamenti |
+| [Maker's Muse](https://www.youtube.com/@MakersMuse) | 650 | 2026-12-19 | Tutorial CAD passo passo per la stampa: cerniere stampabili, prove di tolleranza e gioco. Playlist chiave: Advanced CAD tutorials (Fusion), 3D Modelling - CAD for 3D Printing, CAD For Newbies, 3D Printing 101 |
+| [Slant 3D](https://www.youtube.com/@slant3d) | 652 | 2026-12-19 | Taglio da produzione in serie: niente supporti, costo per pezzo. Playlist chiave: How-to Design for Mass Production 3D Printing, Design Your Own Supports, Stop Using Slicer Settings, Testing Lab |
 
-cerniere (living hinge, print-in-place) · incastri a scatto (snap-fit) · molle stampate · fori e inserti filettati · tolleranze e accoppiamenti · contenitori e coperchi · perni
+## Argomenti mancanti
+
+Previsti: cerniere (living hinge, print-in-place) · incastri a scatto (snap-fit) · molle stampate · fori orizzontali e verticali (a goccia, compensazione) · inserti a caldo, dadi catturati, viti autofilettanti · filetti stampati · tolleranze e accoppiamenti · sbalzi e ponti (45°, smussi in basso, raccordi in alto) · spessori multipli di w e altezze multiple di h · materiali e creep (PLA, PETG, ASA, TPU) · deformazione da ritiro e angoli (warping) · divisione in parti e assemblaggio · testo in rilievo e incavo · pause per inserti durante la stampa · contenitori e coperchi · perni e assi
+
+Cercati senza fonte: nessuno

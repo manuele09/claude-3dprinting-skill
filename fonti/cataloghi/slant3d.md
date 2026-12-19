@@ -1,6 +1,9 @@
 # Catalogo: https://www.youtube.com/@slant3d
+Canale: Slant 3D
+Note: Taglio da produzione in serie: niente supporti, costo per pezzo. Playlist chiave: How-to Design for Mass Production 3D Printing, Design Your Own Supports, Stop Using Slicer Settings, Testing Lab
+Aggiornato: 2026-12-19
 
-662 video lunghi, 21 playlist (Shorts esclusi).
+652 video lunghi, 18 playlist (Shorts esclusi).
 
 
 ## 3D Printing Tools, Software, and Misc (11)
@@ -163,7 +166,7 @@ https://www.youtube.com/playlist?list=PLkUv8_afCbJ_NxE2Nr10h9a8WSBfUXMZ7
 - [We Made $1 Filament](https://youtu.be/7EXcCx2wpm0) · 1:18
 - [We Solved the Biggest Problem in 3D Printing](https://youtu.be/RUnvd3xVbpk) · 6:28
 
-## Considering Using Mass Production 3D Printing? Watch these. (90)
+## Considering Using Mass Production 3D Printing? Watch these. (89)
 https://www.youtube.com/playlist?list=PLkUv8_afCbJ87p6HZtyuyRozHGjrJ9472
 
 - [Print in Place Latch Mechanism | Design for Mass Production 3D Printing](https://youtu.be/4wRKmcWXEkw) · 7:09
@@ -248,7 +251,6 @@ https://www.youtube.com/playlist?list=PLkUv8_afCbJ87p6HZtyuyRozHGjrJ9472
 - [Slant 3D: Our Services](https://youtu.be/a_I98wqlpsU) · 1:06
 - [How Does Slant 3D Keep Products Consistent?](https://youtu.be/wuoF0xLxZcM) · 4:25
 - [How Does Slant 3D Ensure Part Quality?](https://youtu.be/qD0vnoo5kh0) · 2:16
-- [Mass Production 3D Printing - Production Manufacuting without the Molds](https://youtu.be/45_k5IJg7Oo) · 57
 - [Does Slant3D Do Mass Production Metal 3D Printing?](https://youtu.be/AM3wRfSvtLs) · 7:20
 - [Step by Step: How to Integrate Your Etsy Store with Slant 3D](https://youtu.be/fSqufB0cUQw) · 7:40
 - [How 3D Printing Can Use the Same Material but Create Different Properties.](https://youtu.be/pZLxi9OaFLg) · 2:32
@@ -518,17 +520,7 @@ https://www.youtube.com/playlist?list=PLkUv8_afCbJ_C7TDRDxNpjpzOMfEdbXzb
 - [Is This Robot Going to Takeover Our 3D Print Farm?](https://youtu.be/GeFzJ7teFjk) · 1:30
 - [Meta 3D Printing VR Goggles for the Metaverse? Can We Use More Buzzwords?](https://youtu.be/3uV9lyeRvnY) · 5:44
 
-## Slant 3D Shorts (6)
-https://www.youtube.com/playlist?list=PLkUv8_afCbJ-iMiPAP5dK4nncE48J7Van
-
-- [NA](https://youtu.be/awcjoqryMkg) · NA
-- [NA](https://youtu.be/q5_8Sq-LLhk) · NA
-- [2026 07 20 PortalsAd 002](https://youtu.be/EqeTkHua-OY) · 25
-- [3D Printing's Billion Dollar Opportunity Suppressors!](https://youtu.be/gp00e8yWzW4) · 33
-- [Designing Airflow Like a Pro](https://youtu.be/j_cqsdSITAw) · 47
-- [3D Printing Allows Textures](https://youtu.be/HVlUm0CasEU) · 24
-
-## Learn More About Slant 3D (81)
+## Learn More About Slant 3D (79)
 https://www.youtube.com/playlist?list=PLkUv8_afCbJ_SdHmMHWS4ZfvmOAio7_-b
 
 - [The Biggest 3D Print Farms in 2026](https://youtu.be/CPj4tsABUiU) · 12:07
@@ -576,7 +568,6 @@ https://www.youtube.com/playlist?list=PLkUv8_afCbJ_SdHmMHWS4ZfvmOAio7_-b
 - [We Made a 3D Printed Squirt Gun and Put it on Kickstarter. Here's What Happened](https://youtu.be/mXkGvX3PdQg) · 5:00
 - [We Launched a 3D Print On Demand Software](https://youtu.be/AcgWtkdUg4U) · 5:15
 - [How To Get Your Spare Parts with Mass Production 3D Printing](https://youtu.be/CQrN3RLF1gY) · 8:16
-- [Slant 3D | Mass Production 3D Printing](https://youtu.be/fjptK6v2s6Q) · 30
 - [Slant 3D Mass Production 3D Printing  Onboarding Process](https://youtu.be/fcaFITl27t4) · 7:35
 - [Slant 3D Mass Production 3D Printing Quoting Process](https://youtu.be/_3XYHbOjfcQ) · 4:38
 - [How We Built a GIANT 3D Print Farm | The Slant 3D Story...so far](https://youtu.be/AjlSTJ_oF5U) · 16:51
@@ -598,7 +589,6 @@ https://www.youtube.com/playlist?list=PLkUv8_afCbJ_SdHmMHWS4ZfvmOAio7_-b
 - [Is This Robot Going to Takeover Our 3D Print Farm?](https://youtu.be/GeFzJ7teFjk) · 1:30
 - [How Much Filament Does a Giant 3D Print Farm Use?](https://youtu.be/DNp6T611j3g) · 3:15
 - [Challenges of Creating a Hardware Startup | Slant 3D x Joule Case | Boise Entrepreneur Week 2022](https://youtu.be/S_FUH5VnFPE) · 38:43
-- [Mass Production 3D Printing - Production Manufacuting without the Molds](https://youtu.be/45_k5IJg7Oo) · 57
 - [The Future of Slant 3D: What Changes Are We Making At Our Giant 3D Print Farm?](https://youtu.be/5JKKIn1X1tQ) · 6:10
 - [The Future of Slant 3D: We are going to Start Making Some Changes](https://youtu.be/Inh6jZHAJOw) · 4:58
 - [What Are We Doing with a Giant 3D Print Farm?](https://youtu.be/Mka_MJmrgW0) · 3:46
@@ -1028,7 +1018,6 @@ https://www.youtube.com/playlist?list=PLkUv8_afCbJ8Wq5kij8iuNhLIZTMklnbi
 - [Bambu Lab H2S & Vortek Hotend | Turn On Your Etsy Ads | 3D Printing News | Podcast Ep 120](https://youtu.be/py1Se0IanVQ) · 32:54
 - [Design Compliant Lids for Perfect Tolerance Every Time | Design for 3D Printing: Lids: Vol. 2](https://youtu.be/IZKh6lo9SP4) · 6:17
 - [Sued for Pirated 3DPrint? | We're Selling PETG | Portals Release | 3D Printing News | Podcast Ep 119](https://youtu.be/envkPbYLO5E) · 52:04
-- [A Teleport User wanted to see the quality of our print farm.](https://youtu.be/vpC4-_QoQNw) · 27
 - [Horizontal Pins with Perfect Tolerance | Design for 3D Printing](https://youtu.be/Iyxp_Rjz3wo) · 8:06
 - [It's Almost Here | Tangled's Back | Bambu Lab H2D Pro | 3D Systems Financials | Podcast Ep 118](https://youtu.be/dJWC7seCmEQ) · 49:46
 - [Design Unbreakable Pins with Perfect Tolerances](https://youtu.be/uMA-Wt-z_BU) · 7:31
@@ -1357,8 +1346,6 @@ https://www.youtube.com/playlist?list=PLkUv8_afCbJ8Wq5kij8iuNhLIZTMklnbi
 - [Unique Handle Variations: Design for Mass Production 3D Printing](https://youtu.be/rUUq4kgi7t4) · 10:18
 - [Superpowers of Mass Production 3D Printing](https://youtu.be/nRfx5Z8DkKQ) · 5:35
 - [Cavities Don't Help: Design for Mass Production 3D Printing](https://youtu.be/AURCtaRrUGM) · 6:43
-- [Slant 3D | Mass Production 3D Printing](https://youtu.be/fjptK6v2s6Q) · 30
-- [Angled.io: Fake Reviews You Can Trust](https://youtu.be/tWlzE-qwk9Y) · 31
 - [Designing Text for Mass Production 3D Printing](https://youtu.be/TH82TSjI67I) · 7:39
 - [Slant 3D Mass Production 3D Printing  Onboarding Process](https://youtu.be/fcaFITl27t4) · 7:35
 - [Filament & Software Update | Apple Vision Pro | Stratasys Buyout | 3D Printing Podcast](https://youtu.be/J-DtAN92Row) · 24:02
@@ -1470,7 +1457,6 @@ https://www.youtube.com/playlist?list=PLkUv8_afCbJ8Wq5kij8iuNhLIZTMklnbi
 - [The Problem With "Bed Slinger" 3D Printers](https://youtu.be/iWHBH_T-xqI) · 4:36
 - [The Story of Prusa Research](https://youtu.be/yoRJZEnmH2E) · 12:32
 - [What Does AI Generated Art Mean for 3D Printing?](https://youtu.be/hMIqAHtL9Do) · 4:54
-- [Mass Production 3D Printing - Production Manufacuting without the Molds](https://youtu.be/45_k5IJg7Oo) · 57
 - [The Future of Slant 3D: What Changes Are We Making At Our Giant 3D Print Farm?](https://youtu.be/5JKKIn1X1tQ) · 6:10
 - [The Future of Slant 3D: We are going to Start Making Some Changes](https://youtu.be/Inh6jZHAJOw) · 4:58
 - [What Are We Doing with a Giant 3D Print Farm?](https://youtu.be/Mka_MJmrgW0) · 3:46
@@ -1478,7 +1464,6 @@ https://www.youtube.com/playlist?list=PLkUv8_afCbJ8Wq5kij8iuNhLIZTMklnbi
 - [What Is Additive Manufacturing?](https://youtu.be/ZzXT33dp6FE) · 4:05
 - [Is 3D Printing Food Safe?](https://youtu.be/g6U5jQXlWU4) · 3:34
 - [How To Use PETG in Mass Production 3D Printing](https://youtu.be/vE0806yUq7U) · 5:47
-- [This 3D Printed Squirt Gun Puts a New Spin on Water Fights](https://youtu.be/x8rkRHyLr9c) · 58
 - [Things to Consider When Using PLA For Mass Production 3D Printing](https://youtu.be/GRlX27WgySQ) · 5:00
 - [3D Printing Is Legal Now!?](https://youtu.be/RQ-4nwl6ino) · 2:27
 - [3D Printer Problems: How To Deal With Overhangs](https://youtu.be/sZZyOd1iYcM) · 1:39
@@ -1528,17 +1513,12 @@ https://www.youtube.com/playlist?list=PLkUv8_afCbJ8Wq5kij8iuNhLIZTMklnbi
 - [3D Printing VS Injection Molding: Manufacturing Solid Objects](https://youtu.be/t122wEA5Aj8) · 2:11
 - [Is 3D Printing Cheaper than Injection Molding?](https://youtu.be/CbdLP8wiJ6M) · 6:31
 - [Mass Producing Rubber Parts with 3D Printing](https://youtu.be/XtU0p-bdZMo) · 3:04
-- [Twist 3D Printing Service - 3D Print any Model for $29](https://youtu.be/HZHe54GvlrA) · 31
-- [Bakers Cube All-in-one  Measuring Cups](https://youtu.be/ybggGmRGo-Y) · 40
 - [Mason 3D Printer Printing Upside Down and Sideways](https://youtu.be/YMOVa26t48Q) · 1:25
 - [BagClamp: Put a Lid on Your Bags](https://youtu.be/xVkB7boVds8) · 1:01
-- [Tools to Open a Open a Door Without Touching It](https://youtu.be/qglAb6NUyuw) · 30
 - [Production 3D Printing by Slant 3D](https://youtu.be/SDUv3WbR8iQ) · 2:07
 - [Production 3D Printing. An Alternative to Injection Molding](https://youtu.be/9owBe4_DVHQ) · 1:33
 - [How to Level the Mason 3D Printer Bed](https://youtu.be/2gx8AlYYODc) · 1:23
 - [How to Change the Nozzle on Your Mason 3D Printer](https://youtu.be/ta2dUKVrfek) · 1:27
-- [Remove Filament From Extruder Head of Mason 3D Printer](https://youtu.be/OsUSB9RTTIs) · 35
-- [Loading Filament Into your Mason 3D Printer](https://youtu.be/XN_SOaJfwlc) · 53
 - [Walkthrough of Cura 4.0 Print Settings](https://youtu.be/qpo4WsEeYJo) · 9:04
 - [Import Material Settings to Cura  for Mason 3D Printer](https://youtu.be/NGb-IYt5qYU) · 2:18
 - [Create Mason 3D Printer Profile in Cura 4.0](https://youtu.be/XR7xrZvIkVA) · 2:18
