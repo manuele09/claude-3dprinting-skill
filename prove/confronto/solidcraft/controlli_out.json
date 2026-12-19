@@ -1,0 +1,216 @@
+[
+  {
+    "angle_deg": 45.0,
+    "angle_tolerance_deg": 0.0,
+    "complete": true,
+    "direction": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "effective_angle_deg": 45.0,
+    "face_count": 3,
+    "faces": [
+      {
+        "area_mm2": 24.000000000000004,
+        "body": "Base",
+        "face": 38,
+        "lowest_point_mm": [
+          34.5,
+          -5.625000000000002,
+          13.599999999999998
+        ],
+        "steepest_angle_deg": 90.0,
+        "steepest_point_mm": [
+          34.5,
+          -5.625000000000002,
+          13.599999999999998
+        ]
+      },
+      {
+        "area_mm2": 18.0,
+        "body": "Base",
+        "face": 42,
+        "lowest_point_mm": [
+          -8.881784197001252e-16,
+          16.0625,
+          11.500000000000002
+        ],
+        "steepest_angle_deg": 90.0,
+        "steepest_point_mm": [
+          -8.881784197001252e-16,
+          16.0625,
+          11.500000000000002
+        ]
+      },
+      {
+        "area_mm2": 18.0,
+        "body": "Base",
+        "face": 46,
+        "lowest_point_mm": [
+          -8.881784197001252e-16,
+          -17.9375,
+          11.500000000000002
+        ],
+        "steepest_angle_deg": 90.0,
+        "steepest_point_mm": [
+          -8.881784197001252e-16,
+          -17.9375,
+          11.500000000000002
+        ]
+      }
+    ],
+    "lowest_point_mm": [
+      -8.881784197001252e-16,
+      16.0625,
+      11.500000000000002
+    ],
+    "plate_level_mm": 0.0,
+    "steepest_angle_deg": 90.0,
+    "steepest_point_mm": [
+      -8.881784197001252e-16,
+      -17.9375,
+      11.500000000000002
+    ],
+    "total_area_mm2": 60.0,
+    "unchecked": []
+  },
+  {
+    "angle_deg": 45.0,
+    "angle_tolerance_deg": 0.0,
+    "complete": false,
+    "direction": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "effective_angle_deg": 45.0,
+    "face_count": 0,
+    "faces": [],
+    "lowest_point_mm": null,
+    "plate_level_mm": -2.1316282072803127e-13,
+    "steepest_angle_deg": null,
+    "steepest_point_mm": null,
+    "total_area_mm2": -0.0,
+    "unchecked": [
+      {
+        "body": "Coperchio",
+        "face": 0,
+        "reason": "could not measure the overhang on the trimmed face"
+      },
+      {
+        "body": "Coperchio",
+        "face": 2,
+        "reason": "could not measure the overhang on the trimmed face"
+      },
+      {
+        "body": "Coperchio",
+        "face": 4,
+        "reason": "could not measure the overhang on the trimmed face"
+      },
+      {
+        "body": "Coperchio",
+        "face": 6,
+        "reason": "could not measure the overhang on the trimmed face"
+      }
+    ]
+  },
+  {
+    "analysis": {
+      "edge_margin": 0.0,
+      "focus": false,
+      "max": null,
+      "method": "ray",
+      "min": 0.8,
+      "type": "thickness"
+    },
+    "bodies": [
+      {
+        "below_min": 0,
+        "body": "Base",
+        "measured": 1943,
+        "near_edge": 0,
+        "thickest": {
+          "face": 8,
+          "point": [
+            -35.28936490318729,
+            16.10428412868562,
+            0.0
+          ],
+          "thickness": 76.13492751231573
+        },
+        "thinnest": {
+          "face": 34,
+          "point": [
+            29.77781745930521,
+            12.277817459305204,
+            6.000000000000001
+          ],
+          "thickness": 1.8999999999999901
+        },
+        "unmeasured": 2
+      },
+      {
+        "below_min": 80,
+        "body": "Coperchio",
+        "measured": 735,
+        "near_edge": 0,
+        "thickest": {
+          "face": 13,
+          "point": [
+            116.5,
+            -15.0,
+            0.4999999999999999
+          ],
+          "thickness": 71.0
+        },
+        "thinnest": {
+          "face": 23,
+          "point": [
+            114.24383064084995,
+            -15.2944757676495,
+            5.0
+          ],
+          "thickness": 0.7999999999998879
+        },
+        "unmeasured": 0
+      }
+    ],
+    "method": "ray",
+    "thickest": {
+      "body": "Base",
+      "face": 8,
+      "point": [
+        -35.28936490318729,
+        16.10428412868562,
+        0.0
+      ],
+      "thickness": 76.13492751231573
+    },
+    "thinnest": {
+      "body": "Coperchio",
+      "face": 23,
+      "point": [
+        114.24383064084995,
+        -15.2944757676495,
+        5.0
+      ],
+      "thickness": 0.7999999999998879
+    }
+  },
+  {
+    "all_set": true,
+    "bodies": [
+      {
+        "body": "Base",
+        "face": "F2:cap:low:f7aa7741be57f7518b626c092491c9b68c95ce101e46c8c4340b7298bf55b644",
+        "status": "set"
+      },
+      {
+        "body": "Coperchio",
+        "face": "F12:cap:low:f7aa7741be57f7518b626c092491c9b68c95ce101e46c8c4340b7298bf55b644",
+        "status": "set"
+      }
+    ]
+  }
+]

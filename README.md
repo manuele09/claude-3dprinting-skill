@@ -21,7 +21,9 @@ Modelling, printability (DFM) and strength (FEA) checks are delegated to the
 | `schede/` | Topic cards, plus `_modello.md` (card template) |
 | `regole/` | Cross-cutting design rules |
 | `fonti/youtube/` | One note per studied video: what it covers, which cards it fed |
-| `fonti/cataloghi/` | Video lists of known channels |
+| `fonti/registro.md` | History of every evaluated video: studied, partial or rejected, and what it fed |
+| `fonti/lacune.md` | Topics searched without finding a good source |
+| `fonti/cataloghi/` | Video lists of the monitored channels (no Shorts) |
 | `studia-video.md` | How to study a video and turn it into a card |
 | `strumenti/video.py` | Helper: search, channel catalog, transcript, contact sheets, frames (yt-dlp + ffmpeg) |
 | `prove/` | Test models built from the cards |

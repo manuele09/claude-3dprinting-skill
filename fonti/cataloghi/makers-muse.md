@@ -1,0 +1,951 @@
+# Catalogo: https://www.youtube.com/@MakersMuse
+
+654 video lunghi, 13 playlist (Shorts esclusi).
+
+
+## 3D Printing Mastery (4)
+https://www.youtube.com/playlist?list=PLd7YwDftJv6o
+
+- [What infill should you use? 3D Printing Mastery](https://youtu.be/vAA0YSE2r_o) · 5:53
+- [What layer height should you use? 3D Printing Mastery](https://youtu.be/0TLCu7qG3Rg) · 8:46
+- [Beginner's guide to slicing (using OrcaSlicer) - 3D Printing Mastery](https://youtu.be/AZNaGiMkKns) · 14:26
+- [You Can’t Kill the Dancing Crab Robot](https://youtu.be/TYbseqHezaw) · 28
+
+## Advanced CAD tutorials for 3D Printing using Autodesk Fusion (8)
+https://www.youtube.com/playlist?list=PLTCCNNvHC8PBFwVx0KMq2UspGe5Kweygs
+
+- [How to use SURFACE modelling to create incredible 3D printed objects! Advanced Fusion CAD Tutorial](https://youtu.be/9NtoOdXWzEk) · 23:25
+- [Killer CAD tips to speed up your workflow (Fusion, Onshape and more!)](https://youtu.be/e7t_dn1I9NA) · 17:54
+- [These mistakes RUIN your 3D print accuracy!](https://youtu.be/I52dAzPiIP8) · 11:10
+- [How to 3D Print like a Pro using Custom Modifier Meshes!](https://youtu.be/iziTcOLKfFc) · 18:25
+- [How to design complex 3D printed products (and not mess it up!)](https://youtu.be/rVjgF3-c-bk) · 16:34
+- [Indestructible, lightweight 3D prints with TPU - What you need to know! #3DP101](https://youtu.be/iWZw7RO2Sks) · 20:28
+- [5 Advanced 3D Modelling Tips for COMPLEX 3D Printed Models](https://youtu.be/bPcoza4gIxM) · 15:04
+- [Designing for Assembly in Fusion 360 (Advanced CAD Tutorial)](https://youtu.be/FzCm1iTf8PA) · 23:01
+
+## Combat robotics (15)
+https://www.youtube.com/playlist?list=PLTCCNNvHC8PBlreENLUltRtu4u2KOb_PT
+
+- [Can a 3D printed combat robot actually do damage?](https://youtu.be/pm5FW0dlryY) · 32:49
+- [I can't believe how durable this PEBA combat robot was...](https://youtu.be/Lo6UdFKQO0c) · 18:21
+- [Do these things to 3D print better bots!](https://youtu.be/5iYzsogmnac) · 11:02
+- [How CHEAP can you make a combat robot?](https://youtu.be/r5y1Uu1FuVY) · 24:00
+- [Can this experimental filament survive robot combat? PBT PRO](https://youtu.be/2-CIB5qz2-0) · 18:46
+- [Is this tiny combat robot INDESTRUCTIBLE?](https://youtu.be/35WmwW88A8w) · 22:38
+- [A Combat Robot Weapon that NEVER STOPS SPINNING](https://youtu.be/lU2H8Nscy-A) · 14:30
+- [This combat robot is made from a PCB (and defies physics)](https://youtu.be/3QHp1RUq-0I) · 20:32
+- [Can 3D Printed TOOL STEEL survive robot combat? Rebuilding Obliterator.](https://youtu.be/ESmb_e2pdvs) · 14:25
+- [I made a mini deathroll... and it's INSANE!](https://youtu.be/U2XaMzdnGUA) · 14:13
+- [I made a tiny, squishy combat robot](https://youtu.be/SgKnAJgzzOY) · 9:46
+- [My 3D Printed Robot sucked... so I made an UNBEATABLE one!](https://youtu.be/YWOqAwXmvJU) · 13:00
+- [I  built a killer combat robot](https://youtu.be/Nsc-TJqoaig) · 22:33
+- [3D Print your own mini battlebot! (FULL tutorial FREE .stl download)](https://youtu.be/BvNRtRuOALw) · 27:55
+- [3D Print Durability in Robot Combat (the Chronicles of Vanguard)](https://youtu.be/-rbfjMozPYs) · 16:53
+
+## Parrot Puzzles (7)
+https://www.youtube.com/playlist?list=PLTCCNNvHC8PCbN8vG27x2tHzLckJ3q2FV
+
+- [Are WILD cockatoos smart enough to solve this puzzle?](https://youtu.be/A5YyTHyaNpo) · 8:33
+- [Can this Cute Cockatoo Solve the Puzzle? (All new designs!)](https://youtu.be/2lgWcGIoSVA) · 13:25
+- [Can cockatoos learn to steal from rubbish bins?](https://youtu.be/bf0giVylqwQ) · 17:47
+- [Making Christmas presents for WILD Cockatoos](https://youtu.be/3L3VJjv2x4I) · 13:35
+- [Can WILD Cockatoos use TOOLS?](https://youtu.be/SOqiFaTylD0) · 14:51
+- [Only SOME Cockatoos can solve this puzzle. Why?](https://youtu.be/exgV10hRrtA) · 16:14
+- [CAT TV - 1hr of Cockatoos solving puzzles (no music, no talking)](https://youtu.be/viI3u9Y8RiE) · 57:34
+
+## Mesh Editing for 3D Printing (17)
+https://www.youtube.com/playlist?list=PLTCCNNvHC8PBqA6acE9XnGBupvqGVGG9y
+
+- [Top 5 Must Know Meshmixer Tricks for 3D Printing - FREE](https://youtu.be/C9VDKb3W4qA) · 11:17
+- [How to slice and cut stl files for 3D Printing - 3DP 101](https://youtu.be/afLolx2OEKE) · 4:01
+- [5 More Reasons you need Meshmixer for your 3D Printing Projects](https://youtu.be/nzj1g4ZuvPs) · 19:33
+- [5 Creative Ways to use Meshmixer for 3D Printing!](https://youtu.be/IHchcdMF8VA) · 19:47
+- [My process for hollowing models for Resin 3D Printing with Meshmixer](https://youtu.be/Rhyf_JttQEY) · 10:13
+- [How to do 3D Lattice Infill in Meshmixer](https://youtu.be/ffmg1E3m1Ak) · 8:16
+- [Add smoothness to your meshes using remeshing! 3D 101](https://youtu.be/LeuX963jpn8) · 6:45
+- [Anything to Pot Plant! 3D Design and Printing Tutorial using Meshmixer](https://youtu.be/UQVmdCC4iJY) · 22:30
+- [How to use the Face Transform Tool in Meshmixer - Quickly alter .stl files!](https://youtu.be/aXBd37Hcl9E) · 5:03
+- [Use Face Groups to enhance features in Meshmixer - 2015](https://youtu.be/elbwy1xFMQ8) · 3:53
+- [Mesh Viewing and Boolean Tips for Meshmixer](https://youtu.be/L7AF0hNTl8A) · 3:42
+- [3D Print your own Custom My Little Pony Figurines! - 2015](https://youtu.be/sg_b177jHZw) · 20:04
+- [Why do Intersecting Shells Suck for 3D Printing? 3D Printing 101](https://youtu.be/wHKXXLI0vgQ) · 11:05
+- [3D Printing intersecting shells - let's try it! 3D Printing 101](https://youtu.be/HhWnIzee3dU) · 8:15
+- [Repair holes in COLOURED 3D mesh files with Meshmixer! Tutorial - 2015](https://youtu.be/kfmY4Wk8bhA) · 5:01
+- [Let's Print! Fallout 4 - Deathclaw - Part 1 of 2](https://youtu.be/2KR2kQcHCho) · 14:35
+- [3D Printed Mini-Nuke Pot for your Post-Apocalyptic Plants (LAST VIDEO OF 2015)](https://youtu.be/SkJmG4IhZSA) · 6:22
+
+## Projects for Inspiring Creativity (13)
+https://www.youtube.com/playlist?list=PLTCCNNvHC8PB-mwX4OnZE54dIQ_SUtQhA
+
+- [This object rolls, just not as you know it!](https://youtu.be/wb29-ULRBaE) · 5:51
+- [5 Cool 3D Printed Mechanisms](https://youtu.be/P1exO19Unh0) · 7:35
+- [This Mechanism only turns Clockwise, no matter what.](https://youtu.be/y44_xMFsPQQ) · 7:22
+- [Reuleaux Triangle Bearing - Working](https://youtu.be/rr5cGBId360) · 7:51
+- [The Geneva Mechanism](https://youtu.be/Le-PVXUCl0M) · 7:16
+- [Flexible 3D Printing Filaments Tested - Which Flex is Best?](https://youtu.be/7wMKp6q9ktE) · 14:09
+- [3D Print ridiculously fast with this terrible mod - 1mm nozzle on the Raise N2+](https://youtu.be/4Hwc-wbihUs) · 8:08
+- [Chocolate Scented 3D Printing Filament. Yes Really](https://youtu.be/M4b9a68jnHU) · 4:09
+- [3D Printed Solids of Constant Width](https://youtu.be/2eUWT9cI23o) · 5:04
+- [Combat Robot inspired Fidget Spinner - 3D Printed](https://youtu.be/ow4NVBUlFyg) · 3:26
+- [Why do Intersecting Shells Suck for 3D Printing? 3D Printing 101](https://youtu.be/wHKXXLI0vgQ) · 11:05
+- [3D Printing intersecting shells - let's try it! 3D Printing 101](https://youtu.be/HhWnIzee3dU) · 8:15
+- [3D Printed Off Road Robot with Polymaker PC-Max](https://youtu.be/fGE6FPOP3vE) · 4:13
+
+## The Budget Makerspace Project - $500 or less (6)
+https://www.youtube.com/playlist?list=PLTCCNNvHC8PCiNdlbI9Kirfvalnqw4JlI
+
+- [The $500 Makerspace Part 1 - Budget 3D Printers](https://youtu.be/Kb_vepMcobk) · 11:03
+- [Best Tools for a Budget Makerspace (Episode 2)](https://youtu.be/vjSdQ1vyHgQ) · 28:36
+- [How to get a FREE Computer and 3D Software for your Budget Makerspace (Episode 3)](https://youtu.be/4cG8JgkNw7I) · 13:58
+- [Setting up a 3D Printing Makerspace for $500 - Part 4](https://youtu.be/qHwejzd86Jw) · 9:42
+- [Designing a Headphone Holder in Tinkercad - Full Tutorial](https://youtu.be/dDLmbqHTQXw) · 28:47
+- [Custom 3D Printed Headphone Holder using Fusion 360](https://youtu.be/onhfx1h7qAM) · 18:12
+
+## CAD For Newbies (14)
+https://www.youtube.com/playlist?list=PLTCCNNvHC8PC40tcEqaJcgUMb97LNkLIn
+
+- [3D Model a Makercoin in Fusion 360! Updated Tutorial](https://youtu.be/UytkIrXxVvE) · 23:40
+- [Correctly Dimension your Sketches! CAD for Newbies with Fusion 360](https://youtu.be/V8hLVILq3e4) · 16:59
+- [How to use Constraints! CAD for Newbies with Fusion 360](https://youtu.be/b27GKqMn_9U) · 16:22
+- [Extruding in Fusion 360 - CAD For Newbies Tutorial](https://youtu.be/JmCC4TcIEmo) · 12:27
+- [How to use Revolve in Fusion 360 - CAD for Newbies](https://youtu.be/8K0BoylHgI8) · 15:10
+- [3D Printed Candy Cane! How to use Sweeps in Fusion 360: CAD For Newbies](https://youtu.be/CR_CXkQAl5M) · 20:40
+- [Crazy Vases using the Loft Feature in Fusion 360! CAD For Newbies Tutorial](https://youtu.be/4UVEDKz2c5w) · 11:53
+- [Exporting STL files in Fusion 360 - Single, multiple bodies and dual extrusion!](https://youtu.be/JP5UDeBH4y4) · 13:31
+- [3D Print a Dragon Egg for Easter! CAD for Newbies using Fusion 360](https://youtu.be/2PR-vSNrazM) · 14:14
+- [How to 3D Model a Mobius Strip in Fusion 360](https://youtu.be/AFzLHNXiwx8) · 8:47
+- [3 Design Tips for Better 3D Printed Holes - CAD For Newbies](https://youtu.be/j6508J94VsA) · 7:23
+- [Design Better 3D Prints that don't need Support Material](https://youtu.be/RPijCjz9G1w) · 10:27
+- [Designing for Assembly in Fusion 360 (Advanced CAD Tutorial)](https://youtu.be/FzCm1iTf8PA) · 23:01
+- [Wrap Text in Fusion 360 using Emboss (FINALLY!!!)](https://youtu.be/Taymf_INu_U) · 13:11
+
+## 3D Modelling - CAD for 3D Printing (12)
+https://www.youtube.com/playlist?list=PLTCCNNvHC8PAcpgeMC1IIa0xEzrHO_9r0
+
+- [Practical 3D Printing using Onshape and the Fabrikator Mini](https://youtu.be/X21fkHiF1cY) · 16:42
+- [Designing a 3D Printer Torture Test in Onshape - 2015](https://youtu.be/BFxT9CvbHu8) · 3:39
+- [Let's Design Something in Onshape! Redbull Drink Holder - 2015](https://youtu.be/KHmjRvU_nP0) · 16:03
+- [Best FREE CAD Programs for 3D Printing - 2015](https://youtu.be/LY9uwY7yhvw) · 2:42
+- [Design and Print Robots with Tinkerplay - 2015](https://youtu.be/t4Y131nkz58) · 2:00
+- [3D Printing the Robot ESC Mount](https://youtu.be/yr-VQMu2VNo) · 7:21
+- [Designing Combat Robot Parts in Onshape](https://youtu.be/JHdg-UimlAs) · 27:48
+- [Reverse Engineering the 101Hero 3D Printer in Onshape - WAS LIVE](https://youtu.be/RHf2rRhT6Ig) · 1:10:51
+- [Turnigy Tripod Mount - Practical 3D Printing](https://youtu.be/_OVF4E_DT1w) · 2:17
+- [How to CAD your own Maker Coins in Onshape](https://youtu.be/wSBLOhIFz6s) · 16:12
+- [Combat Fidget Spinner - Detailed Design Overview in Fusion 360](https://youtu.be/Ao_hMbUFbDk) · 24:39
+- [Designing for Assembly in Fusion 360 (Advanced CAD Tutorial)](https://youtu.be/FzCm1iTf8PA) · 23:01
+
+## 3D Printing 101 (48)
+https://www.youtube.com/playlist?list=PLTCCNNvHC8PDR_jQy609toqq8EAfhiOOL
+
+- [Top 3 FREE 3D Design Software 2019](https://youtu.be/Cuqao90C76U) · 6:55
+- [The Ultimate Guide to Perfect 3D Prints](https://youtu.be/YPAXeBuq9qU) · 17:27
+- [3D Print parts TWICE as fast with simple slicer tweaks. 3DP101](https://youtu.be/3kW9SnK4LKc) · 14:42
+- [5 3D Printing Mistakes you WILL make - and how to avoid them! 3D Printing 101](https://youtu.be/aWg1nG2AbA8) · 8:29
+- [Have your 3D Prints started to suck? Watch this!](https://youtu.be/-cm1vIER_bk) · 20:04
+- [5 Slicer defaults I ALWAYS change #3DP101](https://youtu.be/mE521Q4H6aY) · 15:27
+- [Stop the stringing with Retraction! 3D Printing 101](https://youtu.be/XZTBSJAswbs) · 5:14
+- [3D Prints not sticking anymore? Watch this! 3DP101](https://youtu.be/ShFaJ027pFs) · 7:25
+- [Maintain your 3D Printer and get great prints!](https://youtu.be/v8SwY8yveqc) · 16:11
+- [How to find FREE 3D Printing models using search engines](https://youtu.be/4cj6-z-O1UI) · 8:50
+- [How to Set your Nozzle Height and Level your Bed - 3D Printing 101](https://youtu.be/_BuuGswqWWE) · 10:26
+- [Indestructible, lightweight 3D prints with TPU - What you need to know! #3DP101](https://youtu.be/iWZw7RO2Sks) · 20:28
+- [Print Faster using Multiple Processes in Simplify3D - 3D Printing 101](https://youtu.be/OcddlK36OVs) · 12:04
+- [When support material fails... I do this. #3DP101](https://youtu.be/kSV2JeXQgm4) · 15:21
+- [I've switched to Orca Slicer for my Bambu Lab 3D Printer (and you can too)](https://youtu.be/PMtkIGf8xOs) · 17:34
+- [3D Printing with Flexible Filaments (on stock hardware!) -  3DP101](https://youtu.be/fTJz6vMvtJ8) · 8:41
+- [Improve your chances of 3D Printing Success! 3D Printing Masterclass](https://youtu.be/qD0sVyc9Guw) · 20:08
+- [Design Tips for Support Free 3D Printing Models (FDM)](https://youtu.be/SBHHwid7DWM) · 15:26
+- [Why do Intersecting Shells Suck for 3D Printing? 3D Printing 101](https://youtu.be/wHKXXLI0vgQ) · 11:05
+- [3D Printing intersecting shells - let's try it! 3D Printing 101](https://youtu.be/HhWnIzee3dU) · 8:15
+- [10 Places to get FREE 3D Printing Files](https://youtu.be/q3wo_VBfMPA) · 5:49
+- [Top 3 FREE 3D Printing Slicers 2017](https://youtu.be/F7JuMa35IjA) · 12:53
+- [3D Print Stronger Parts! 3D Printing 101](https://youtu.be/1NzDr1YAb8Q) · 5:42
+- [How to Load and Unload 3D Printer Filament (and prevent tangles!)](https://youtu.be/c20nrF4b8-g) · 14:03
+- [What is Layer Height and Nozzle Diameter? - 3D Printing 101](https://youtu.be/eAEHHzUPChY) · 5:48
+- [What should you 3D Print first? 3D Printing 101 - 2015](https://youtu.be/BrvMqrgGXuE) · 2:28
+- [Advanced Support Generation Tips for Simplify3D - 3D Printing Masterclass](https://youtu.be/piwKAOOaPKc) · 7:02
+- [How to use Support in your 3D Prints! Part 1 - 3D Printing 101](https://youtu.be/ET1EX8mImRQ) · 12:43
+- [5 Reasons you need a Hot Air Gun in your 3D Printing Toolkit - 2015](https://youtu.be/SI2AqrxIfkI) · 4:50
+- [Which slicer has the BEST support material? #3DP101](https://youtu.be/dA_8NcYCMok) · 15:46
+- [How to do a nozzle wipe before every print - Gcode Scripts part 2](https://youtu.be/6csbJ5965Bk) · 7:17
+- [Must Have 3D Printing Tips and Tricks! Episode 1 - Design Stage](https://youtu.be/SxUobSs3B3A) · 7:52
+- [How to control EVERY setting using Prusa Slicer 2.4.1 #3DP101](https://youtu.be/Z7eKL7AhzNg) · 14:51
+- [Top 10 useful G-Code commands for 3D Printing](https://youtu.be/ePT8iM1ibNs) · 17:06
+- [The Best Way to Orient your 3D Prints - 3D Printing 101 - 2015](https://youtu.be/OqRbSkX5IJk) · 4:16
+- [Top 3 Best New Features in PrusaSlicer 2.3.0](https://youtu.be/AFnzRb3BPhs) · 12:08
+- [What is Infill? 3D Printing 101](https://youtu.be/UuzcXsqiVX0) · 5:55
+- [5 Critical 3D Printer Settings before you start Slicing! 3DP101](https://youtu.be/jtbiPVTtCPA) · 9:52
+- [How to use Start and End Gcode Scripts - 3D Printing 101](https://youtu.be/_cyj3KVynag) · 5:53
+- [Best seam settings - hide them completely! 3DP101](https://youtu.be/V4c_ueUnP_Y) · 7:46
+- [3D Printing 101 - Jargon Busting! - 2015](https://youtu.be/a2NEk5f6icg) · 6:48
+- [The most dangerous 3D Printing Tool - Scraper Blade Safety - 3DP101](https://youtu.be/4AReQp31fq4) · 6:15
+- [How to Orient 3D Prints - 3D Printing 101](https://youtu.be/JGhgaypou6E) · 5:48
+- [Use G-code Preview to prevent 3D Printing failures! 3D Printing 101](https://youtu.be/weyQViiTMVE) · 14:02
+- [Safety Tips for FDM/FFF 3D Printers - 3DP101](https://youtu.be/opgjPxcwd_w) · 12:41
+- [How to choose the right 3D Printer for you (New Video Course)](https://youtu.be/_iTAt5QdiAo) · 3:43
+- [WAS LIVE: Your Newbie 3D Printing Questions Answered](https://youtu.be/yW32WqinS7s) · 57:51
+- [3D Printing Questions?](https://youtu.be/IqolPUf-Vvw) · 2:18
+
+## 3D Printing from Games (12)
+https://www.youtube.com/playlist?list=PLTCCNNvHC8PDlRg84qEg7v0bS8blg6E1P
+
+- [3D Printing Codsworth from Fallout 4](https://youtu.be/fweOlqmrosE) · 2:05
+- [3D Printed Mini-Nuke Pot for your Post-Apocalyptic Plants (LAST VIDEO OF 2015)](https://youtu.be/SkJmG4IhZSA) · 6:22
+- [3D Printed Deathclaw from Fallout 4 - Part 2 - Finishing with XTC-3D - 2015](https://youtu.be/9Y41AeTUVms) · 8:41
+- [Let's Print! Fallout 4 - Deathclaw - Part 1 of 2](https://youtu.be/2KR2kQcHCho) · 14:35
+- [3D Printing from Fallout! The Auto Axe - Part 1 of 2 - 2015](https://youtu.be/wn825Fbuizs) · 9:22
+- [Design and Print Robots with Tinkerplay - 2015](https://youtu.be/t4Y131nkz58) · 2:00
+- [3D Print your own Custom My Little Pony Figurines! - 2015](https://youtu.be/sg_b177jHZw) · 20:04
+- [Pose and 3D Print Video Game Characters! Let's Print! Chivmas Part 2 - 2015](https://youtu.be/JTGOiiK4qSA) · 14:05
+- [Let's Print! Chivmas Part 1 - 3D Printing Chivalry Medieval Warfare - 2014](https://youtu.be/n1s1Oc6K3WA) · 6:28
+- [Lets Print! Skyrim](https://youtu.be/62wH0J-HRGg) · 9:06
+- [Let's Print! Chivalry: Medieval Warfare](https://youtu.be/v6KG6T0EmEM) · 12:46
+- [Ripping Fallout 4 files for Printing! STREAM](https://youtu.be/iU1M2BJrj3s) · 37:25
+
+## 3D Printing Reviews (69)
+https://www.youtube.com/playlist?list=PLTCCNNvHC8PCRnyTaJQDzjB4XpARZwPcZ
+
+- [The Creality Ender 3 V3 SE is very good. There, I said it!](https://youtu.be/EL8ehEYPTCk) · 12:53
+- [Bambu Lab A1 Mini + AMS Lite 3D Printer Review](https://youtu.be/F8sdrPgH9Fk) · 18:44
+- [I didn't expect to be so impressed... Sovol SV07 Review (with KLIPPER!)](https://youtu.be/gH5RQiuaKlw) · 16:51
+- [AnkerMake M5 3D Printer - Awesome or just hype?](https://youtu.be/EMOE9YiDLc4) · 17:45
+- [BIQU Hurakan 3D Printer Review](https://youtu.be/GRiMDI2DSf4) · 13:20
+- [Is the Sovol SV06 a Prusa MK3 for 1/3 the price?](https://youtu.be/PMBmAqkB268) · 13:22
+- [Bambu Lab X1 Carbon VS P1P 3D Printer Review](https://youtu.be/m75GB9lTrSA) · 15:42
+- [The Quirky Kywoo3D Tycoon Max - 3D Printer Review](https://youtu.be/2baUS91Luh8) · 13:06
+- [The Artillery Sidewinder X2 is not a Magic Missile (but it's pretty FAST).](https://youtu.be/jaU3K5E6mqo) · 16:03
+- [The World's First 8K MSLA Resin Printer is HUGE - Phrozen Sonic Mega 8K Review](https://youtu.be/p6wljI-6EzI) · 20:57
+- [Craftbot FLOW IDEX XL 3D Printer Review](https://youtu.be/iXtuS8pXz94) · 17:54
+- [Huge IDEX 3D Printer - Copymaster 300 V2 Review](https://youtu.be/BQIPNyrGa8E) · 13:27
+- [This Resin 3D Printer is Bulletproof! Epax X1 Review MSLA](https://youtu.be/oUafsNmf68g) · 6:24
+- [Elegoo Mars MSLA 3D Printer Review](https://youtu.be/n58UdY8qFdA) · 9:06
+- [3D Printer with luggage handle and underwater theme slicer? QIDI TECH X-Maker Review](https://youtu.be/9O41FHOGJog) · 9:16
+- [Artillery (EVNOVO) Sidewinder X1 Review](https://youtu.be/prFjXFCQMwE) · 11:37
+- [The Anet A8 PLUS is big, cheap and won't catch fire. 3D Printer Review](https://youtu.be/3qlpdI1kTV4) · 10:30
+- [The Flashforge Adventurer 3 Review](https://youtu.be/bdXMBalXRX0) · 9:36
+- [A 3D Printer for Crafters? Silhouette Alta Review](https://youtu.be/3MU67HgOeeI) · 9:41
+- [MakerPi K5 Plus 3D Printer Review](https://youtu.be/9Xmc5YbSsrM) · 10:13
+- [CraftBot 3 3D Printer Review - Heavy Duty IDEX Beast](https://youtu.be/mWyXApnvwvI) · 13:36
+- [This is an i3 KIT you'll want to check out - B2X300 Review](https://youtu.be/UybUTWrK-GM) · 13:55
+- [XVico Pioneer 3D Printer Review](https://youtu.be/XSuduFPrm0k) · 12:45
+- [Tronxy XY-2 3D Printer Review](https://youtu.be/54RpiPM84f0) · 13:50
+- [Is the Creality Ender 3, Pro?](https://youtu.be/32Qur-2Cn-o) · 12:38
+- [Update on my Creality CR-X and going forward](https://youtu.be/B3jYGOjeTw8) · 7:35
+- [Anycubic Photon 3D Printer Review](https://youtu.be/Gar2jcRlGTo) · 11:26
+- [Creality Ender 3 Review](https://youtu.be/odDZMYr1di8) · 12:30
+- [The worst 3D Printer I've ever reviewed... (DIDN'T EVEN WORK)](https://youtu.be/lY2aPRv2pug) · 10:14
+- [Original Prusa i3 MK3 Review - Best 3D Printer of its class?](https://youtu.be/ujpMlqvgwdI) · 12:24
+- [What is this 3D Printer supposed to be? JGAurora A5 Review](https://youtu.be/JwWhZuDXNcY) · 14:14
+- [Zortrax M300 3D Printer Review](https://youtu.be/rCjLAu6dWIc) · 10:28
+- [This 3D Printing Watermark can't be removed (Easily...)](https://youtu.be/AmhYlngu5nU) · 9:37
+- [Maker's Muse Review Outline](https://youtu.be/oGv-n2WW8VI) · 5:00
+- [Flying Bear Tornado 3D Printer Review](https://youtu.be/8IfeCrjxKTE) · 7:51
+- [The $99.99 STARTT 3D Printer is the Cheapest Kit you can buy. But is it any good?](https://youtu.be/tcOcbYy0erA) · 8:54
+- [The Prusa i3 MK3 Interview and Discussion - Smartest 3D Printer of 2017?](https://youtu.be/yPoiT41WtsM) · 15:04
+- [Raise3D N2+ 3D Printer Review - It's HUGE.](https://youtu.be/FOqq6jhcRVY) · 11:13
+- [Why the Form 2 is worth $3499 - SLA 3D Printer Review](https://youtu.be/2S5aZkrKZsc) · 11:08
+- [Raiscube R3-B 3D Printer Review - i3 Kit](https://youtu.be/DmEFvaUbPFA) · 11:12
+- [JGAurora A3 3D Printer Review - One strange i3 kit!](https://youtu.be/Yo06hg1-cSg) · 10:33
+- [FLUX Delta+ 3D Printer Review - Part 1](https://youtu.be/6QhYpQ7TOjY) · 8:59
+- [3D Print with Insane Detail with the Moai SLA Kit - Pre-production Review](https://youtu.be/vYWJ8d-I4Lo) · 11:59
+- [Cheap 3D Printer Kit - Tronxy X1 Review](https://youtu.be/YQirk6AA0HE) · 10:36
+- [Zmorph 2.0 SX Personal Fabricator - 3D Printing Review](https://youtu.be/az1lhk0b2pw) · 11:28
+- [101Hero 3D Printer Review](https://youtu.be/mAsCCetO9ss) · 12:48
+- [Original Prusa i3 Mk2 3D Printer Review](https://youtu.be/bDGhYsJyo-4) · 9:47
+- [UP mini 2 3D Printer Review](https://youtu.be/FMepoflHX04) · 14:31
+- [Cubicon Style - 3D Printer Review](https://youtu.be/8_zHnivKdGg) · 11:30
+- [Tevo Tarantula Review - Read the video description](https://youtu.be/vYTWnqRzA_U) · 13:29
+- [Cetus 3D Printer - Pre-production Review](https://youtu.be/mnTiSZJdN34) · 15:09
+- [Wanhao Duplicator i3 Plus - Review](https://youtu.be/qoEApsA7pAk) · 14:20
+- [Einstart S 3D Printer Demo - Shining 3D - #SSSVEDA Day 12](https://youtu.be/RDYffZW_R3c) · 5:39
+- [Malyan M150 3D Printer Review - A worthy clone?](https://youtu.be/_LiHVX2TcyQ) · 13:39
+- [Beethefirst Plus 3D Printer Review](https://youtu.be/8fAZkwRgtHQ) · 10:34
+- [CEL Robox 3D Printer Review - 2016](https://youtu.be/TluyP-PK_3o) · 16:32
+- [Easily 3D Print Flexible Filaments with the Flexion Extruder - Review](https://youtu.be/pysK-l3PTWY) · 9:44
+- [Review of the Pre-production Trinus 3D Printer / Laser Engraver!](https://youtu.be/uTEqnEtqJHw) · 19:40
+- [CraftBot Plus 3D Printer Review](https://youtu.be/iYubFr8bt9U) · 14:38
+- [Reviewing the Aldi 3D Printer! Cocoon Create](https://youtu.be/Bd5EvrnQC5Q) · 11:19
+- [UP! Box 3D Printer Review - Big ABS Prints!](https://youtu.be/BoReI7S5d4k) · 11:04
+- [Did you hear ALDI is selling a 3D Printer?](https://youtu.be/w_G7hEdORfc) · 5:01
+- [Fabrikator Mini V1.5 3D Printer Review](https://youtu.be/WbdlDR-tEfE) · 10:50
+- [Cubicon Single - 3D Printer Review](https://youtu.be/-RwGmAHfOaU) · 10:04
+- [Wanhao Duplicator i3 3D Printer Review - 2015](https://youtu.be/wzhttJ1h5OY) · 7:28
+- [CEL Robox Review Update - Must Watch! - 2015](https://youtu.be/lSA7ZhWjvz8) · 2:39
+- [Sexiest 3D Printer Ever??? The CEL Robox - 2015](https://youtu.be/51VsyV4i7OM) · 15:07
+- [Flashforge Dreamer 3D Printer Review - 2015](https://youtu.be/e8tN-c-_654) · 7:54
+- [UP! Mini 3D Printer Review - 2015](https://youtu.be/U9FMVjAEdzo) · 7:00
+
+## Meshmixer Tips (13)
+https://www.youtube.com/playlist?list=PLTCCNNvHC8PDtvoalZ7GK7Sco7xI2-Hix
+
+- [3D Print like a boss using Meshmixer](https://youtu.be/l4RCLuUwETU) · 13:40
+- [Mesh Viewing and Boolean Tips for Meshmixer](https://youtu.be/L7AF0hNTl8A) · 3:42
+- [Add Thickness to Delicate 3D Prints! - 2015](https://youtu.be/sge8029CucM) · 4:25
+- [Make Honeycomb 3D Prints with Meshmixer and Make Pattern - 2015](https://youtu.be/KDKlAf8pC4c) · 7:10
+- [Quickly arrange your 3D Prints with Meshmixer - 2015](https://youtu.be/NMjsyODXq5c) · 3:45
+- [Use Face Groups to enhance features in Meshmixer - 2015](https://youtu.be/elbwy1xFMQ8) · 3:53
+- [Repair holes in COLOURED 3D mesh files with Meshmixer! Tutorial - 2015](https://youtu.be/kfmY4Wk8bhA) · 5:01
+- [3D Print your own Custom My Little Pony Figurines! - 2015](https://youtu.be/sg_b177jHZw) · 20:04
+- [Turn your head into a Zombie Candy Bowl! Maker's Muse Halloween Special - 2015](https://youtu.be/oWdKZhQU6cY) · 3:26
+- [Let's Print! Fallout 4 - Deathclaw - Part 1 of 2](https://youtu.be/2KR2kQcHCho) · 14:35
+- [3D Printed Mini-Nuke Pot for your Post-Apocalyptic Plants (LAST VIDEO OF 2015)](https://youtu.be/SkJmG4IhZSA) · 6:22
+- [Playing around in Meshmixer 3.0 - Very Impressed!](https://youtu.be/xRg_GO6mjQ4) · 14:39
+- [How to use the Face Transform Tool in Meshmixer - Quickly alter .stl files!](https://youtu.be/aXBd37Hcl9E) · 5:03
+
+## Tutti i video (dal più recente)
+
+- [I made a medieval combat robot!](https://youtu.be/HlvOpQN8IJc) · 23:27
+- [Which 3D printing filament is the most durable?](https://youtu.be/yY3ZyM7z6lk) · 24:39
+- [Don't make these 3D print design mistakes!](https://youtu.be/KBkqJZ9JPc8) · 13:11
+- [Add HAIR to ANY 3D print using this new free tool!](https://youtu.be/MbTFubw-354) · 16:34
+- [I made a HAIRY combat robot in 48hrs!](https://youtu.be/c0_OhAfTF-Q) · 27:37
+- [I made a Fighting Robot with Flexible Flippers!](https://youtu.be/kdbWlE0GgiQ) · 22:48
+- [This is the BEST way of creating custom puzzles!](https://youtu.be/zRO3qmLI5Pg) · 16:37
+- [Which 3D prints burn the WORST? (PLA surprised me...)](https://youtu.be/LaH8ls94OCk) · 18:03
+- [I tested 3D printing hacks so you don't have to.](https://youtu.be/JZ5rcWgxeFo) · 21:27
+- [What infill should you use? 3D Printing Mastery](https://youtu.be/vAA0YSE2r_o) · 5:53
+- [What layer height should you use? 3D Printing Mastery](https://youtu.be/0TLCu7qG3Rg) · 8:46
+- [Beginner's guide to slicing (using OrcaSlicer) - 3D Printing Mastery](https://youtu.be/AZNaGiMkKns) · 14:26
+- [The Maker's Muse Patreon is back - with a shiny new Discord server!](https://youtu.be/2xCR8J0R4VQ) · 2:21
+- [Testing the eufyMake E1 on 3D prints, metal and more (full review).](https://youtu.be/d998eM9qhX4) · 23:16
+- [preFlight - an incredible new slicer with even more incredible bugs (for now)](https://youtu.be/BoOt3R39sB4) · 20:01
+- [Incredibly strong 3D printing settings using OrcaSlicer 2.3.2!](https://youtu.be/c7CI6yBTKMc) · 14:16
+- [Creality SPARKX i7 3D printer review - familiar but different?](https://youtu.be/nAnmUAIX4D4) · 24:44
+- [The Threadless Ball Screw is Incredible! ...yet flawed.](https://youtu.be/w1TeHUBbVLQ) · 24:31
+- [Can a 3D printed combat robot actually do damage?](https://youtu.be/pm5FW0dlryY) · 32:49
+- [A 3D printing checklist every beginner needs to know!](https://youtu.be/rLoBMcxkVQM) · 15:02
+- [How to create multi color 3D prints using custom vectors - full tutorial.](https://youtu.be/FoC8ZmsUDP4) · 30:58
+- [I can't believe how durable this PEBA combat robot was...](https://youtu.be/Lo6UdFKQO0c) · 18:21
+- [How to go from idea to object with 3D printing! New video course from Maker's Muse.](https://youtu.be/Fe18v4XkvTo) · 13:22
+- [The most challenging 3D printed Christmas bauble ever devised...](https://youtu.be/Oyy16lbpe_c) · 13:22
+- [Designing the ultimate tiny toolbox organiser - with 3D printing!](https://youtu.be/BVtPH-iNpN4) · 25:41
+- [How to use SURFACE modelling to create incredible 3D printed objects! Advanced Fusion CAD Tutorial](https://youtu.be/9NtoOdXWzEk) · 23:25
+- [Snapmaker U1 Production 3D Printer Review - Tool changer!](https://youtu.be/NpnuiZtAsG0) · 17:06
+- [3D Printed FOAM Wheels - Do they work?](https://youtu.be/Ky633_6OA6U) · 18:21
+- [You won't believe what these flexible filaments can do...](https://youtu.be/osuI3fD6L3g) · 12:53
+- [Killer CAD tips to speed up your workflow (Fusion, Onshape and more!)](https://youtu.be/e7t_dn1I9NA) · 17:54
+- [12 years of 3D printing advice in 30 minutes.](https://youtu.be/zBz8qvj8MgI) · 30:21
+- [Building a machine to test 3D printed gears to destruction](https://youtu.be/ooYEdAX9SnY) · 11:58
+- [Best seam settings - hide them completely! 3DP101](https://youtu.be/V4c_ueUnP_Y) · 7:46
+- [These mistakes RUIN your 3D print accuracy!](https://youtu.be/I52dAzPiIP8) · 11:10
+- [The best 3D printer is...](https://youtu.be/J6y4WVNwV7w) · 11:30
+- [MASSIVE fake Bambu Lab scam going on right now](https://youtu.be/CVrwNdQlq38) · 9:15
+- [Do these things to 3D print better bots!](https://youtu.be/5iYzsogmnac) · 11:02
+- [Cut print times in HALF with these simple slicer changes!](https://youtu.be/5aKl9MYshqY) · 13:21
+- [How CHEAP can you make a combat robot?](https://youtu.be/r5y1Uu1FuVY) · 24:00
+- [Can you CAD on a CHROMEBOOK?](https://youtu.be/0HU_gGMnLNc) · 10:58
+- [Improve your 3DP mechanical mastery with these free resources](https://youtu.be/WgOLTtANcuU) · 8:14
+- [This strange mechanism can predict the tides.](https://youtu.be/wko3SWiV1DM) · 10:54
+- [Can this experimental filament survive robot combat? PBT PRO](https://youtu.be/2-CIB5qz2-0) · 18:46
+- [How to obscure 3D models for fun or profit.](https://youtu.be/aMLdy_USwXU) · 14:05
+- [I've switched to Orca Slicer for my Bambu Lab 3D Printer (and you can too)](https://youtu.be/PMtkIGf8xOs) · 17:34
+- [This machine makes mechanisms magical.](https://youtu.be/R7TsET-OX7k) · 12:41
+- [My 3D Printing Predictions for 2025](https://youtu.be/qSgHK2iE_pk) · 14:06
+- [I 3D Printed a Christmas Bauble Rubik's Cube (and I can't solve it 😭)](https://youtu.be/7Kb4xdeoYjw) · 11:51
+- [Is this tiny combat robot INDESTRUCTIBLE?](https://youtu.be/35WmwW88A8w) · 22:38
+- [Incredibly Handy 3D Printed Hinges!](https://youtu.be/fbY7xHGaeNM) · 9:43
+- [A Combat Robot Weapon that NEVER STOPS SPINNING](https://youtu.be/lU2H8Nscy-A) · 14:30
+- [Who makes the BEST BED SLINGER? 3D Printer Comparison 2024](https://youtu.be/9xFl_Eajh_w) · 20:38
+- [I made a real VR cat and mouse game!](https://youtu.be/fxCmNt2e3SA) · 8:20
+- [How to 3D Print like a Pro using Custom Modifier Meshes!](https://youtu.be/iziTcOLKfFc) · 18:25
+- [#3DPrintingOnYoutube is back, and I want to hear from you!](https://youtu.be/dpBJ7I83Rp4) · 7:35
+- [How to make 3D prints look like they're NOT 3D printed.](https://youtu.be/sJvAl-fYLYI) · 11:11
+- [How to design complex 3D printed products (and not mess it up!)](https://youtu.be/rVjgF3-c-bk) · 16:34
+- [Can my cats solve the dowel puzzle?](https://youtu.be/CwVVBz6MNCk) · 11:26
+- [Was I unfair to FreeCAD?](https://youtu.be/p8Pk1ayx6LQ) · 17:31
+- [This combat robot is made from a PCB (and defies physics)](https://youtu.be/3QHp1RUq-0I) · 20:32
+- [Based on a VORON, made by SOVOL... but is the SV08 any GOOD?](https://youtu.be/A1Q7nkIiwCI) · 13:45
+- [Things to 3D print when you're bored!](https://youtu.be/7-hg1N3RvbQ) · 5:28
+- [The QIDI Q1 Pro is an AWESOME 3D Printer with some WEIRD choices. full review](https://youtu.be/6bHHX_m-F2Y) · 18:49
+- [BEST FREE CAD / 3D Modelling software 2024 - I tested them all!](https://youtu.be/J--QVhGheP4) · 41:38
+- [Can 3D Printed TOOL STEEL survive robot combat? Rebuilding Obliterator.](https://youtu.be/ESmb_e2pdvs) · 14:25
+- [My 3D Printing Predictions for 2024](https://youtu.be/81yhh5szFAs) · 22:06
+- [Only SOME Cockatoos can solve this puzzle. Why?](https://youtu.be/exgV10hRrtA) · 16:14
+- [I #3dprinted the dice game from Cult of the Lamb](https://youtu.be/kPLRX0LjzWs) · 24:19
+- [Indestructible, lightweight 3D prints with TPU - What you need to know! #3DP101](https://youtu.be/iWZw7RO2Sks) · 20:28
+- [The Creality Ender 3 V3 SE is very good. There, I said it!](https://youtu.be/EL8ehEYPTCk) · 12:53
+- [Incredibly useful tools you need to know about!](https://youtu.be/414oizs5Y7U) · 8:56
+- [When support material fails... I do this. #3DP101](https://youtu.be/kSV2JeXQgm4) · 15:21
+- [Creality Ender-3... it's time to move on.](https://youtu.be/k4Cc_3G4mpc) · 16:34
+- [Does a wobbly table RUIN print quality?](https://youtu.be/D-eLhKdKAdk) · 11:55
+- [Bambu Lab A1 Mini + AMS Lite 3D Printer Review](https://youtu.be/F8sdrPgH9Fk) · 18:44
+- [I made a mini deathroll... and it's INSANE!](https://youtu.be/U2XaMzdnGUA) · 14:13
+- [I didn't expect to be so impressed... Sovol SV07 Review (with KLIPPER!)](https://youtu.be/gH5RQiuaKlw) · 16:51
+- [How to 3D Print bores without supports (Fusion 360 Masterclass)](https://youtu.be/KBuWcT8XkhA) · 13:13
+- [I made a tiny, squishy combat robot](https://youtu.be/SgKnAJgzzOY) · 9:46
+- [Is this the BEST support type to use for 3D Printing?](https://youtu.be/3qfmRzRG1ec) · 13:42
+- [5 3D Printing Tips I wish I knew years ago! #3DP101](https://youtu.be/9-6tIkTrcwA) · 7:26
+- [AnkerMake M5 3D Printer - Awesome or just hype?](https://youtu.be/EMOE9YiDLc4) · 17:45
+- [Attach anything to anything else using 3D Printing!](https://youtu.be/uJxv5qARXV4) · 14:02
+- [Top 10 useful G-Code commands for 3D Printing](https://youtu.be/ePT8iM1ibNs) · 17:06
+- [BIQU Hurakan 3D Printer Review](https://youtu.be/GRiMDI2DSf4) · 13:20
+- [Is the Sovol SV06 a Prusa MK3 for 1/3 the price?](https://youtu.be/PMBmAqkB268) · 13:22
+- [Level up your 3D Printing with this new eBook!](https://youtu.be/xPJ4YKJrMbc) · 1:53
+- [Which slicer has the BEST support material? #3DP101](https://youtu.be/dA_8NcYCMok) · 15:46
+- [Bambu Lab X1 Carbon VS P1P 3D Printer Review](https://youtu.be/m75GB9lTrSA) · 15:42
+- [My 3D Printing Predictions for 2023](https://youtu.be/c22NF1L-1Yc) · 11:55
+- [Can WILD Cockatoos use TOOLS?](https://youtu.be/SOqiFaTylD0) · 14:51
+- [I found a box of my OLDEST 3D Prints. What's inside?](https://youtu.be/Bew7Vum5piI) · 17:17
+- [How to find FREE 3D Printing models using search engines](https://youtu.be/4cj6-z-O1UI) · 8:50
+- [Someone threw this 3D printer in the garbage...](https://youtu.be/9VvBN_nvdXI) · 24:45
+- [What YOU had to say about Laser Cutter safety](https://youtu.be/OLndmjebY9c) · 21:34
+- [My wall of sound.](https://youtu.be/f3P4PZHKDmE) · 22:42
+- [Are cheap laser cutters safe?](https://youtu.be/-9hIXT8DMUU) · 18:11
+- [My 3D Printed Robot sucked... so I made an UNBEATABLE one!](https://youtu.be/YWOqAwXmvJU) · 13:00
+- [2012 Slicer vs 2022 Slicer! 3D Print test](https://youtu.be/G7at9R7QXPU) · 33:58
+- [I  built a killer combat robot](https://youtu.be/Nsc-TJqoaig) · 22:33
+- [Have your 3D Prints started to suck? Watch this!](https://youtu.be/-cm1vIER_bk) · 20:04
+- [3D Print your own mini battlebot! (FULL tutorial FREE .stl download)](https://youtu.be/BvNRtRuOALw) · 27:55
+- [5 Slicer defaults I ALWAYS change #3DP101](https://youtu.be/mE521Q4H6aY) · 15:27
+- [What is the LOUDEST 3D Print?](https://youtu.be/QfWJbtmXOfQ) · 13:11
+- [This 3D Printer looks incredible, but...](https://youtu.be/cYNZ0VzvywY) · 14:57
+- [How to control EVERY setting using Prusa Slicer 2.4.1 #3DP101](https://youtu.be/Z7eKL7AhzNg) · 14:51
+- [Can you solve this insane egg puzzle?](https://youtu.be/uyMzSt7bXyE) · 9:01
+- [Worlds most powerful RGB PC fan](https://youtu.be/1Kho9ZFtNYc) · 13:35
+- [Can Microfactories Solve the Global Logistics Crisis?](https://youtu.be/WuwQu6pJwGM) · 5:22
+- [These 5 Pioneering 3D Printers became extinct.](https://youtu.be/waQQg1uz-wI) · 11:55
+- [Are Moon Lamps REALLY 3D Printed?](https://youtu.be/q0ndWCWwUV8) · 15:05
+- [Making Christmas presents for WILD Cockatoos](https://youtu.be/3L3VJjv2x4I) · 13:35
+- [The Ultimate Guide to Perfect 3D Prints](https://youtu.be/YPAXeBuq9qU) · 17:27
+- [The BEST Gifts for 3D Printer Fanciers?](https://youtu.be/m_S59dhjdeE) · 12:03
+- [The Quirky Kywoo3D Tycoon Max - 3D Printer Review](https://youtu.be/2baUS91Luh8) · 13:06
+- [Can you Conquer the Clearance Castle?](https://youtu.be/hueVDUQUQng) · 5:12
+- [3D Print Video Game Models (2021 Updated Tutorial)](https://youtu.be/_aTyIt081l8) · 28:28
+- [The Super Speedy, Sensual SL1S - Resin 3D Printer Review](https://youtu.be/4wR-NyCqHVE) · 17:06
+- [PLA - 3D Printing's Biggest Lie.](https://youtu.be/jCsnVp6mEbk) · 13:48
+- [Thingiverse was breached ! Change your passwords...](https://youtu.be/Q9quSFxZgNY) · 3:58
+- [This shape fits into all the slots... but how?](https://youtu.be/r-cNofvv8nk) · 6:44
+- [The Artillery Sidewinder X2 is not a Magic Missile (but it's pretty FAST).](https://youtu.be/jaU3K5E6mqo) · 16:03
+- [G10 - The best print surface you've never heard of.](https://youtu.be/g0PK4oXbJT8) · 16:44
+- [The World's First 8K MSLA Resin Printer is HUGE - Phrozen Sonic Mega 8K Review](https://youtu.be/p6wljI-6EzI) · 20:57
+- [Should you 3D Print Headphones? Head(amame) review](https://youtu.be/YAR-1Z9nAAo) · 14:16
+- [Can cockatoos learn to steal from rubbish bins?](https://youtu.be/bf0giVylqwQ) · 17:47
+- [My new robot dog! XGO-Mini Review](https://youtu.be/ZYeSgKPc02M) · 10:46
+- [Did the 3D Printed Gears Survive?](https://youtu.be/46clHyakSjQ) · 14:56
+- [These spikey wheels were dangerously effective.](https://youtu.be/rrWtlkrNlgw) · 17:43
+- [The 7 Deadly Sins of 3D Printer Companies.](https://youtu.be/BxbhgBZeMXs) · 25:07
+- [Incredible Folded 3D Printed Mechanisms](https://youtu.be/pMA7aWCoWJ4) · 15:40
+- [Which 3D Printed Gear is Best?](https://youtu.be/UtRJ4lnNAXY) · 18:00
+- [Design and Build Electromechanical Projects FAST (without wasting $$$)](https://youtu.be/a6clcMGufUo) · 16:32
+- [A REALLY unusual 3D Printing surface! Ultembase PEI Glass test and review.](https://youtu.be/zCDVd6Qhlbk) · 12:24
+- [3D Printing Myths I used to believe...](https://youtu.be/oX4up29xUuw) · 10:59
+- [Weird wacky 3D printed wheels!](https://youtu.be/et7HAi-H_2U) · 10:51
+- [3D Printing MORE of your weird wheel designs using PrusaSlicer](https://youtu.be/VwALPzQhkEo) · 5:20
+- [3D Printing your Wobbly, Whacky Wheel Designs! Part 1](https://youtu.be/rSCKAbSVIMA) · 8:31
+- [The Best, Cheapest Microphone for YouTube](https://youtu.be/1M84sgLRmF0) · 9:08
+- [How to build remote control robot platforms (you can do it!)](https://youtu.be/KPDjUchKw1I) · 24:59
+- [Custom Cache Eggs using IdeaMaker Textures](https://youtu.be/eFrSeppuGZg) · 18:47
+- [Vacuum Forming is Incredible! FORMART 2 Review](https://youtu.be/-AAgM6n0tRw) · 21:47
+- [This Robot Drives on Wobbly Wheels (but HOW?)](https://youtu.be/r9ZTWQtzk2Y) · 14:44
+- [I massively improved a terrible 3D Printer - Tronxy D01 Phoenix Edition ft. E3D Hemera](https://youtu.be/3YZyKPs81a0) · 20:16
+- [Should you store filament in reusable vacuum bags? Nanovac + Airlock review and test](https://youtu.be/1dSShnFMZpg) · 12:49
+- [This 3D Printed Puzzle is ALMOST impossible. Fusion Overload](https://youtu.be/k7TkTHGhs4I) · 6:16
+- [Top 3 Best New Features in PrusaSlicer 2.3.0](https://youtu.be/AFnzRb3BPhs) · 12:08
+- [DIY Custom Inserts using EVA Foam and Lasers!](https://youtu.be/aFvqEvuzzDw) · 8:04
+- [Have you been LONGING for a 3D Printer like this? LK5 Pro 3D Printer Review](https://youtu.be/kxbV0McVnbs) · 8:54
+- [Last Minute Christmas Gifts to 3D Print!](https://youtu.be/orMCodUhq7s) · 8:43
+- [WARNING - 3D Printer Scams in 2020 :(](https://youtu.be/Nx7YQcAQ8n8) · 5:47
+- [The most powerful, FREE mesh editing tools for 3D Printing in 2020](https://youtu.be/kKxoTO76NoA) · 9:20
+- [Your 3D Printer can't do this... Naomi Wu's 3DPrintMill / Creality CR-30 Review](https://youtu.be/VvSbcUowlNU) · 14:57
+- [This Expanding Mechanism is Crazy Clever](https://youtu.be/LU77kPf25Yg) · 9:06
+- [This hammer scares youtubers](https://youtu.be/ujqYYwRwirQ) · 12:34
+- [5 Advanced 3D Modelling Tips for COMPLEX 3D Printed Models](https://youtu.be/bPcoza4gIxM) · 15:04
+- [The BIQU BX is an innovative 3D Printer, and a little strange.](https://youtu.be/Hz2GGUbufG8) · 14:04
+- [Can this Cute Cockatoo Solve the Puzzle? (All new designs!)](https://youtu.be/2lgWcGIoSVA) · 13:25
+- [Seeing Heat with the Ulefone Armor 9 and FLIR Thermal Camera](https://youtu.be/JlobwRVjCwQ) · 13:23
+- [Fusion 360 Personal Plan LIMITATIONS (Concerns + Alternatives???)](https://youtu.be/SlnEThQ4HR8) · 15:40
+- [Craftbot FLOW IDEX XL 3D Printer Review](https://youtu.be/iXtuS8pXz94) · 17:54
+- [How People BREAK 3D Printers (and how to stop it)](https://youtu.be/xSo-o_ZvUQc) · 16:22
+- [Why I can't record at 5pm... (Australian Birds)](https://youtu.be/hT_CWtxt8uw) · 2:35
+- [How to STOP Elephant's Foot on your 3D Prints](https://youtu.be/zlgR3rHg4p8) · 13:55
+- [Designing a Cyberpunk Headphone Holder (With RGB!)](https://youtu.be/FN8TnS9lf4g) · 11:36
+- [Wrap Text in Fusion 360 using Emboss (FINALLY!!!)](https://youtu.be/Taymf_INu_U) · 13:11
+- [DIY Studio Monitors - LBM MKII Kit Review](https://youtu.be/G6Fx3lfUvjU) · 10:49
+- [Popeye breaks the puzzle.](https://youtu.be/1b6w3ww14d0) · 23
+- [Upgrade your Desk with 3D Printing (MUST HAVE MODS)](https://youtu.be/A95tIwBaDMk) · 16:17
+- [Is this the future of footwear?](https://youtu.be/PNn3DM2JUpQ) · 9:38
+- [Maintain your 3D Printer and get great prints!](https://youtu.be/v8SwY8yveqc) · 16:11
+- [Are WILD cockatoos smart enough to solve this puzzle?](https://youtu.be/A5YyTHyaNpo) · 8:33
+- [FLUX Beambox Pro 50W CO2 Laser Cutter Review](https://youtu.be/62gzFb_F2sA) · 12:34
+- [Huge IDEX 3D Printer - Copymaster 300 V2 Review](https://youtu.be/BQIPNyrGa8E) · 13:27
+- [The Smallest 3D Printer I've ever seen...](https://youtu.be/gzS4ZYAq6LQ) · 16:27
+- [Can I Fix my Mechanical Keyboard using a 3D Printer?](https://youtu.be/nPcuabUcALs) · 6:51
+- [Laser Cutting a Tensegrity Structure](https://youtu.be/p2u1vzV__PI) · 20:13
+- [3D Print Carbon Fiber Nylon from Factory (QIDI TECH X-Plus Review)](https://youtu.be/LhY6hiBaP0k) · 15:52
+- [Cheap 3D Printed Camera Dolly - Is it any good?](https://youtu.be/2BvLLn-nes8) · 9:27
+- [How to choose the right 3D Printer for you (New Video Course)](https://youtu.be/_iTAt5QdiAo) · 3:43
+- [My Favorite Designs from 6 Years of 3D Printing!](https://youtu.be/bSd-QH4iujs) · 17:12
+- [Puzzle Egg for Easter (free download!)](https://youtu.be/Gztv2UeBs00) · 7:35
+- [Can a Mylar Wallet Block RFID?](https://youtu.be/WnOV88aItx0) · 3:05
+- [Designing for Assembly in Fusion 360 (Advanced CAD Tutorial)](https://youtu.be/FzCm1iTf8PA) · 23:01
+- [DIY SPACEMAN WALLET (recycled materials craft project)](https://youtu.be/eGEiPXGkNbs) · 11:33
+- [How to work from home! (unconventional...)](https://youtu.be/SxN6KSQ4Wzk) · 17:24
+- [Myminifactory VS Prusaslicer VS Creality Ender 3! 3DP Gauntlet Episode 2](https://youtu.be/ZebOO6vK2Z8) · 30:43
+- [This Sphere Defies Gravity (but how?)](https://youtu.be/7G5WpeJ1iG4) · 9:22
+- [3D Printing is Dead... Long Live 3D Printing!](https://youtu.be/qvQ_Ghf_WCk) · 10:19
+- [DIY Synthwave Retro Speaker Build](https://youtu.be/9M2hAIUFTzQ) · 11:11
+- [Creality and E3D team up! It didn't go smoothly... (Titan Extruder Upgrade)](https://youtu.be/79fgvrNbKmA) · 9:09
+- [This technology will DISRUPT miniature companies.](https://youtu.be/KpbW2DBf9uE) · 8:11
+- [MORE Crazy 1mm Nozzle Experiments - Hairy Lion in 7hrs!](https://youtu.be/TfFr5HCD33U) · 10:02
+- [The "BEST" 3D Printers for Beginners! My top picks for 2019](https://youtu.be/ob8SRZ9uIgY) · 6:41
+- [The NOVA3D Elfin has WIFI and comes factory leveled. Resin 3D Printer Review](https://youtu.be/DJ_ngg9WMLM) · 9:24
+- [This Resin 3D Printer is Bulletproof! Epax X1 Review MSLA](https://youtu.be/oUafsNmf68g) · 6:24
+- [The Tronxy D01 has been UPDATED! Here's what happened.](https://youtu.be/WSIDu0Kyc_U) · 12:21
+- [Can the CR-10 V2 topple the Creality King? 3D Printer Review](https://youtu.be/wKbeszENlsY) · 11:16
+- [The Tronxy D01 is a Solid CoreXY, Linear Rail 3D Printer... BUT](https://youtu.be/Z4-aKOlp-cA) · 8:28
+- [Makeblock Laserbox Review - A SMART CO2 Laser Cutter](https://youtu.be/o_LlKraYM2c) · 11:34
+- [Elegoo Mars MSLA 3D Printer Review](https://youtu.be/n58UdY8qFdA) · 9:06
+- [Resin 3D Printer Purchase Primer - Start Here!](https://youtu.be/BsSLZOp_xls) · 7:12
+- [3D Printer with luggage handle and underwater theme slicer? QIDI TECH X-Maker Review](https://youtu.be/9O41FHOGJog) · 9:16
+- [3D Printed Resin Clean Tray with Infill Mesh!](https://youtu.be/ebwzVZbwHhs) · 20:29
+- [Designing on the go at Robowars Nationals 2019](https://youtu.be/Oi-6AZ5ZYFo) · 7:59
+- [Artillery (EVNOVO) Sidewinder X1 Review](https://youtu.be/prFjXFCQMwE) · 11:37
+- [Must Have 3D Printing Tips and Tricks! Episode 1 - Design Stage](https://youtu.be/SxUobSs3B3A) · 7:52
+- [The ANTI OLOID is one weird shape.](https://youtu.be/Kx3QtNmhN-o) · 4:03
+- [The Anet A8 PLUS is big, cheap and won't catch fire. 3D Printer Review](https://youtu.be/3qlpdI1kTV4) · 10:30
+- [This 3D Printer looks like a TRUCK. CR-100 Review](https://youtu.be/-bQTXZvf39A) · 8:50
+- [3D Model a Makercoin in Fusion 360! Updated Tutorial](https://youtu.be/UytkIrXxVvE) · 23:40
+- [The Flashforge Adventurer 3 Review](https://youtu.be/bdXMBalXRX0) · 9:36
+- [A 3D Printer for Crafters? Silhouette Alta Review](https://youtu.be/3MU67HgOeeI) · 9:41
+- [YouTube Mistakes Combat Robots as Animal Cruelty?! Not Impressed.](https://youtu.be/qMQ5ZYlU3DI) · 3:09
+- [Does 3D printing filament EXPIRE?](https://youtu.be/CTrG7OAlsEA) · 11:17
+- [This Strange Lock can be opened with a Carrot? 3D Printed "Rack Lock"](https://youtu.be/oeKN7Hx8HVI) · 8:53
+- [MakerPi K5 Plus 3D Printer Review](https://youtu.be/9Xmc5YbSsrM) · 10:13
+- [What's been going on? July Behind the Scenes on Maker's Muse](https://youtu.be/uy70zbb1xGE) · 7:54
+- [This 3D Printer Raised $1,438,765 and Failed. Crowdfunding Warning.](https://youtu.be/rOvbrF8qaBc) · 10:32
+- [Maker's Muse (attempts to) Sew a Hoodie Scarf](https://youtu.be/ySjDuI26nKI) · 13:42
+- [Best Sources for FREE 3D Printing Models (and more) in 2019](https://youtu.be/CLRWCtQ5KZY) · 20:50
+- [Is the FlexTILT Head 3D the Future of Manufacturing?](https://youtu.be/5BPSYyph7To) · 12:29
+- [PrusaSlicer 2.0 vs Thingiverse vs Prusa Mk3 - 3DP Gauntlet Episode 1](https://youtu.be/XGr2iVbfNgw) · 30:13
+- [Remote Control Osmo Pocket with 2M+ USB Type-C Cable](https://youtu.be/1yZpQfh8isM) · 3:04
+- [Whistle and Humming Top Full Spin Downs](https://youtu.be/y1iiRQqhrZo) · 5:24
+- [3D Printed Screaming Spinning Tops](https://youtu.be/M2c5sneDjsk) · 9:30
+- [My TOP 3D Printers for the 2019 Maker's Muse Studio (FDM/FFF)](https://youtu.be/ZYafwrpZ-cs) · 9:17
+- [Designing Buckles, Clips and Snaps for 3D Printing - Detailed Guide](https://youtu.be/tw4iP0luFVU) · 33:20
+- [This square can roll under remote control](https://youtu.be/B-3CtvmSf3k) · 10:35
+- [Ultimate Solids of Constant Width](https://youtu.be/fOojOfpcPZM) · 3:59
+- [Cubiio Laser Engraver Review](https://youtu.be/ayCcqwHIcFg) · 11:51
+- [5 Critical 3D Printer Settings before you start Slicing! 3DP101](https://youtu.be/jtbiPVTtCPA) · 9:52
+- [Make Robots with Polypanels!](https://youtu.be/R-0VXWROl4I) · 12:22
+- [Creating the Perfect USB Holder using 3D Printing](https://youtu.be/-mIF7V4H9ZM) · 12:42
+- [CraftBot 3 3D Printer Review - Heavy Duty IDEX Beast](https://youtu.be/mWyXApnvwvI) · 13:36
+- [Can you 3D Print a One Way Bearing? Roller Clutch Design](https://youtu.be/UIhCPl8eb7s) · 9:10
+- [Cetus MK3 3D Printer Review](https://youtu.be/Or4J3KWxsP0) · 16:07
+- [How to 3D Print PMD / PMX Models from MikuMikuDance! Tutorial](https://youtu.be/4czpUz1bEV4) · 18:22
+- [This is an i3 KIT you'll want to check out - B2X300 Review](https://youtu.be/UybUTWrK-GM) · 13:55
+- [My oldest 3D Printer... Is it STILL any good?](https://youtu.be/uCnNxc_U9cE) · 12:33
+- [How to Load and Unload 3D Printer Filament (and prevent tangles!)](https://youtu.be/c20nrF4b8-g) · 14:03
+- [The Raiscube Unboxing Trainwreck of 2017](https://youtu.be/gJIvPM7yi6s) · 9:25
+- [Press F on the World's Smallest Keyboard](https://youtu.be/DwE2zUS30D8) · 5:02
+- [XVico Pioneer 3D Printer Review](https://youtu.be/XSuduFPrm0k) · 12:45
+- [Top 3 FREE 3D Design Software 2019](https://youtu.be/Cuqao90C76U) · 6:55
+- [Tronxy XY-2 3D Printer Review](https://youtu.be/54RpiPM84f0) · 13:50
+- [Ender 3 Connector Update and Simplify3D Paid Upgrade - Maker's News Feb 2019](https://youtu.be/ffliEjzdBwU) · 12:27
+- [Fillets are Sexy but Chamfers are BETTER (For 3D Printing...)](https://youtu.be/XTvBOGgx48I) · 9:58
+- [Trace Image to SVG into Fusion 360 using Inkscape (free alternative to Illustrator!)](https://youtu.be/CVgDbsglhyo) · 11:56
+- [I made the worlds most wrong USB stick](https://youtu.be/XGW3kcRRoUs) · 5:36
+- [Ender 3 Connectors are burning up... Bad XT60's](https://youtu.be/4yDp9frWkcg) · 9:33
+- [Stop Ender 3 Stringing with this One Weird Trick! (ok but seriously)](https://youtu.be/_QRb54zVPfQ) · 15:30
+- [Is the Creality Ender 3, Pro?](https://youtu.be/32Qur-2Cn-o) · 12:38
+- [Can you 3D Print the Christmas Lattice? My results!](https://youtu.be/JSmEEygzBR0) · 10:23
+- [Does money buy skill? And other Entrepreneur Myths (with Cubiio unboxing)](https://youtu.be/6oKDlInu3AI) · 12:37
+- [3D Print parts TWICE as fast with simple slicer tweaks. 3DP101](https://youtu.be/3kW9SnK4LKc) · 14:42
+- [Can you Solve these 3D Printed Puzzles?](https://youtu.be/lCRuCFI2CGQ) · 5:16
+- [Don't get SCAMMED this Christmas!!! Last word on the matter.](https://youtu.be/m0Dywx374ac) · 3:27
+- [Design Better 3D Prints that don't need Support Material](https://youtu.be/RPijCjz9G1w) · 10:27
+- [3 Design Tips for Better 3D Printed Holes - CAD For Newbies](https://youtu.be/j6508J94VsA) · 7:23
+- [Building a Fallout Themed 3D Printer from Scratch -  Build Vlog](https://youtu.be/6O91ussQeus) · 25:34
+- [10 Awesome Gift Ideas for Makers and 3D Printing Enthusiasts](https://youtu.be/SSvtH3BPGek) · 13:09
+- [3D Printer in the Fallout Universe?](https://youtu.be/UyKDjuDOm9A) · 2:48
+- [Worth-shop is a scam website - WARNING](https://youtu.be/PVrxNuPg86k) · 1:01
+- [3D Printer for $20.99?! No. It's a scam.](https://youtu.be/J0S9QcmrM4o) · 14:55
+- [The most affordable 3D Printer for Australians ever - 31st Oct at Aldi](https://youtu.be/Omli3j4VKfU) · 5:12
+- [Taking a break (you shouldn't be afraid to either)](https://youtu.be/2APGzihs1eE) · 12:07
+- [How to 3D Model a Mobius Strip in Fusion 360](https://youtu.be/AFzLHNXiwx8) · 8:47
+- [Making a custom macro keyboard with REAL arcade buttons](https://youtu.be/MeYuIWGqquE) · 7:22
+- [3D Print on Demand for Profit (Without 3DHubs!)](https://youtu.be/PceI1AtgFvo) · 19:52
+- [Can you leave 3D Prints outside? PLA in the sun for a year!](https://youtu.be/qqNfa_zExRU) · 6:18
+- [How to hide geometry within .stl files for 3D Printing](https://youtu.be/ElJHM6IMIMg) · 13:53
+- [When your projects FAIL (and why that's a good thing!)](https://youtu.be/936QVti0MGY) · 10:03
+- [Welcome to Maker's Muse - Trailer](https://youtu.be/iiMX4IdrYyI) · 28
+- [Incredible Rolling Objects which aren't Spheres!](https://youtu.be/fRqwYsfiME8) · 7:26
+- [Turn ANYTHING into a 3x3 Twisty Puzzle - Full Tutorial](https://youtu.be/ift2S2awm18) · 40:06
+- [3D Printing Questions?](https://youtu.be/IqolPUf-Vvw) · 2:18
+- [Making a Reuleaux Tetrahedron 3D Printable in Fusion 360](https://youtu.be/8wPu2Y4hk6A) · 18:44
+- [How to draw a Tetrahedron in Fusion 360](https://youtu.be/5YwvK0dcfmw) · 5:43
+- [4 incredibly unique Rubik's cubes!](https://youtu.be/_9gv7IWM860) · 8:17
+- [3D Prints not sticking anymore? Watch this! 3DP101](https://youtu.be/ShFaJ027pFs) · 7:25
+- [Update on my Creality CR-X and going forward](https://youtu.be/B3jYGOjeTw8) · 7:35
+- [The Rubik's Cube Mechanism - 3D Printed!](https://youtu.be/y52ypOQkOlE) · 8:09
+- [Creating User Parameters in Fusion 360 - Handy!](https://youtu.be/tx89UXMeqwQ) · 11:45
+- [Safety Tips for FDM/FFF 3D Printers - 3DP101](https://youtu.be/opgjPxcwd_w) · 12:41
+- [Serious Concerns with 3D Printer Quality Control](https://youtu.be/vSsGR5UlaDg) · 11:59
+- [Anycubic Photon 3D Printer Review](https://youtu.be/Gar2jcRlGTo) · 11:26
+- [Someone is trying to impersonate Maker's Muse - Important Announcement](https://youtu.be/naJqQy1t1c4) · 3:07
+- [This object rolls, just not as you know it!](https://youtu.be/wb29-ULRBaE) · 5:51
+- [Creality Ender 3 Review](https://youtu.be/odDZMYr1di8) · 12:30
+- [Can you solve this sliding puzzle?](https://youtu.be/7KJ-RB6S3vY) · 5:51
+- [Removable bed for ANY 3D Printer - Easy-Peelzy Review](https://youtu.be/B8PSxwVINmY) · 5:52
+- [Make Money with 3D Printing in 2018](https://youtu.be/imhAyR8OelA) · 13:12
+- [Design Tips for Support Free 3D Printing Models (FDM)](https://youtu.be/SBHHwid7DWM) · 15:26
+- [Why you should document your projects.](https://youtu.be/-nesZt9igME) · 11:55
+- [The worst 3D Printer I've ever reviewed... (DIDN'T EVEN WORK)](https://youtu.be/lY2aPRv2pug) · 10:14
+- [Can you solve this Puzzle Cube?](https://youtu.be/TKw9QCtf7UE) · 3:34
+- [This Mechanism only turns Clockwise, no matter what.](https://youtu.be/y44_xMFsPQQ) · 7:22
+- [5 Cool 3D Printed Mechanisms](https://youtu.be/P1exO19Unh0) · 7:35
+- [250K Maker's Muse Subscriber Q&A! Thank you.](https://youtu.be/-1n1CUQoG6Y) · 26:21
+- [10 Weird 3D Printers](https://youtu.be/mdnKwshZIHQ) · 28:32
+- [Original Prusa i3 MK3 Review - Best 3D Printer of its class?](https://youtu.be/ujpMlqvgwdI) · 12:24
+- [How to start a Technology Review YouTube channel - Products for Review](https://youtu.be/qGSsj7bNCZc) · 11:27
+- [Reuleaux Triangle Bearing - Working](https://youtu.be/rr5cGBId360) · 7:51
+- [Resin 3D Printing Safety - Important for Beginners!](https://youtu.be/7kHcsTG9QsM) · 9:54
+- [Emotional Design - How does a product make you FEEL?](https://youtu.be/S_VivTOAYkE) · 9:03
+- [What is a Maker Coin and should you design one?](https://youtu.be/ZlnNCyigTec) · 3:53
+- [3D Printed Easter Egg 2018 - Your Results!](https://youtu.be/QwZR4VRbOOs) · 14:15
+- [Ghosting in 3D Prints - What is it and how do you fix it?](https://youtu.be/KaFp6Eqk0QI) · 5:50
+- [Easter Egg 3D Printer Torture Test](https://youtu.be/_IHmfQviSoE) · 3:47
+- [Custom 3D Printed Headphone Holder using Fusion 360](https://youtu.be/onhfx1h7qAM) · 18:12
+- [5 Reasons NOT to 3D Print your Design](https://youtu.be/MaTusBKMRVY) · 9:22
+- [5 Reasons 3D Printing is AWESOME](https://youtu.be/0u8Xrzm_q-o) · 5:23
+- [How much power do 3D Printers use?](https://youtu.be/HYzbFli5RUs) · 9:55
+- [Everything is iterative.](https://youtu.be/iAWX3KNdREs) · 4:03
+- [ONO! What happened to the OLO Smartphone 3D Printer Kickstarter?](https://youtu.be/n9bZllsrDkc) · 11:42
+- [Maker's Muse Ask Me Anything 200K Subscriber Special Thankyou](https://youtu.be/PLGE0LjGU1o) · 24:24
+- [Designing a Headphone Holder in Tinkercad - Full Tutorial](https://youtu.be/dDLmbqHTQXw) · 28:47
+- [5 Creative Ways to use Meshmixer for 3D Printing!](https://youtu.be/IHchcdMF8VA) · 19:47
+- [The Impossible Dovetail Box... or is it?](https://youtu.be/KFLFZJAccGg) · 6:14
+- [Best 3D Printers from $200 to $1,000,000 (Yes, 1 Million Dollars!) 2018](https://youtu.be/XD7IZYcdw58) · 28:04
+- [Removable magnetic 3D printing surface on the cheap](https://youtu.be/eimw1ZWdrY4) · 6:53
+- [Test your 3D Printer's Clearance and Tolerance](https://youtu.be/XnJBpCWf9Mc) · 4:59
+- [Buying 3D Printers at Aldi Australia - in 2018!](https://youtu.be/-wvjRdU__8I) · 3:52
+- [5 More Reasons you need Meshmixer for your 3D Printing Projects](https://youtu.be/nzj1g4ZuvPs) · 19:33
+- [Setting up a 3D Printing Makerspace for $500 - Part 4](https://youtu.be/qHwejzd86Jw) · 9:42
+- [Top 5 Must Know Meshmixer Tricks for 3D Printing - FREE](https://youtu.be/C9VDKb3W4qA) · 11:17
+- [This is why I was shocked by my 3D Printer IMPORTANT FOLLOWUP](https://youtu.be/v1OuYg7AJjw) · 6:00
+- [3D Printers on Kickstarter - Where are they now?](https://youtu.be/s9deNcysgts) · 19:15
+- [I got shocked by a 3D Printer](https://youtu.be/Lt-0n95GvQo) · 10:10
+- [What is this 3D Printer supposed to be? JGAurora A5 Review](https://youtu.be/JwWhZuDXNcY) · 14:14
+- [Everything is Different! Maker's Muse 2018 Update (New Live Channel!)](https://youtu.be/uEpvNHWKchE) · 3:07
+- [3D Printing in 2017 - A Recap](https://youtu.be/EbRWx0_gIcc) · 12:10
+- [Celebrate 3D Printmas with this Festive Lattice Christmas Tree + Your Results!](https://youtu.be/4a0r7pUutYQ) · 9:50
+- [How to defeat an STL Watermark (but would anyone really do this?) Watermark3D Round 2](https://youtu.be/wpGeSKHetfA) · 12:08
+- [Zortrax M300 3D Printer Review](https://youtu.be/rCjLAu6dWIc) · 10:28
+- [William Osman's Fire Relief](https://youtu.be/-8NDtZBNGak) · 2:18
+- [This 3D Printing Watermark can't be removed (Easily...)](https://youtu.be/AmhYlngu5nU) · 9:37
+- [Crazy Vases using the Loft Feature in Fusion 360! CAD For Newbies Tutorial](https://youtu.be/4UVEDKz2c5w) · 11:53
+- [How to get a FREE Computer and 3D Software for your Budget Makerspace (Episode 3)](https://youtu.be/4cG8JgkNw7I) · 13:58
+- [Maker's Muse Review Outline](https://youtu.be/oGv-n2WW8VI) · 5:00
+- [Flying Bear Tornado 3D Printer Review](https://youtu.be/8IfeCrjxKTE) · 7:51
+- [Best Tools for a Budget Makerspace (Episode 2)](https://youtu.be/vjSdQ1vyHgQ) · 28:36
+- [3D Printed Candy Cane! How to use Sweeps in Fusion 360: CAD For Newbies](https://youtu.be/CR_CXkQAl5M) · 20:40
+- [The $500 Makerspace Part 1 - Budget 3D Printers](https://youtu.be/Kb_vepMcobk) · 11:03
+- [How good is desktop 3D Scanning? EinScan-SE and EinScan-SP Review](https://youtu.be/oGwcOrsWSjo) · 10:10
+- [How to use Revolve in Fusion 360 - CAD for Newbies](https://youtu.be/8K0BoylHgI8) · 15:10
+- [The $99.99 STARTT 3D Printer is the Cheapest Kit you can buy. But is it any good?](https://youtu.be/tcOcbYy0erA) · 8:54
+- [What is Sub-surface Laser Engraving or a 'Bubblegram'? Technology Explained](https://youtu.be/sOrby692Uag) · 6:28
+- [Maker's Muse at World Maker Faire 2017 NYC](https://youtu.be/2GviaIvT9Uk) · 1:41
+- [Should you 3D Print in ABS? Probably not.](https://youtu.be/C-HhEnn0fuw) · 9:33
+- [Here's why SLS is the future of 3D Printing - Maybe. Formlabs Fuse 1 vs Sinterit Lisa vs EOS](https://youtu.be/xLSIHSzigPk) · 14:43
+- [The Prusa i3 MK3 Interview and Discussion - Smartest 3D Printer of 2017?](https://youtu.be/yPoiT41WtsM) · 15:04
+- [#RIPMAKERSMUSE? Back from the US! Update](https://youtu.be/JFTPkGuUW4w) · 2:59
+- [Anything to Pot Plant! 3D Design and Printing Tutorial using Meshmixer](https://youtu.be/UQVmdCC4iJY) · 22:30
+- [Extruding in Fusion 360 - CAD For Newbies Tutorial](https://youtu.be/JmCC4TcIEmo) · 12:27
+- [Should you trust reviews on YouTube?](https://youtu.be/exOvcgoSRRo) · 10:26
+- [This is the oldest lock mechanism ever discovered.](https://youtu.be/GdPKQWK7jPk) · 6:03
+- [Magigoo vs Glue Stick: Hold down your 3D Prints! Test and Review](https://youtu.be/MW2_ZQlOIaE) · 8:42
+- [3D Print Durability in Robot Combat (the Chronicles of Vanguard)](https://youtu.be/-rbfjMozPYs) · 16:53
+- [Buy your kids a 3D Printer... why?](https://youtu.be/l3otljThaP8) · 10:00
+- [3 Ways to Protect your 3D Printing Files from Theft and Plagiarism](https://youtu.be/yJc-MPTpGAg) · 8:33
+- [Raise3D N2+ 3D Printer Review - It's HUGE.](https://youtu.be/FOqq6jhcRVY) · 11:13
+- [Robotronica 2017 Robowars Highlights](https://youtu.be/16OkYY4ki2I) · 2:35
+- [Robowars, Maker Faire and More! Maker's Muse August Vlog](https://youtu.be/X2XujbKU744) · 3:45
+- [MicroDelta Rework 3D Printer Kit Review](https://youtu.be/TI6B_vrEja4) · 8:22
+- [Your 3D Printing Questions Answered - Episode 4](https://youtu.be/WG3C5G36CNQ) · 15:17
+- [Should you buy a 3D Printer Kit? Watch this first.](https://youtu.be/tatYxfHUHvs) · 8:55
+- [Mistakes I made drawing the Geneva Mechanism!](https://youtu.be/N5y0EpiRXQE) · 4:09
+- [How to Draw a Geneva Mechanism in Fusion 360](https://youtu.be/1lyWywC_z4o) · 13:25
+- [The Geneva Mechanism](https://youtu.be/Le-PVXUCl0M) · 7:16
+- [Top 3 FREE 3D Printing Slicers 2017](https://youtu.be/F7JuMa35IjA) · 12:53
+- [My process for hollowing models for Resin 3D Printing with Meshmixer](https://youtu.be/Rhyf_JttQEY) · 10:13
+- [Why the Form 2 is worth $3499 - SLA 3D Printer Review](https://youtu.be/2S5aZkrKZsc) · 11:08
+- [Reuleaux Triangle Bearing - is it possible?](https://youtu.be/e1IZYyRoH6U) · 8:56
+- [Flexible 3D Printing Filaments Tested - Which Flex is Best?](https://youtu.be/7wMKp6q9ktE) · 14:09
+- [3D Print ridiculously fast with this terrible mod - 1mm nozzle on the Raise N2+](https://youtu.be/4Hwc-wbihUs) · 8:08
+- [Trying to Break the Form 2 with the Snowflake Lattice Torture Test](https://youtu.be/c6jS-TFyT0I) · 5:05
+- [Huge 3D Printed Rocket from FalloutNV! How I recreate in-game objects with Fusion 360](https://youtu.be/chWp3VRXw5U) · 8:34
+- [5 3D Printing Mistakes you WILL make - and how to avoid them! 3D Printing 101](https://youtu.be/aWg1nG2AbA8) · 8:29
+- [Newbie Friendly 3D Printing with PrusaControl - First Look](https://youtu.be/317E4aWdaA8) · 11:29
+- [50 3D Printing Tips and Tricks eBook](https://youtu.be/uE1pK0qtU18) · 4:01
+- [Raiscube R3-B 3D Printer Review - i3 Kit](https://youtu.be/DmEFvaUbPFA) · 11:12
+- [How to use Constraints! CAD for Newbies with Fusion 360](https://youtu.be/b27GKqMn_9U) · 16:22
+- [My Top Picks for Bay Area Maker Faire 2017](https://youtu.be/0gKG9gaIBJ4) · 4:02
+- [LulzBot Open Source 3D Printer - The TAZ 6!](https://youtu.be/cN4qJqrh6HI) · 2:23
+- [Checking out the Emblaser 2 Desktop Laser Cutter and Engraver! Austech 2017](https://youtu.be/KNuYtlzJNSg) · 2:56
+- [Correctly Dimension your Sketches! CAD for Newbies with Fusion 360](https://youtu.be/V8hLVILq3e4) · 16:59
+- [Maker's Muse Tolerance Test - Your Results!](https://youtu.be/kh7y_CARmmY) · 15:22
+- [JGAurora A3 3D Printer Review - One strange i3 kit!](https://youtu.be/Yo06hg1-cSg) · 10:33
+- [Chocolate Scented 3D Printing Filament. Yes Really](https://youtu.be/M4b9a68jnHU) · 4:09
+- [How Accurate is your 3D Printer? Take the Tolerance Test!](https://youtu.be/TYuLVN3YHw8) · 7:49
+- [Improve your chances of 3D Printing Success! 3D Printing Masterclass](https://youtu.be/qD0sVyc9Guw) · 20:08
+- [3D Printed Solids of Constant Width](https://youtu.be/2eUWT9cI23o) · 5:04
+- [ALDI to sell 3D Printers... again!](https://youtu.be/77rGwN9PQ9I) · 7:00
+- [FLUX Delta+ 3D Printer Review - Part 1](https://youtu.be/6QhYpQ7TOjY) · 8:59
+- [Multi Color 3D Prints using Fusion 360 - Patch Workspace Tutorial](https://youtu.be/Nivuwg1SMDo) · 12:06
+- [How James Watt circumvented the Crank - Mechanisms of the Industrial Revolution](https://youtu.be/4bXjAyfDfm0) · 7:09
+- [Combat Fidget Spinner - Detailed Design Overview in Fusion 360](https://youtu.be/Ao_hMbUFbDk) · 24:39
+- [60K Subscriber winners, Bay Area Maker Faire and more on Maker's Muse!](https://youtu.be/4aAGYxh92mU) · 6:07
+- [Combat Robot inspired Fidget Spinner - 3D Printed](https://youtu.be/ow4NVBUlFyg) · 3:26
+- [3D Print Stronger Parts! 3D Printing 101](https://youtu.be/1NzDr1YAb8Q) · 5:42
+- [3D Print with Insane Detail with the Moai SLA Kit - Pre-production Review](https://youtu.be/vYWJ8d-I4Lo) · 11:59
+- [3D Print a Dragon Egg for Easter! CAD for Newbies using Fusion 360](https://youtu.be/2PR-vSNrazM) · 14:14
+- [3D Printing impossible geometries with Structure Synth](https://youtu.be/1VHV--A9xCc) · 13:00
+- [Fusion 360 for Beginners - Design and 3D Print a Maker Coin! CAD For Newbies](https://youtu.be/tGtNLpYSXOU) · 25:35
+- [Cheap 3D Printer Kit - Tronxy X1 Review](https://youtu.be/YQirk6AA0HE) · 10:36
+- [Prototypum Pad - Magnetic Build Surface Review](https://youtu.be/ojmnBiDQO-8) · 5:27
+- [Watertight 3D Prints and Calculating Volume in Fusion 360 - Refil Bottle Tweaks](https://youtu.be/v5l3sZEv7tA) · 11:44
+- [Maker's Muse 65K Subscriber Giveaway - Win a 3D Printer, Simplify3D and more!](https://youtu.be/QWyreZ6yHtM) · 6:56
+- [Bottle made from Recycled Bottles - Designed and 3D Printed using Fusion 360](https://youtu.be/0Z9BiarlKkM) · 18:23
+- [Recycled Phone Case made from 3D Printed PET Bottles - Refil Filament](https://youtu.be/JWKiUNq8fSw) · 10:17
+- [Exporting STL files in Fusion 360 - Single, multiple bodies and dual extrusion!](https://youtu.be/JP5UDeBH4y4) · 13:31
+- [3D Printed Off Road Robot with Polymaker PC-Max](https://youtu.be/fGE6FPOP3vE) · 4:13
+- [3D Printing with Flexible Filaments (on stock hardware!) -  3DP101](https://youtu.be/fTJz6vMvtJ8) · 8:41
+- [3D Printing intersecting shells - let's try it! 3D Printing 101](https://youtu.be/HhWnIzee3dU) · 8:15
+- [Worlds smallest 3D printed lattice?](https://youtu.be/NySLXSb27K0) · 5:41
+- [Cheap 3D Printers THAT DON'T SUCK $350 and under](https://youtu.be/VZn-5leg_q0) · 12:21
+- [Advanced Support Generation Tips for Simplify3D - 3D Printing Masterclass](https://youtu.be/piwKAOOaPKc) · 7:02
+- [How to design 3D Printable Hinges - Make moving parts!](https://youtu.be/7JhjhgjchfM) · 7:51
+- [Crowdfunded Hardware - We need a new approach (urgently)](https://youtu.be/8vCWZ1PU2IA) · 17:27
+- [Control the 101Hero with your Computer! 3D Printing over USB Tutorial](https://youtu.be/UKdnONOKskQ) · 12:02
+- [Why do Intersecting Shells Suck for 3D Printing? 3D Printing 101](https://youtu.be/wHKXXLI0vgQ) · 11:05
+- [Print Faster using Multiple Processes in Simplify3D - 3D Printing 101](https://youtu.be/OcddlK36OVs) · 12:04
+- [Should you buy .stl files for 3D Printing? Gambody T-60 Fallout Power Armour 3D Print Review](https://youtu.be/kqX_zzektUE) · 15:31
+- [Zmorph 2.0 SX Personal Fabricator - 3D Printing Review](https://youtu.be/az1lhk0b2pw) · 11:28
+- [101Hero 3D Printer Review](https://youtu.be/mAsCCetO9ss) · 12:48
+- [Blocks Zero 3D Printer - Mini Review](https://youtu.be/nNqqO2Jmav8) · 8:48
+- [How I made this! Low Polygon Tutorial. EASY](https://youtu.be/8IwJDfT-H6o) · 6:50
+- [How to Orient 3D Prints - 3D Printing 101](https://youtu.be/JGhgaypou6E) · 5:48
+- [Hacking Vase Mode - 3D Printing Experiments](https://youtu.be/HZSFoFYpBaA) · 12:05
+- [3D Printing - there has never been a better time! 😃](https://youtu.be/VKQmkw00JYc) · 12:24
+- [1000 Degree Knife vs Plastic = Poison. Don't do it.](https://youtu.be/mKqe54zPdOA) · 10:44
+- [23 3D Printers under one roof! Frontier3D Christmas Meetup](https://youtu.be/OsK1U4LDa98) · 6:42
+- [Your 3D Printing Questions Answered! Maker's Muse Q&A Christmas 2016](https://youtu.be/bhJ3xm89ssc) · 17:41
+- [My Top 3 Useful 3D Prints](https://youtu.be/UJNm2sNcONo) · 4:43
+- [How to use the Face Transform Tool in Meshmixer - Quickly alter .stl files!](https://youtu.be/aXBd37Hcl9E) · 5:03
+- [How to use Factory files in Simplify3D - 3D Printing 101](https://youtu.be/vcEQ8h7EQZ4) · 6:43
+- [Do 3D Prints Catch Fire? ABS / PLA / PETG Burn Test - Episode 1](https://youtu.be/a7l0Aaysy_8) · 13:52
+- [Original Prusa i3 Mk2 3D Printer Review](https://youtu.be/bDGhYsJyo-4) · 9:47
+- [Do 3D Prints melt in your car in summer?](https://youtu.be/TTswoDnxYHs) · 3:56
+- [How to do a nozzle wipe before every print - Gcode Scripts part 2](https://youtu.be/6csbJ5965Bk) · 7:17
+- [Where has Maker's Muse been? :0](https://youtu.be/U5lw4D4Rza8) · 1:17
+- [How to use Start and End Gcode Scripts - 3D Printing 101](https://youtu.be/_cyj3KVynag) · 5:53
+- [How to unjam your extruder the Maker's Muse way](https://youtu.be/2SU6FbW_P2U) · 4:02
+- [QIDI TECH X-one Review](https://youtu.be/B-rIc3XIYUg) · 8:14
+- [Voltivo ExcelFil EVO 3D Printing Filament Review](https://youtu.be/QJaAiIw3ZR0) · 7:28
+- [Lattice Cube Torture Test - Your Results!](https://youtu.be/2Hzij1PzZZU) · 7:38
+- [Polyalchemy Elixir Blend PLA Review](https://youtu.be/a7J7I7TSlCY) · 6:43
+- [How to get the Perfect First Layer - 3DP101](https://youtu.be/Fo42S22BTwg) · 7:03
+- [Will it Print? #3DBenchy + 3D Printed Lattice = Insanity](https://youtu.be/ep1iQmTiegk) · 4:16
+- [Wanhao Duplicator 6 Review](https://youtu.be/6rjSEzgEvIM) · 11:15
+- [How to convert .3MF into .STL for 3D Printing (work around)](https://youtu.be/WdVr-qw15Rc) · 5:04
+- [The most challenging 3D Print I've ever devised - Cube Lattice Torture Test](https://youtu.be/BWRjCogOLzc) · 3:55
+- [Top 5 3D Printing Myths and Misconceptions](https://youtu.be/uSiLRs4WnGs) · 6:04
+- [UP mini 2 3D Printer Review](https://youtu.be/FMepoflHX04) · 14:31
+- [Stop the stringing with Retraction! 3D Printing 101](https://youtu.be/XZTBSJAswbs) · 5:14
+- [3D Printed External Monitor Sunshade using Fusion 360 - 3D101](https://youtu.be/J1WTqZ3a6c0) · 21:30
+- [Friday Make League starts this Friday at MCIC!](https://youtu.be/e5SeCLDqQIY) · 1:23
+- [Add smoothness to your meshes using remeshing! 3D 101](https://youtu.be/LeuX963jpn8) · 6:45
+- [Did the consumer 3D Printing Market even exist?](https://youtu.be/WxH3mNQxqvg) · 10:45
+- [Should you back it? Bunker smart spool holder for 3D Printing](https://youtu.be/jFYtt8neoN8) · 12:22
+- [Cubicon Style - 3D Printer Review](https://youtu.be/8_zHnivKdGg) · 11:30
+- [Use G-code Preview to prevent 3D Printing failures! 3D Printing 101](https://youtu.be/weyQViiTMVE) · 14:02
+- [The most dangerous 3D Printing Tool - Scraper Blade Safety - 3DP101](https://youtu.be/4AReQp31fq4) · 6:15
+- [3D Printing Kickstarter Projects - Sept 2016 Summary](https://youtu.be/2wRaKEASZ7I) · 10:32
+- [A Detailed look at Processes and Profiles in Simplify3D](https://youtu.be/oR-cToT8v-c) · 15:58
+- [Cetus 3D Printer - Pre-production Review](https://youtu.be/mnTiSZJdN34) · 15:09
+- [The coolest 3D Print EVER - Metal 3D Printed Maker Coin by Shining 3D](https://youtu.be/meMLO4VoOh0) · 4:29
+- [Should you back it? M3D Pro Kickstarter Review](https://youtu.be/mX9ADIj0yyU) · 25:31
+- [Winners of the 25K Maker's Muse Giveaway! (plus no more #SSSVEDA)](https://youtu.be/7oOoBlQlUyI) · 4:20
+- [Huge Resin 3D Printer - Shining 3D's iSLA-650 Pro Demo](https://youtu.be/jZuyZkphHGM) · 5:58
+- [Meshmixing a Crazy SLM Makercoin - Vlog - #SSSVEDA Day 18](https://youtu.be/HSmINI16Jbk) · 9:51
+- [Wanhao Duplicator i3 Plus - Review](https://youtu.be/qoEApsA7pAk) · 14:20
+- [How to use Support in your 3D Prints! Part 1 - 3D Printing 101](https://youtu.be/ET1EX8mImRQ) · 12:43
+- [Robowars Returns and 1 Day Left to Win a 3D Printer! #SSSVEDA Day 15](https://youtu.be/J8zpD2uSpVM) · 2:06
+- [Sydney Mini Maker Faire 2016 - Vlog - #SSSVEDA Day 14](https://youtu.be/cxgYSMF_GW0) · 4:40
+- [Einstart S 3D Printer Demo - Shining 3D - #SSSVEDA Day 12](https://youtu.be/RDYffZW_R3c) · 5:39
+- [The Bunker - Smart Spool Holder - Interview #SSSVEDA Day 11](https://youtu.be/fqPp0ysziUI) · 19:30
+- [Unboxing an UP mini 2 - First Look #SSSVEDA Day 10](https://youtu.be/EHcMo5b3YV8) · 6:04
+- [EinScan Pro 3D Scanning Review at Shining 3D HQ](https://youtu.be/jQlvxWncVAk) · 5:32
+- [Shining 3D Global Partner Summit 2016 - Part 1 - #SSSVEDA Day 8](https://youtu.be/odHtX-gz6Zg) · 5:14
+- [Shining 3D HQ Sneak Peek! #SSSVEDA Day 7](https://youtu.be/_31cF7FA2PI) · 3:24
+- [How to do 3D Lattice Infill in Meshmixer](https://youtu.be/ffmg1E3m1Ak) · 8:16
+- [Turnigy 2K 'Black' Edition HD Cam - Review - #SSSVEDA Day 4](https://youtu.be/cmVZ_Fc9LII) · 4:56
+- [What does Chinese Red Bull Taste Like? #SSSVEDA Day 3](https://youtu.be/FNAQR4vn3vU) · 3:38
+- [PrintBite 3D Print Surface - First Look - #SSSVEDA Day 2](https://youtu.be/KGY1mUw4IVU) · 5:04
+- [Vlog every day in August - Let's Do This!](https://youtu.be/5vH2UmK7srU) · 2:54
+- [Visiting Shenzhen's Electronics Market - Tinkerer Heaven](https://youtu.be/MwM1B_4Ai0o) · 5:11
+- [3D Printers, China and Maker Faire!](https://youtu.be/lPIRth9eYRQ) · 5:37
+- [Giant Maker Coin using 3D Lattice Infill - What!?](https://youtu.be/eHUoe5fj6g4) · 4:04
+- [Multiple Infills in the same 3D Print using Simplify3D](https://youtu.be/UTs7Y5VGNm8) · 8:00
+- [Malyan M150 3D Printer Review - A worthy clone?](https://youtu.be/_LiHVX2TcyQ) · 13:39
+- [How I got here + Win a 3D Printer! 25K Subscriber Special](https://youtu.be/0yuh9OOHfLE) · 22:36
+- [Budget VR - Blitzwolf VR Headset with Bluetooth Controller - Review](https://youtu.be/gktP55XlgdU) · 8:54
+- [More Exotic Filaments to test! Makerbox July](https://youtu.be/RrQAJJsFlHw) · 15:05
+- [What is Infill? 3D Printing 101](https://youtu.be/UuzcXsqiVX0) · 5:55
+- [Flip Normals in Meshmixer to create Pins, Voids and...?](https://youtu.be/eLgD88KFKJI) · 12:42
+- [Important Update for all UP! 3D Printer Users!](https://youtu.be/YvEFeeVisAM) · 7:04
+- [Fix ALL the 3D Printers! July Vlog](https://youtu.be/laWscpkqGJw) · 8:28
+- [How to make Engineering Assemblies 3D Printable using Meshmixer](https://youtu.be/aPUT_q8tcsM) · 9:39
+- [Blitzwolf LT4 Magnetic LED Light - Review](https://youtu.be/q7AtPUbfPJg) · 5:10
+- [Turnigy Tripod Mount - Practical 3D Printing](https://youtu.be/_OVF4E_DT1w) · 2:17
+- [Beethefirst Plus 3D Printer Review](https://youtu.be/8fAZkwRgtHQ) · 10:34
+- [How to CAD your own Maker Coins in Onshape](https://youtu.be/wSBLOhIFz6s) · 16:12
+- [What is Layer Height and Nozzle Diameter? - 3D Printing 101](https://youtu.be/eAEHHzUPChY) · 5:48
+- [Exotic Filament samples every month! Makerbox June](https://youtu.be/EUQzK1Wel6E) · 12:09
+- [Best Budget Filament? Hobbyking PLA Review](https://youtu.be/9GSF7dJnWD8) · 8:08
+- [Maker's Muse Sunday Stream 12_6_16](https://youtu.be/6yc2rwt6elY) · 59:55
+- [Fixing impossible STL's with Meshmixer 3.1.118 BETA](https://youtu.be/8ECNP3WN_-Q) · 19:32
+- [$60K of 3D Printers Stolen, questions and updates - Vlog June 2016](https://youtu.be/gIr6wVXdSIU) · 5:35
+- [CEL Robox 3D Printer Review - 2016](https://youtu.be/TluyP-PK_3o) · 16:32
+- [No stream tomorrow due to Robot Overlords](https://youtu.be/tbJpfg-ND_U) · 28
+- [$89 LED Projector - The BlitzWolf BW-MP1](https://youtu.be/al8GsnHYPC8) · 5:46
+- [Robowars Sydney 2016 - Watch Combat Robots Live this Sunday](https://youtu.be/9Fxs5i9JV4I) · 2:03
+- [What 3D Printer should you Buy?](https://youtu.be/tFB0sSKUN1w) · 3:18
+- [Easily 3D Print Flexible Filaments with the Flexion Extruder - Review](https://youtu.be/pysK-l3PTWY) · 9:44
+- [3D Printing Filament from Waste Plastics - Reflow](https://youtu.be/lbNk84RMM_s) · 11:35
+- [$49 3D Printer - The 101Hero on Kickstarter](https://youtu.be/7pWjB0LaQ6w) · 13:47
+- [A 3D Printer for Kids? The MiniToy 3D Printer on Kickstarter](https://youtu.be/zXxZJWUfzKE) · 12:37
+- [Should you back it? The $299 Anvil 3D printer](https://youtu.be/JLg2X0f3bQY) · 16:48
+- [Was Live - Testing filaments with Q&A](https://youtu.be/GoTOtvL4tEE) · 1:20:20
+- [3D Printing at National Manufacturing Week 2016 - Sydney](https://youtu.be/OKEW0UJaPoQ) · 10:55
+- [Winner of the Modifi3D Tool, News and Updates! #VLOG](https://youtu.be/Y7nudjD4D-Q) · 9:01
+- [Should you back the Polymaker Polysmooth and Polysher?](https://youtu.be/HIGYFKp07DY) · 11:03
+- [Thoughts on the Peachy Printer and future of Kickstarter](https://youtu.be/y_5Dmnagr4M) · 6:37
+- [How to slice and cut stl files for 3D Printing - 3DP 101](https://youtu.be/afLolx2OEKE) · 4:01
+- [Review of the Pre-production Trinus 3D Printer / Laser Engraver!](https://youtu.be/uTEqnEtqJHw) · 19:40
+- [Stitching Meshes together in... Tinkercad! 3D Printing 101](https://youtu.be/D2WJZqWH3r8) · 7:31
+- [Stitching meshes together using Meshmixer - 3D Printing 101](https://youtu.be/rAqWkN85ZLo) · 9:52
+- [Trinus 3D Printer - Unboxing and First Look! Ep 1](https://youtu.be/5_5Zmk9ir6s) · 9:33
+- [3DPrintnPack VR Headset Kit Review](https://youtu.be/TSfiLaM6EQ0) · 7:37
+- [3D Printing Q&A With Maker's Muse 17/4/16](https://youtu.be/7KVkPs2U4pA) · 48:13
+- [CraftBot Plus 3D Printer Review](https://youtu.be/iYubFr8bt9U) · 14:38
+- [Unboxings, upcoming reviews and more - Oh My!](https://youtu.be/hTNJ3PSnH3c) · 11:17
+- [3D Printing the Robot ESC Mount](https://youtu.be/yr-VQMu2VNo) · 7:21
+- [Designing Combat Robot Parts in Onshape](https://youtu.be/JHdg-UimlAs) · 27:48
+- [Is this the best print surface? Zebra Plate Review](https://youtu.be/ywsa5EhfDEY) · 10:48
+- [How to Set your Nozzle Height and Level your Bed - 3D Printing 101](https://youtu.be/_BuuGswqWWE) · 10:26
+- [Aurarum PLA and ABS Filament Review](https://youtu.be/lzlaB7wO3u0) · 7:49
+- [Un-jamming Mk10 Extruders the Maker's Muse Way](https://youtu.be/T6oalZLa0GY) · 5:06
+- [Should you Back it? Trinus 3D Printer / Laser Engraver](https://youtu.be/WdiSDIwPuM8) · 10:17
+- [A closer look at the OLO Smartphone 3D Printer Kickstarter Campaign](https://youtu.be/k9WhQ7cC2fg) · 14:56
+- [Should you Back the OLO Smartphone 3D Printer?](https://youtu.be/8x5cIx9z5-I) · 6:27
+- [3D Printing a Low Poly Easter Bunny Light](https://youtu.be/kCdGeAzZU30) · 8:18
+- [Maker's Muse Workshop Tour and Streaming SOON!](https://youtu.be/0Qf4rcybvS8) · 3:51
+- [LittleBits Space Kit Review](https://youtu.be/wMlg5P_L5zw) · 6:55
+- [Visiting Frontier 3D in Perth!](https://youtu.be/dhOmJNVqd_Q) · 4:32
+- [Easter Egg Container for Treasure Hunts! 3D Printing File](https://youtu.be/Xy20tZjRBuQ) · 4:45
+- [CraftBot PLUS Unboxing and First Print!](https://youtu.be/anpRDisId1M) · 15:23
+- [Maker's Muse now has a Patreon!](https://youtu.be/Nw5--YT-t1k) · 1:39
+- [Filamentive WOOD PLA Review](https://youtu.be/ndugQ-egIe8) · 7:33
+- [I Answer your 3D Printing Questions! Special Q&A for March - 2016](https://youtu.be/BkhDm6cjF-I) · 11:36
+- [Fixing the Bender Bust for Joel - The 3D Printing Nerd!](https://youtu.be/piGbCBdn03U) · 11:31
+- [Reviewing the Aldi 3D Printer! Cocoon Create](https://youtu.be/Bd5EvrnQC5Q) · 11:19
+- [CNDirect Unboxing](https://youtu.be/4aAwyUrCwhc) · 10:17
+- [Filamentive RPLA Review - Recycled 3D Printing Filament!](https://youtu.be/eud12gTD6NE) · 4:59
+- [UP! Box 3D Printer Review - Big ABS Prints!](https://youtu.be/BoReI7S5d4k) · 11:04
+- [Iphone Holder for Unboxings - Quick 3D Printing Projects](https://youtu.be/C9Vj9_5BPCc) · 2:30
+- [Maker's Muse Q&A for Feb 2016](https://youtu.be/MPBSYtpYoXE) · 9:05
+- [UP! Box 3D Printer Unboxing](https://youtu.be/BtcapQtephU) · 6:06
+- [Buying PLA from ALDI??? //VLOG](https://youtu.be/jU11F8IDIkc) · 2:28
+- [Jaycar PLA Filament Review on the Fabrikator Mini](https://youtu.be/EyBE9x9OHXg) · 4:37
+- [Did you hear ALDI is selling a 3D Printer?](https://youtu.be/w_G7hEdORfc) · 5:01
+- [Practical 3D Printing using Onshape and the Fabrikator Mini](https://youtu.be/X21fkHiF1cY) · 16:42
+- [Fabrikator Mini V1.5 3D Printer Review](https://youtu.be/WbdlDR-tEfE) · 10:50
+- [Fabrikator Mini Unboxing + Big Thanks!](https://youtu.be/LwJc7kRqirM) · 7:53
+- [Playing around in Meshmixer 3.0 - Very Impressed!](https://youtu.be/xRg_GO6mjQ4) · 14:39
+- [Trying out 3DFuel's Algae PLA - Craziest filament yet?](https://youtu.be/zFbkKYtIKPY) · 4:45
+- [Maker's Muse Moving Vlog 1 - (GONE PROCRASTINATING)](https://youtu.be/hXjuZocN2FE) · 6:45
+- [Australia Day 3D Printing Shout outs!](https://youtu.be/fOIy8iudCaQ) · 4:17
+- [Cubicon Single - 3D Printer Review](https://youtu.be/-RwGmAHfOaU) · 10:04
+- [3D Printing News for January - 2016](https://youtu.be/Z6SDY5iOcEI) · 5:04
+- [3DFuel Algae PLA in 42 Degree Heat! Will it melt?](https://youtu.be/RRz3bz9lNlc) · 1:23
+- [3D Printing Codsworth from Fallout 4](https://youtu.be/fweOlqmrosE) · 2:05
+- [10 Places to get FREE 3D Printing Files](https://youtu.be/q3wo_VBfMPA) · 5:49
+- [3D Printed Mini-Nuke Pot for your Post-Apocalyptic Plants (LAST VIDEO OF 2015)](https://youtu.be/SkJmG4IhZSA) · 6:22
+- [Bang Good 3D Printing Pen V3! Is it any good? - 2015](https://youtu.be/R7qkC1GUrRY) · 4:17
+- [Designing a 3D Printer Torture Test in Onshape - 2015](https://youtu.be/BFxT9CvbHu8) · 3:39
+- [3D Printed Deathclaw from Fallout 4 - Part 2 - Finishing with XTC-3D - 2015](https://youtu.be/9Y41AeTUVms) · 8:41
+- [Let's Print! Fallout 4 - Deathclaw - Part 1 of 2](https://youtu.be/2KR2kQcHCho) · 14:35
+- [Tinkerer's Christmas Wishlist 2015 - What to buy them!](https://youtu.be/vP_vS5pnZVQ) · 7:09
+- [Let's Design Something in Onshape! Redbull Drink Holder - 2015](https://youtu.be/KHmjRvU_nP0) · 16:03
+- [Never Run Out of Filament Again - Low Filament Sensor Review - 2015](https://youtu.be/1uMJd8C_ZHI) · 4:17
+- [5 Reasons you need a Hot Air Gun in your 3D Printing Toolkit - 2015](https://youtu.be/SI2AqrxIfkI) · 4:50
+- [3D Printing from Fallout! The Auto Axe - Part 1 of 2 - 2015](https://youtu.be/wn825Fbuizs) · 9:22
+- [UP-Grade your UP Mini with the UP Mini Platform Heater v2 - 2015](https://youtu.be/q9HyELw3NwE) · 5:26
+- [How Cheap could you Build a 3D Printer? - 2015](https://youtu.be/TAmrlgt-UiE) · 9:12
+- [Maker's Muse in Canberra - The Creative Element - 2015](https://youtu.be/ZRGYRpbVsJA) · 5:42
+- [3D Printing Thin Walls - 2015](https://youtu.be/uUcK2QiX2NE) · 7:58
+- [#3DPrintingOnYoutube - Q&A - 2015](https://youtu.be/JA16O8diANI) · 3:47
+- [Wanhao Duplicator i3 3D Printer Review - 2015](https://youtu.be/wzhttJ1h5OY) · 7:28
+- [Turn your head into a Zombie Candy Bowl! Maker's Muse Halloween Special - 2015](https://youtu.be/oWdKZhQU6cY) · 3:26
+- [What Maker's Muse is all About! - 2015](https://youtu.be/DdS16CN2E1I) · 57
+- [3D Print in ANY COLOUR with this Super Easy Hack](https://youtu.be/nwqjz5nxOw0) · 3:10
+- [Rigid.Ink PLA Filament Review - 2015](https://youtu.be/CS_T1Eg-E5I) · 4:00
+- [Is this the best 3D Scanner of 2015? Einscan S Review - 2015](https://youtu.be/9GNG_yF_u3c) · 9:03
+- [What they don't tell you about SLS 3D Prints - 2015](https://youtu.be/bEU8XMEHsvA) · 1:15
+- [Wanhao Duplicator I3 RECALL - FIRE RISK - 2015](https://youtu.be/M-2b_51nl3o) · 1:13
+- [Metallic 3D Printing Filament Review - Is it actually Metal? - 2015](https://youtu.be/JK4uRuUPHX0) · 3:17
+- [Playing around with Flashprint V 3.4.1 Latest Version MUST GET - 2015](https://youtu.be/t9puwccXcVE) · 9:55
+- [3D Printing 101 - Jargon Busting! - 2015](https://youtu.be/a2NEk5f6icg) · 6:48
+- [Matter and Form 3D Scanner Review - 2015](https://youtu.be/mt_bJLi8BWo) · 4:56
+- [The Best Way to Orient your 3D Prints - 3D Printing 101 - 2015](https://youtu.be/OqRbSkX5IJk) · 4:16
+- [UP! 3D Printing Software Overview - 2015](https://youtu.be/kc-4vz4JD9I) · 20:21
+- [Best FREE CAD Programs for 3D Printing - 2015](https://youtu.be/LY9uwY7yhvw) · 2:42
+- [What should you 3D Print first? 3D Printing 101 - 2015](https://youtu.be/BrvMqrgGXuE) · 2:28
+- [Verbatim PLA - The Filament with a Warranty? - 2015](https://youtu.be/x1R6pbROZoY) · 6:12
+- [ESun Filament Revisit - Pretty Damn Good! - 2015](https://youtu.be/iqybf_mjMe4) · 3:00
+- [Design and Print Robots with Tinkerplay - 2015](https://youtu.be/t4Y131nkz58) · 2:00
+- [Top 10 3D Printers EOFY! - 2015](https://youtu.be/w2Lcdy06nJ0) · 7:48
+- [Make Money with 3D Printing! - 2015](https://youtu.be/eo2JvNyggOA) · 7:04
+- [CHEAP FILAMENT ESUN Black ABS Review - 2015](https://youtu.be/SgfWjArDzgo) · 8:02
+- [Verbatim 3D Printing Filament! Review using the UP Mini 3D Printer - 2015](https://youtu.be/t6GXGS-h9TM) · 7:15
+- [The Sounds of 3D Printing Failure](https://youtu.be/d2NTHnd5FZQ) · 2:14
+- [CEL Robox Review Update - Must Watch! - 2015](https://youtu.be/lSA7ZhWjvz8) · 2:39
+- [Why do 3D Printers still kinda suck? - 2015](https://youtu.be/JQ4hQUe_Tjk) · 5:49
+- [The Upside-down 3D Printer Experiment - 2015](https://youtu.be/bTH1oYxZad4) · 4:11
+- [Sexiest 3D Printer Ever??? The CEL Robox - 2015](https://youtu.be/51VsyV4i7OM) · 15:07
+- [3D Print with Carbon Fiber and TPU! - 2015](https://youtu.be/SwgYERx8PjU) · 6:07
+- [3D Print your own Custom My Little Pony Figurines! - 2015](https://youtu.be/sg_b177jHZw) · 20:04
+- [CAD PC Dumpster Challenge! Part 2 - The Build - 2015](https://youtu.be/9aZ4rJoBbj0) · 4:25
+- [Crowdfunded 3D Printers - Are they worth the risk? - 2015](https://youtu.be/jWue3HuFl30) · 9:34
+- [CAD PC Dumpster Challenge! Part 1 - The Components - 2015](https://youtu.be/-CCQER-ewiQ) · 6:10
+- [New 3D Printing technology prints 25-100X faster! Carbon3D CLIP - 2015](https://youtu.be/XuxF6-pVz3o) · 3:35
+- [Hack your UP! 3D Printer and set it FREE - 2015](https://youtu.be/GqMG6N5fWEk) · 5:50
+- [3D Printing 101: PLA or ABS? - 2015](https://youtu.be/xWOP0eACjkQ) · 11:15
+- [Quickly arrange your 3D Prints with Meshmixer - 2015](https://youtu.be/NMjsyODXq5c) · 3:45
+- [Use Face Groups to enhance features in Meshmixer - 2015](https://youtu.be/elbwy1xFMQ8) · 3:53
+- [Flashforge Dreamer 3D Printer Review - 2015](https://youtu.be/e8tN-c-_654) · 7:54
+- [Repair holes in COLOURED 3D mesh files with Meshmixer! Tutorial - 2015](https://youtu.be/kfmY4Wk8bhA) · 5:01
+- [UP! Mini 3D Printer Review - 2015](https://youtu.be/U9FMVjAEdzo) · 7:00
+- [3D Printing in Australia! What's going on Down Under - 2015](https://youtu.be/jitqO2qBs5I) · 5:17
+- [Make Honeycomb 3D Prints with Meshmixer and Make Pattern - 2015](https://youtu.be/KDKlAf8pC4c) · 7:10
+- [Add Thickness to Delicate 3D Prints! - 2015](https://youtu.be/sge8029CucM) · 4:25
+- [Pose and 3D Print Video Game Characters! Let's Print! Chivmas Part 2 - 2015](https://youtu.be/JTGOiiK4qSA) · 14:05
+- [Workshop Hoarding! - 2014](https://youtu.be/cTLfqN_FH2A) · 2:54
+- [Let's Print! Chivmas Part 1 - 3D Printing Chivalry Medieval Warfare - 2014](https://youtu.be/n1s1Oc6K3WA) · 6:28
+- [What do you buy a Tinkerer for Chrissy? 3D Printing Wishlist! - 2014](https://youtu.be/XK17cZMLoEY) · 5:56
+- [Save Money on your 3D Printing! - 2014](https://youtu.be/7CgaMySv7TE) · 4:56
+- [How Long does 3D Printing Take? - 2014](https://youtu.be/yOoj2DSX22A) · 10:00
+- [3D Printing Processes](https://youtu.be/A2YnQ-Gt8xw) · 7:40
+- [Mesh Viewing and Boolean Tips for Meshmixer](https://youtu.be/L7AF0hNTl8A) · 3:42
+- [Crazy Bright On Camera Light for $5! Cheap Tech Tuesdays](https://youtu.be/kLdgb5n7Tvo) · 4:52
+- [Is 3D Printing Slowly Killing Us?](https://youtu.be/5is5MHligWE) · 2:56
+- [Cheapskate Sundays: Save Your Slots!](https://youtu.be/cK7hJXEa1XM) · 1:29
+- [Lets Print! Skyrim](https://youtu.be/62wH0J-HRGg) · 9:06
+- [3D Print like a boss using Meshmixer](https://youtu.be/l4RCLuUwETU) · 13:40
+- [Let's Print! Chivalry: Medieval Warfare](https://youtu.be/v6KG6T0EmEM) · 12:46
+- [3D Printing Pen?! Review and Teardown](https://youtu.be/15e0WCrE-Qc) · 13:55
+- [Setting up a compact Workshop on a Budget](https://youtu.be/WV2DkkqPvkU) · 12:16
+- [Makers Muse Quick Tips - Restore Colour to 3D Printed Parts](https://youtu.be/EJCxVdO8DUc) · 2:59
+- [Make your 3D Printed parts look professional with Acetone and a Rice cooker!](https://youtu.be/5sblh0bBHoQ) · 10:31
+- [Top 10 Tools for 3D Printing Success](https://youtu.be/8_UVfJLxJKI) · 5:27

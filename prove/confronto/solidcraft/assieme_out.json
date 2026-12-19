@@ -1,0 +1,61 @@
+[
+  {
+    "bodies": [
+      "Base",
+      "Coperchio"
+    ],
+    "changed_bodies": [
+      "Coperchio"
+    ],
+    "created_bodies": [],
+    "feature": 27,
+    "ms": 0.275617,
+    "name": "MontaCoperchio",
+    "removed_bodies": [],
+    "warning": null
+  },
+  {
+    "boolean_ms": 114.744,
+    "budget_exceeded": false,
+    "budget_s": 240.0,
+    "checked": 2,
+    "count": 0,
+    "interferences": [],
+    "ms": 129.255,
+    "pairs_below_threshold": 0,
+    "pairs_candidate": 1,
+    "pairs_cleared": 0,
+    "pairs_excluded": 0,
+    "pairs_intersected": 1,
+    "pairs_not_checked": 0,
+    "skipped_pairs": 0,
+    "slowest": [
+      {
+        "a": "Base",
+        "b": "Coperchio",
+        "boolean_ms": 114.744,
+        "ms": 114.767,
+        "tessellate_ms": 0.0
+      }
+    ],
+    "tessellate_ms": 0.0,
+    "threads": 1,
+    "truncated": false,
+    "unchecked": []
+  },
+  {
+    "bodies": 2,
+    "elapsed_ms": 626.711121,
+    "ms": 626.711121,
+    "near": [],
+    "nearest": {},
+    "overlaps": [],
+    "pairs_checked": 1,
+    "pairs_pruned": 0,
+    "pairs_reused": 0,
+    "pairs_tested": 1,
+    "truncated": false,
+    "unchecked": [],
+    "unchecked_count": 0
+  }
+]

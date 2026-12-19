@@ -6,7 +6,7 @@
 - **Fonti:** [Slant 3D, "10x The Strength of Your 3D Prints"](../fonti/youtube/9-7Ky6kjXkk.md): versione finale da [7:19](https://youtu.be/9-7Ky6kjXkk?t=439) a [8:49](https://youtu.be/9-7Ky6kjXkk?t=529).
 - **Regole richiamate:** [orientamento e carichi](../regole/orientamento-e-carichi.md).
 
-Fonte di ogni affermazione: **[P]** parlato, **[V]** visto, **[D]** dedotto, **[E]** esperienza nostra.
+Fonte di ogni affermazione: **[P]** parlato, **[V]** visto, **[D]** dedotto, **[E]** esperienza nostra. Accanto a [P] e [V] c'è il minuto del video, cliccabile.
 
 ## Il pezzo finale
 
@@ -24,14 +24,14 @@ Si stampa con **la faccia di appoggio al muro sul piatto** **[P]**. Secondo il v
 
 | Feature | Perché | Fonte |
 |---|---|---|
-| Faccia di appoggio al muro sul piatto | Il foro viene verticale in stampa e lo circondano perimetri circolari, che non si spaccano sotto la vite | [P] |
-| Corpo pieno a cuneo tra muro e braccio | Con questo orientamento il braccio sporge attraverso gli strati: un braccio sottile si staccherebbe, una sezione larga e piena resiste | [P] |
-| Sezione "grassa e tozza" | Come in una trave a I: i perimetri esterni fanno da ali, l'infill da anima. Più lontane dal centro sono le pareti, maggiore è il momento d'inerzia | [P] |
-| Smussi laterali fino a una cresta | Il carico cade sempre nello stesso punto e attraversa tutto il corpo. Su uno spigolo farebbe torcere il pezzo, strappando gli strati | [P][V] |
-| Una sola vite, al centro del corpo | Una seconda vite non servirebbe, perché il carico ne impegna comunque una sola. Al centro, le pareti del foro irrobustiscono il braccio | [P] |
-| Piastra posteriore ridotta al minimo | Meno materiale e meno tempo di stampa, senza perdere resistenza | [P] |
-| Aletta superiore | Estetica e materiale attorno alla zona superiore | [P] |
-| Nessun supporto, nessun vuoto chiuso | Vincolo di produzione; i vuoti possono causare deformazioni e difetti | [P] |
+| Faccia di appoggio al muro sul piatto | Il foro viene verticale in stampa e lo circondano perimetri circolari, che non si spaccano sotto la vite | [P] [5:08](https://youtu.be/9-7Ky6kjXkk?t=308), [7:19](https://youtu.be/9-7Ky6kjXkk?t=439) |
+| Corpo pieno a cuneo tra muro e braccio | Con questo orientamento il braccio sporge attraverso gli strati: un braccio sottile si staccherebbe, una sezione larga e piena resiste | [P] [6:10](https://youtu.be/9-7Ky6kjXkk?t=370) |
+| Sezione "grassa e tozza" | Come in una trave a I: i perimetri esterni fanno da ali, l'infill da anima. Più lontane dal centro sono le pareti, maggiore è il momento d'inerzia | [P] [6:43](https://youtu.be/9-7Ky6kjXkk?t=403) |
+| Smussi laterali fino a una cresta | Il carico cade sempre nello stesso punto e attraversa tutto il corpo. Su uno spigolo farebbe torcere il pezzo, strappando gli strati | [P][V] [6:10](https://youtu.be/9-7Ky6kjXkk?t=370) |
+| Una sola vite, al centro del corpo | Una seconda vite non servirebbe, perché il carico ne impegna comunque una sola. Al centro, le pareti del foro irrobustiscono il braccio | [P] [7:19](https://youtu.be/9-7Ky6kjXkk?t=439) |
+| Piastra posteriore ridotta al minimo | Meno materiale e meno tempo di stampa, senza perdere resistenza | [P] [7:19](https://youtu.be/9-7Ky6kjXkk?t=439), [8:20](https://youtu.be/9-7Ky6kjXkk?t=500) |
+| Aletta superiore | Estetica e materiale attorno alla zona superiore | [P] [7:19](https://youtu.be/9-7Ky6kjXkk?t=439) |
+| Nessun supporto, nessun vuoto chiuso | Vincolo di produzione; i vuoti possono causare deformazioni e difetti. Non è detto in questo video: è un principio generale di Slant 3D | [D] |
 
 ## Ricetta parametrica
 

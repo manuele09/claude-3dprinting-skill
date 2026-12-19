@@ -50,10 +50,27 @@ python3 strumenti/video.py fotogrammi <url> --at 8:37 --crop 820:620:300:60
 
 1. La scheda per argomento in `schede/` (struttura in `schede/_modello.md`). Se l'argomento
    esiste già, **integra** la scheda invece di crearne un'altra.
-2. La fonte in `fonti/youtube/<id>.md`: titolo, canale, link, data, capitoli utili, schede a cui
-   ha contribuito.
+   - Ogni riga che viene dal video porta [P] o [V] **e il minuto come link**
+     (`[P] [6:10](https://youtu.be/<id>?t=370)`). Trova il minuto nella trascrizione: se la cosa
+     non è detta né mostrata, è [D].
+   - Aggiungi il video all'elenco **Fonti** della scheda.
+2. La nota in `fonti/youtube/<id>.md`: titolo, canale, link, data di pubblicazione e di studio,
+   tratto della versione finale, capitoli utili, e l'elenco delle **schede e regole** a cui ha
+   contribuito (con link). Se lo studio è **parziale**, scrivi cosa resta da guardare e da quale
+   minuto.
 3. Una riga in `INDICE.md` per ogni scheda o regola nuova, con sinonimi utili alla ricerca.
 4. Regole che valgono oltre il pezzo specifico: in `regole/`, richiamate dalla scheda.
+5. Lo storico:
+   ```bash
+   python3 strumenti/video.py registra <id> --stato studiato --contributo "schede/<x>; regole/<y> R3–R5"
+   python3 strumenti/video.py registra <id> --stato parziale --contributo "…" --note "manca il capitolo 4"
+   python3 strumenti/video.py verifica
+   ```
+   `verifica` deve dire "tutto coerente". Se segnala un problema, correggilo prima di chiudere.
+6. Se l'argomento era in `fonti/lacune.md`, sposta la riga tra le colmate.
+
+Un video che a metà studio si rivela inutile (versione finale assente, solo pubblicità, già
+coperto da un'altra fonte) va registrato `--stato scartato --note "<motivo>"`, e lo dici all'utente.
 
 ## 5. Verificare la ricetta
 
@@ -66,3 +83,5 @@ stampabilità. Le correzioni che emergono (es. spigoli a lama) vanno nella ricet
   `fonti/_media/`.
 - Non copiare le quote assolute del pezzo d'esempio.
 - Non studiare un video senza che l'utente l'abbia scelto.
+- Non ristudiare un video già **studiato**: controlla prima con `stato <id>`.
+- Non scrivere `fonti/registro.md` a mano: usa `registra`.

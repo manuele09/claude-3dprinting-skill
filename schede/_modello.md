@@ -3,10 +3,10 @@
 - **Cosa risolve:** <una frase: il problema funzionale>
 - **Sinonimi:** <parole con cui può essere chiesto, anche in inglese>
 - **Processo:** FDM <eventuali vincoli: senza supporti, produzione in serie…>
-- **Fonti:** <link ai file in fonti/youtube/, con minutaggio della versione finale>
+- **Fonti:** <per ogni video: link alla nota in fonti/youtube/, con minutaggio della versione finale>
 - **Regole richiamate:** <link ai file in regole/>
 
-Fonte di ogni affermazione: **[P]** parlato, **[V]** visto, **[D]** dedotto, **[E]** esperienza nostra.
+Fonte di ogni affermazione: **[P]** parlato, **[V]** visto, **[D]** dedotto, **[E]** esperienza nostra. Accanto a [P] e [V] c'è il minuto del video, cliccabile.
 
 ## Il pezzo finale
 
@@ -16,7 +16,7 @@ Fonte di ogni affermazione: **[P]** parlato, **[V]** visto, **[D]** dedotto, **[
 
 | Feature | Perché | Fonte |
 |---|---|---|
-| | | |
+| <feature> | <motivo> | [P] [m:ss](https://youtu.be/<id>?t=<secondi>) |
 
 ## Ricetta parametrica
 

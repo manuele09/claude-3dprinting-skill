@@ -8,8 +8,13 @@ Tutto ciò che scarica va in fonti/_media/<id>/, esclusa da git: trascrizioni e 
 contenuti di terzi e restano in locale.
 
 Comandi:
-  catalogo   <url-canale> <file.md>        elenco di video e playlist di un canale
-  cerca      "<query>" [--n 10]            ricerca su YouTube (titolo, durata, canale, link)
+  trova      <parole...>                   cerca nei cataloghi dei canali, con lo stato di ogni video
+  cerca      "<query>" [--n 10]            ricerca su YouTube, con lo stato di ogni video
+  stato      <url|id>...                   stato di un video nel registro (studiato, parziale, scartato)
+  registra   <url|id> --stato S [--contributo …] [--note …]   aggiorna fonti/registro.md
+  verifica                                 coerenza tra schede, regole, note delle fonti e registro
+  aggiorna                                 rigenera tutti i cataloghi e mostra i video nuovi
+  catalogo   <url-canale> <file.md>        elenco di video e playlist di un canale (Shorts esclusi)
   info       <url>                         titolo, durata, capitoli -> info.md
   trascrizione <url>                       trascrizione inglese originale, pulita, per capitoli
   provini    <url> [--ogni 5]              fogli provini (un fotogramma ogni N secondi)
@@ -26,6 +31,12 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 MEDIA = REPO / "fonti" / "_media"
 YTDLP = ["yt-dlp", "--no-update", "--sleep-requests", "1"]
+CATALOGHI = REPO / "fonti" / "cataloghi"
+REGISTRO = REPO / "fonti" / "registro.md"
+NOTE = REPO / "fonti" / "youtube"
+STATI = ("studiato", "parziale", "scartato")
+SEGNO = {"studiato": "✔ studiato", "parziale": "◐ parziale", "scartato": "✗ scartato"}
+RIGA_VIDEO = re.compile(r"^- \[(.*)\]\(https://youtu\.be/([\w-]{11})\) · (\S+)$")
 
 
 def run(cmd, **kw):
@@ -33,6 +44,8 @@ def run(cmd, **kw):
 
 
 def video_id(url):
+    if re.fullmatch(r"[\w-]{11}", url):
+        return url
     m = re.search(r"(?:v=|youtu\.be/|shorts/)([\w-]{11})", url)
     if not m:
         sys.exit(f"URL non riconosciuto: {url}")
@@ -67,10 +80,16 @@ def flat(url, campi="%(id)s\t%(duration_string)s\t%(title)s"):
 def cmd_catalogo(a):
     base = a.url.rstrip("/")
     video = flat(base + "/videos")
+    try:  # gli Shorts non interessano: esclusi anche dalle playlist
+        shorts = {v for v, *_ in flat(base + "/shorts")}
+    except subprocess.CalledProcessError:  # canale senza scheda Shorts
+        shorts = set()
     playlist = flat(base + "/playlists", "%(id)s\t%(playlist_count)s\t%(title)s")
-    righe = [f"# Catalogo: {base}", "", f"{len(video)} video lunghi, {len(playlist)} playlist.", ""]
+    righe = [f"# Catalogo: {base}", "", f"{len(video)} video lunghi, {len(playlist)} playlist (Shorts esclusi).", ""]
     for pid, _, titolo in playlist:
-        items = flat(f"https://www.youtube.com/playlist?list={pid}")
+        items = [i for i in flat(f"https://www.youtube.com/playlist?list={pid}") if i[0] not in shorts]
+        if not items:
+            continue
         righe += ["", f"## {titolo} ({len(items)})", f"https://www.youtube.com/playlist?list={pid}", ""]
         righe += [f"- [{t}](https://youtu.be/{v}) · {d}" for v, d, t in items]
     righe += ["", "## Tutti i video (dal più recente)", ""]
@@ -80,8 +99,182 @@ def cmd_catalogo(a):
 
 
 def cmd_cerca(a):
-    for v, d, ch, t in flat(f"ytsearch{a.n}:{a.query}", "%(id)s\t%(duration_string)s\t%(channel)s\t%(title)s"):
-        print(f"{d:>8}  {ch[:24]:<24}  {t}  https://youtu.be/{v}")
+    reg = leggi_registro()
+    for v, d, ch, t, url in flat(f"ytsearch{a.n}:{a.query}",
+                                 "%(id)s\t%(duration_string)s\t%(channel)s\t%(title)s\t%(url)s"):
+        if "/shorts/" in url or (d[:1].isdigit() and secondi(d) <= 60):  # niente Shorts
+            continue
+        print(f"{d:>8}  {ch[:24]:<24}  {t}  https://youtu.be/{v}\n          {stato_breve(reg, v)}")
+
+
+# --- registro dei video valutati ---------------------------------------------------------------
+
+INTESTAZIONE = """# Registro dei video
+
+Ogni video valutato ha una riga: **studiato** (conoscenza estratta, nota in `youtube/<id>.md`),
+**parziale** (studiato solo in parte: la nota dice cosa manca), **scartato** (valutato e non utile:
+il motivo evita di riproporlo). I video dei cataloghi che non compaiono qui non sono mai stati
+valutati. Si aggiorna con `python3 strumenti/video.py registra`, non a mano.
+
+| Video | Canale | Titolo | Stato | Data | Contributo | Note |
+|---|---|---|---|---|---|---|
+"""
+
+
+def leggi_registro():
+    reg = {}
+    if REGISTRO.exists():
+        for l in REGISTRO.read_text().splitlines():
+            m = re.match(r"^\| \[([\w-]{11})\]", l)
+            if m:
+                c = [x.strip() for x in l.strip().strip("|").split("|")]
+                reg[m.group(1)] = dict(zip(("video", "canale", "titolo", "stato", "data", "contributo", "note"), c))
+    return reg
+
+
+def scrivi_registro(reg):
+    righe = []
+    for v, r in sorted(reg.items(), key=lambda kv: (kv[1]["stato"], kv[1]["canale"], kv[1]["titolo"])):
+        link = f"[{v}](youtube/{v}.md)" if (NOTE / f"{v}.md").exists() else f"[{v}](https://youtu.be/{v})"
+        celle = [link] + [r[k].replace("|", "/") for k in ("canale", "titolo", "stato", "data", "contributo", "note")]
+        righe.append("| " + " | ".join(celle) + " |")
+    REGISTRO.write_text(INTESTAZIONE + "\n".join(righe) + "\n")
+
+
+def indice_cataloghi():
+    """id -> {titolo, durata, canale, playlist[]} da tutti i cataloghi."""
+    idx = {}
+    for f in sorted(CATALOGHI.glob("*.md")):
+        testo = f.read_text().splitlines()
+        canale = testo[0].rsplit("@", 1)[-1] if testo else f.stem
+        sezione = ""
+        for l in testo:
+            if l.startswith("## "):
+                sezione = re.sub(r" \(\d+\)$", "", l[3:])
+            m = RIGA_VIDEO.match(l)
+            if m:
+                t, v, d = m.groups()
+                e = idx.setdefault(v, {"titolo": t, "durata": d, "canale": canale, "playlist": []})
+                if not sezione.startswith("Tutti i video") and sezione not in e["playlist"]:
+                    e["playlist"].append(sezione)
+    return idx
+
+
+def stato_breve(reg, v):
+    r = reg.get(v)
+    if not r:
+        return "· mai valutato"
+    extra = r["contributo"] if r["stato"] != "scartato" else r["note"]
+    return f"{SEGNO.get(r['stato'], r['stato'])} {r['data']}" + (f" ({extra})" if extra else "")
+
+
+def cmd_trova(a):
+    parole = [p.lower() for p in a.parole]
+    reg, idx = leggi_registro(), indice_cataloghi()
+    trovati = [(v, e) for v, e in idx.items() if all(p in e["titolo"].lower() for p in parole)]
+    if not trovati:
+        print("nessun video nei cataloghi: prova sinonimi in inglese, poi `cerca` su YouTube")
+    for v, e in sorted(trovati, key=lambda ve: (ve[0] not in reg, ve[1]["canale"])):
+        pl = f"  [{'; '.join(e['playlist'][:2])}]" if e["playlist"] else ""
+        print(f"{e['durata']:>8}  {e['canale'][:18]:<18}  {e['titolo']}  https://youtu.be/{v}{pl}\n"
+              f"          {stato_breve(reg, v)}")
+
+
+def cmd_stato(a):
+    reg, idx = leggi_registro(), indice_cataloghi()
+    for u in a.video:
+        v = video_id(u)
+        e = idx.get(v, {})
+        print(f"{v}  {e.get('titolo', '(non nei cataloghi)')}\n   {stato_breve(reg, v)}"
+              + (f"\n   nota: fonti/youtube/{v}.md" if (NOTE / f"{v}.md").exists() else ""))
+
+
+def cmd_registra(a):
+    v = video_id(a.video)
+    reg, idx = leggi_registro(), indice_cataloghi()
+    r = reg.get(v)
+    if not r:
+        e = idx.get(v)
+        if e:
+            titolo, canale = e["titolo"], e["canale"]
+        else:
+            m = metadati(f"https://youtu.be/{v}")
+            titolo, canale = m["title"], m["channel"]
+        r = {"video": v, "canale": canale, "titolo": titolo, "contributo": "", "note": ""}
+    from datetime import date
+    r.update(stato=a.stato, data=date.today().isoformat())
+    if a.contributo is not None:
+        r["contributo"] = a.contributo
+    if a.note is not None:
+        r["note"] = a.note
+    if a.stato != "scartato" and not (NOTE / f"{v}.md").exists():
+        print(f"attenzione: manca la nota fonti/youtube/{v}.md (scrivila prima di registrare come {a.stato})")
+    reg[v] = r
+    scrivi_registro(reg)
+    print(f"{v}: {stato_breve(reg, v)}")
+
+
+def cmd_verifica(a):
+    """Controlla che ogni conoscenza sia collegata a un video registrato e viceversa."""
+    reg, problemi = leggi_registro(), []
+    conoscenze = sorted((REPO / "schede").glob("[!_]*.md")) + sorted((REPO / "regole").glob("*.md"))
+    indice = (REPO / "INDICE.md").read_text()
+    citati = {}
+    for f in conoscenze:
+        rel = f.relative_to(REPO).as_posix()
+        testo = f.read_text()
+        if rel not in indice:
+            problemi.append(f"{rel}: non compare in INDICE.md")
+        ids = set(re.findall(r"youtube/([\w-]{11})\.md", testo)) | set(re.findall(r"youtu\.be/([\w-]{11})", testo))
+        if not ids and "[E]" not in testo and "[D]" not in testo:
+            problemi.append(f"{rel}: nessuna fonte citata")
+        for v in ids:
+            citati.setdefault(v, []).append(rel)
+        if f.parent.name == "schede":
+            senza = [l for l in testo.splitlines() if l.startswith("| ") and not l.startswith("|---")
+                     and not re.search(r"\[[PVDE]\]", l) and "Feature" not in l]
+            for l in senza:
+                problemi.append(f"{rel}: riga di tabella senza marcatore di fonte: {l[:60]}…")
+            for l in testo.splitlines():
+                if l.startswith("| ") and re.search(r"\[[PV]\]", l) and not re.search(r"\d+:\d\d", l):
+                    problemi.append(f"{rel}: [P]/[V] senza minuto del video: {l[:60]}…")
+    for v, dove in citati.items():
+        r = reg.get(v)
+        if not r:
+            problemi.append(f"{v}: citato in {', '.join(dove)} ma assente dal registro")
+        elif r["stato"] == "scartato":
+            problemi.append(f"{v}: citato in {', '.join(dove)} ma registrato come scartato")
+        if not (NOTE / f"{v}.md").exists():
+            problemi.append(f"{v}: citato in {', '.join(dove)} ma senza nota fonti/youtube/{v}.md")
+        else:
+            nota = (NOTE / f"{v}.md").read_text()
+            for rel in dove:
+                if Path(rel).stem not in nota:
+                    problemi.append(f"fonti/youtube/{v}.md: non rimanda a {rel}, che lo cita")
+    for v, r in reg.items():
+        if r["stato"] != "scartato":
+            if not (NOTE / f"{v}.md").exists():
+                problemi.append(f"{v}: {r['stato']} nel registro ma senza nota")
+            if v not in citati:
+                problemi.append(f"{v}: {r['stato']} nel registro ma nessuna scheda o regola lo cita")
+    for f in NOTE.glob("*.md"):
+        if f.stem not in reg:
+            problemi.append(f"fonti/youtube/{f.name}: nota senza riga nel registro")
+    print("\n".join(problemi) if problemi else
+          f"tutto coerente: {len(conoscenze)} file di conoscenza, {len(reg)} video nel registro")
+    sys.exit(1 if problemi else 0)
+
+
+def cmd_aggiorna(a):
+    prima = set(indice_cataloghi())
+    for f in sorted(CATALOGHI.glob("*.md")):
+        url = f.read_text().splitlines()[0].removeprefix("# Catalogo: ").strip()
+        cmd_catalogo(argparse.Namespace(url=url, out=str(f)))
+    reg, dopo = leggi_registro(), indice_cataloghi()
+    nuovi = [(v, e) for v, e in dopo.items() if v not in prima]
+    print(f"\n{len(nuovi)} video nuovi dall'ultimo aggiornamento:" if nuovi else "\nnessun video nuovo")
+    for v, e in nuovi:
+        print(f"{e['durata']:>8}  {e['canale'][:18]:<18}  {e['titolo']}  https://youtu.be/{v}")
 
 
 # --- info ---------------------------------------------------------------------------------------
@@ -225,6 +418,12 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     s = p.add_subparsers(dest="cmd", required=True)
     c = s.add_parser("catalogo"); c.add_argument("url"); c.add_argument("out"); c.set_defaults(f=cmd_catalogo)
+    c = s.add_parser("trova"); c.add_argument("parole", nargs="+"); c.set_defaults(f=cmd_trova)
+    c = s.add_parser("stato"); c.add_argument("video", nargs="+"); c.set_defaults(f=cmd_stato)
+    c = s.add_parser("registra"); c.add_argument("video"); c.add_argument("--stato", required=True, choices=STATI)
+    c.add_argument("--contributo"); c.add_argument("--note"); c.set_defaults(f=cmd_registra)
+    c = s.add_parser("verifica"); c.set_defaults(f=cmd_verifica)
+    c = s.add_parser("aggiorna"); c.set_defaults(f=cmd_aggiorna)
     c = s.add_parser("cerca"); c.add_argument("query"); c.add_argument("--n", type=int, default=10); c.set_defaults(f=cmd_cerca)
     for nome, f in (("info", cmd_info), ("trascrizione", cmd_trascrizione)):
         c = s.add_parser(nome); c.add_argument("url"); c.set_defaults(f=f)

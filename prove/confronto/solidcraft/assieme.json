@@ -1,0 +1,5 @@
+{"commands":[
+ {"command":"solid.move","params":{"bodies":["Coperchio"],"axis":[1,0,0],"angle":"180 deg","origin":["lid_x",0,0],"translate":["-lid_x",0,"H + lid_t"],"name":"MontaCoperchio"}},
+ {"command":"inspect.interference","params":{}},
+ {"command":"inspect.clearance","params":{}}
+]}

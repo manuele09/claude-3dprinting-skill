@@ -1,0 +1,600 @@
+# Catalogo: https://www.youtube.com/@CNCKitchen
+
+233 video lunghi, 11 playlist (Shorts esclusi).
+
+
+## Events (16)
+https://www.youtube.com/playlist?list=PLEOQTmIWJ_rlrbPWRuwoU8tVj5EGpyzTW
+
+- [3D Printing Resistors, Fibers & Coffee - Utility Research Lab](https://youtu.be/Oeqvo2c28_c) · 9:48
+- [3D Printed, DIY "Interlocking Bricks": PrintABlok](https://youtu.be/4SyOXYJGad8) · 5:52
+- [10 AMAZING 3D Printing Projects: Rocky Mountain RepRap Festival 2023](https://youtu.be/ZXg_Ml6xJGU) · 14:22
+- [Impressive 3D Printing Technology at FORMNEXT 2022](https://youtu.be/8k89c2iSU60) · 11:45
+- [Inside OpenSauce 2023: Makers Unite!](https://youtu.be/e0SZudiHuJg) · 14:52
+- [MINGDA's giant 1000x1000x1000 mm 3D Printer at Formnext 2023 #AD](https://youtu.be/mUqdFBS1rGc) · 6:47
+- [High Temperature & 5-Axis Printing: Vision Miner 22 IDEX V2 at Formnext 2023](https://youtu.be/XHemi4Ptx40) · 23:17
+- [14 3D Printing Innovations in 18 minutes: Formnext 2023](https://youtu.be/TonaN-duEh4) · 18:35
+- [3D Prints Outside for 7 years: What happened? RMRRF2024](https://youtu.be/jkdXbqaRQV4) · 29:36
+- [The Affordable Micro Shredder for 3D Printing Waste - RMRRF2024](https://youtu.be/vEFb7B1Xozg) · 31:35
+- [3D Printed Mods: Revolutionizing Gaming for Everyone](https://youtu.be/Aklj7mIf6cU) · 5:12
+- [Affordable SLS 3D Printing! Is Micronics Machine for You?](https://youtu.be/qWtcxYk0LCA) · 20:23
+- [12 3D Printing Innovations at FORMNEXT 2024](https://youtu.be/GocP5EajSRM) · 22:09
+- [Are 3D Printed Shoes Worth It?](https://youtu.be/4id0-vvu-u0) · 26:46
+- [CORE One L, RFID & Silicone: FIVE Big Reveals from Prusa Day 2025!](https://youtu.be/dXPF_QrMdxU) · 6:37
+- [The FibreSeeker 3 brings Continuous Fiber Printing to Consumers!](https://youtu.be/dQp7yz6fzH0) · 11:32
+
+## MRRF2022 (4)
+https://www.youtube.com/playlist?list=PLEOQTmIWJ_rmLuSFF7CUjQTWaMWJoNS49
+
+- [The Mostly Printed 3D Printer! #MRRF2022](https://youtu.be/T5mJus0-5e0) · 4:06
+- [3D Printed Color Images! #MRRF2022](https://youtu.be/ULK1XiMbelU) · 6:36
+- [The Toolchanger that ROTATES! #MRRF2022](https://youtu.be/xXM4liUgNNU) · 4:41
+- [Minimalistic CNC Router makes incredible parts! #MRRF2022](https://youtu.be/eN3LsQfmXSo) · 5:40
+
+## Shorts (2)
+https://www.youtube.com/playlist?list=PLEOQTmIWJ_rn_NbeXgyi5dIsJf2K7KB3S
+
+- [Can you burn out a REVO nozzle? #shorts](https://youtu.be/fHHR1EuinpI) · 1:00
+- [Russland probt Atomwaffeneinsatz](https://youtu.be/BZL3GNEVZQs) · 1:23
+
+## Reviews (46)
+https://www.youtube.com/playlist?list=PLEOQTmIWJ_rn_xDNG8-70YIi5mbruqAYg
+
+- [Prusa MK2.5 UPGRADE kit - Worth the price & effort?](https://youtu.be/Ktzbq6OcWbw) · 8:49
+- [Tevo Tarantula DUAL EXTRUDER: Review & introduction to MULTI COLOR 3D PRINTING](https://youtu.be/e4QGjUPvmT0) · 11:19
+- [$110 3D Printer - Can it be any good? - TronXY X1 LIVE build](https://youtu.be/Cs4glbkqbsM) · 4:29:47
+- [Anet E10 Review - Horrible engineering but decent prints!](https://youtu.be/JGF6QbaXpiM) · 15:01
+- [$320 Linear Rail 3D Printer - Sapphire Pro REVIEW (Two Trees)](https://youtu.be/z1PBVe-mlWw) · 14:43
+- [Flexible Bed VS Touchscreen & Silent Drivers - Which is the BETTER budget 3D Printer? (2020)](https://youtu.be/jltIgHJZZ0s) · 17:41
+- [Creality CR-6 SE - The NEW (over)hyped Kickstarter 3D printer?](https://youtu.be/l4NmVe8hCZU) · 10:01
+- [Creality CR-6 SE - The NEW (over)hyped Kickstarter 3D printer?](https://youtu.be/l4NmVe8hCZU) · 10:01
+- [FLSUN Q5 REVIEW - A 90% great machine!](https://youtu.be/Xa2WcILEua8) · 11:53
+- [FLUX Beamo REVIEW - Compact 30W CO2 Laser Cutter](https://youtu.be/2MUj6ymrVgY) · 14:21
+- [Snapmaker 2.0 REVIEW - All-Metal 3D Printer/Laser Cutter/CNC Router](https://youtu.be/GKvM4__33JU) · 20:12
+- [Mini, Fast & Open-Source Core XY - The VORON 0](https://youtu.be/4VSu_gG-nlk) · 19:26
+- [Artillery HORNET - NOT just another Ender-3 clone!](https://youtu.be/Dov5ujJE1qY) · 2:08:35
+- [Reviving my BROKEN PRUSA with NEW Duet 3 Mini](https://youtu.be/o8xP53y3T2U) · 14:51
+- [Does This make Volcano Hotends Obsolete? Bondtech CHT Review](https://youtu.be/UNJdv5bFGOg) · 15:42
+- [MICRO 3D Printing with a 0.1 mm nozzle](https://youtu.be/ngpw0ojHODA) · 14:11
+- [2 Colors in 1 - Unique Co-Extrusion Filament!](https://youtu.be/Y5EC_qRTojE) · 9:04
+- [I HATED my Cetus – Now I ❤ it! Mellow FLY RepRapFirmware conversion](https://youtu.be/WcPyujDF2eU) · 13:16
+- [Mekanika EVO-S CNC Router REVIEW - Great CNC for Beginners (with money)](https://youtu.be/nJAPUVgmCrE) · 17:35
+- [E3D Revo™ is great BUT has a dirty secret! (REVIEW)](https://youtu.be/DdZlBiFajWE) · 22:22
+- [1 Printer for Everything? WhamBam MUTANT V2 Tool Swapping System](https://youtu.be/DygVZ41wZuI) · 15:10
+- [Seriously NEXT LEVEL - Bambulab X1 Carbon (3D printer)](https://youtu.be/wKGIdjCsy-E) · 19:13
+- [Should you build a VORON 2.4 in 2023? (LDO Kit Review)](https://youtu.be/nik-HCeOSB8) · 23:20
+- [The Best 3D Printer of 2022 got Stripped Down to make it Cheaper!](https://youtu.be/SzDh8POv1kc) · 12:29
+- [I tried to find the Strongest Filament Extruder.](https://youtu.be/SRyUhA_hCXE) · 20:32
+- [Glow in the Dark Filament for 3D Printing](https://youtu.be/ODQoQd-0ky8) · 13:00
+- [Should you buy a NEW Prusa MK4 in 2023 or rather a Bambu Lab X1/P1P?](https://youtu.be/XrqRXyVw8KI) · 18:25
+- [E3D made an impressive HIGH FLOW nozzle!](https://youtu.be/ZgIlSpb-A2Y) · 16:25
+- [Bambu Lab's NEW A1 Mini and why they didn't release an X1 XL!](https://youtu.be/7pFtbybLlk0) · 1:13:54
+- [Bambu Lab A1 Review: Game-Changer or Hype?](https://youtu.be/IfQuG44kjMQ) · 15:49
+- [Affordable SLS 3D Printing! Is Micronics Machine for You?](https://youtu.be/qWtcxYk0LCA) · 20:23
+- [The Best Filament Connector but you can't Buy it (right now)](https://youtu.be/Y727J5JBGbk) · 12:58
+- [Your 3D Scans Suck? Try this! (feat. Creality Raptor)](https://youtu.be/IOiQwhGSrJc) · 24:25
+- [Prusa CORE One Hands-On: Prusa’s Redemption?](https://youtu.be/dyduznshnqM) · 36:12
+- [Prusa CORE One Hands-On: Prusa’s Redemption?](https://youtu.be/2LipRRwy_Ms) · 26:32
+- [X1 vs XL: AMS vs Toolchanger - What's better?](https://youtu.be/oO8XnWPwyjA) · 27:48
+- [I Tested the Bambu Lab H2D – And It’s More Than I Expected…](https://youtu.be/dYJNZ4euuFk) · 34:31
+- [This FREE AI Tool Auto-Generates Gridfinity Bins!](https://youtu.be/e3EhJJlWwws) · 13:36
+- [What Prusa Got Right (and Wrong) with the New CORE One L](https://youtu.be/zR0F1lTVtSI) · 22:19
+- [Bambu A2L: My Honest Review After 400 Hours](https://youtu.be/r1y09JIcrNE) · 36:15
+- [Is This Laser the 3D Printing Solution We Needed?](https://youtu.be/jA-E5CGcBxI) · 31:54
+- [Why did Nobody Make this Before? SUNLU i10 Dry Cabinet](https://youtu.be/bYWatIh1LzQ) · 31:42
+- [This Resin 3D Printer Changed My Mind!](https://youtu.be/KNnA05QYKB0) · 28:52
+- [Bambu Lab Finally Built the Toolchanger We Wanted!](https://youtu.be/V3X8Xe5W04g) · 35:46
+- [The Prusa INDX Is a Mess… But I Love It!](https://youtu.be/uBuj87HsWt0) · 20:56
+- [Bambu Lab P3C Review: Half the Price, Almost as Good!](https://youtu.be/_JglpJQn95Q) · 34:35
+
+## Live Streams (15)
+https://www.youtube.com/playlist?list=PLEOQTmIWJ_rkG4axEoOXLk4SoYmNo16mx
+
+- [Test LIVESTREAM - Analyzing some 3D printed parts for their strength](https://youtu.be/w4YIutkJQK0) · 49:03
+- [Original Prusa i3 Mk2s UPGRADE - Better late than never](https://youtu.be/HdNVdazD9Q4) · 5:31:18
+- [EleksMaker A3 Pro 5500mW Laser - LIVE Unboxing, Assembly & Test](https://youtu.be/TV6GonFDmSs) · 3:41:27
+- [$110 3D Printer - Can it be any good? - TronXY X1 LIVE build](https://youtu.be/Cs4glbkqbsM) · 4:29:47
+- [LIVE Creality CR-10S unboxing and first test! How are the upgrades?](https://youtu.be/LDesHpjqZ7M) · 3:33:36
+- [LIVE: FLSUN S - Full HD UV resin DLP 3D printer: assembly and first print](https://youtu.be/l7v0ygfQhAQ) · 2:33:21
+- [LIVE: Tevo Tarantula DUAL Extruder 3D Printer Build](https://youtu.be/X1n7HX8eR-k) · 5:25:45
+- [LIVE: GoCNC Next3D "Made in Germany" CNC Router - Unboxing and Assembly - Part 1](https://youtu.be/aWM_B8Vl-6U) · 2:41:12
+- [LIVE: DAZZ 3D - LCD SLA Printer from KICKSTARTER](https://youtu.be/jbGHMRAkgHw) · 2:54:04
+- [LIVE: DREMEL 3D45 - Unboxing + First Print](https://youtu.be/9K2cCNphyYs) · 2:19:03
+- [WAS LIVE: My co-workers recommended this printer - Is it any good?](https://youtu.be/7gT6mCdeELk) · 1:59:41
+- [WAS LIVE: Silent, Direct, Big? Artillery(𝗘𝘃𝗻𝗼𝘃𝗼) Sidewinder X1 3D Printer - Unboxing](https://youtu.be/QNmVVtVipv4) · 2:13:05
+- [WAS LIVE: WHAM BAM Flexplate Install & First Thoughts on the Artillery 3D Sidewinder X1 (3 weeks in)](https://youtu.be/gVNgv012ckA) · 2:11:28
+- [CR-30 Belt Printer UNBOXING in the new studio!](https://youtu.be/IXHgul5wKQI) · 3:02:44
+- [Artillery HORNET - NOT just another Ender-3 clone!](https://youtu.be/Dov5ujJE1qY) · 2:08:35
+
+## 3D Printing for Engineers (69)
+https://www.youtube.com/playlist?list=PLEOQTmIWJ_rmoqdFUCgKrNu_BsMVB7e1V
+
+- [3D printed threads - 3 ways to model them in Fusion 360](https://youtu.be/1nhcKn7Kt8w) · 18:03
+- [What's the temperature resistance of annealed PLA, PETG and ABS?](https://youtu.be/vLrISrkg46g) · 11:33
+- [3D Printing with PETG - How does the printing temperature affect strength? || Setup & Tips](https://youtu.be/qif070PErNU) · 8:27
+- [Printing PLA at 265°C? How does printing temperature affect strength?](https://youtu.be/mwS_2R2mIvo) · 10:10
+- [3D Printed Gear Repair with Fusion 360 - Practical 3D Printing](https://youtu.be/rHim8AVU9qw) · 19:07
+- [Filament Oilers Revisited #1 - not as bad as I thought!](https://youtu.be/yY7ZrVE8eks) · 4:45
+- [Prusa i3 MK2 - Practical Vibration Analysis](https://youtu.be/Ws1JfHl3Y0o) · 6:28
+- [Why a Filament Oiler ruins the Strength of your 3D Prints](https://youtu.be/6lCiXvYzy48) · 3:57
+- [Prusa PLA - Filament Strength Test](https://youtu.be/Dbt4IMCZYPQ) · 1:59
+- [Filament Strength Testing: E3D spoolWorks Edge - How strong is it?](https://youtu.be/mIv507btE08) · 4:47
+- [3D PRINTED Moka Pot - Brewing real coffee with Formfutura Volcano PLA](https://youtu.be/OzfXVH59LjM) · 7:48
+- [10k Copper YouTube Play Button - Copper plating 3D prints + #giveaway](https://youtu.be/LzecGg5zXyw) · 9:30
+- [Use your CR-10 the right way: BIG parts with a BIG nozzle!](https://youtu.be/ChaqTSzrYjI) · 7:50
+- [HOW MUCH do 3D printed parts really COST?](https://youtu.be/ffg9dArNfCg) · 8:53
+- [Filament Dry Box || How to properly store and 3D print Nylon, PC, TPU, PVA...](https://youtu.be/WEFtUKGAd7k) · 6:46
+- [INFILL pattern and SHELLS - How to get the maximum STRENGTH out of your 3D prints?](https://youtu.be/AmEaNAwFSfI) · 9:54
+- [3D PRINTS at LOW temperatures - How PLA, PETG, ABS, PA & PC perform at -20°C! (surprising results!)](https://youtu.be/w0JVXvSSEWs) · 9:01
+- [Understand WHY 3D prints WARP - Simple explanation with experiment!](https://youtu.be/HNAtHl6kB7Y) · 1:38
+- [WHY you NEED TO DRY your FILAMENTS!](https://youtu.be/FAXUjZZER5E) · 10:41
+- [SIMULATION in FUSION 360: IMPROVE the STRENGTH of your 3D prints!](https://youtu.be/LBZAH5RMR2c) · 21:38
+- [Load dependent Infill placement: Smart Infill for FDM 3D prints!](https://youtu.be/q0YsC53mFvY) · 18:15
+- [I almost fried my new CPU because I overestimated my 3D print.](https://youtu.be/nzRb4owDffY) · 10:54
+- [Threaded Inserts in 3D Prints - How strong are they?](https://youtu.be/iR6OBlSzp7I) · 11:38
+- [Chillout Q&A Live Stream While Putting Together My RepBox From Repkord](https://youtu.be/7DXtdU_B7uE) · 1:50:58
+- [STRONG parts from a Resin 3D Printer? Testing TOUGH Engineering Resin!](https://youtu.be/Yjm7aRKISMI) · 11:06
+- [Stronger 3D prints with Vapor Smoothing?](https://youtu.be/yJHcoFY4er8) · 11:01
+- [3D Printed PLA Gear after 2 Years? - Spur Gear Tool in Fusion360](https://youtu.be/vuJmWKsCYcU) · 22:14
+- [Design & Cast your own Hotend Silicone Socks!](https://youtu.be/O5UiXky85hA) · 16:28
+- [MUCH STRONGER 3D prints due to LESS COOLING! Testing PLA & PETG](https://youtu.be/Bl2ESvtBiLo) · 16:11
+- [Extrusion Width - The magic parameter for strong 3D prints?](https://youtu.be/9YaJ0wSKKHA) · 14:13
+- [BIG nozzles - HOW they (can) make your 3D prints STRONGER](https://youtu.be/QfASQ8VgAbk) · 13:23
+- [Threaded Inserts for 3D Prints - Cheap VS Expensive 💰](https://youtu.be/G-UF4tv3Hvc) · 11:48
+- [Gradient Infill - NEW efficient infill for 3D prints!](https://youtu.be/hq53gsYREHU) · 14:08
+- [AI Guru makes $238,800 with misleading paid course. doesn't credit developers. | Siraj Raval FGF](https://youtu.be/7jmBE4yPrOs) · 15:32
+- [The BEST 3D printing material? Comparing PLA, PETG & ASA (ABS) - feat. PRUSAMENT by Josef Prusa](https://youtu.be/ycGDR752fT0) · 17:13
+- [How fast can your hotend print?](https://youtu.be/0xRtypDjNvI) · 10:04
+- [Does 70% IPA reduce the strength of 3D prints?](https://youtu.be/txrXX0CQHhU) · 14:32
+- [Vacuum VS Dehydrator! What's the best way to dry filament?](https://youtu.be/eqQRN9TUw08) · 17:07
+- [PC-Core ABS - WARP-FREE annealing with Ingenious Dual-Material Filament](https://youtu.be/z3aUGmfnmIg) · 16:24
+- [Triple (x3) your Layer Strength by Annealing 3D Prints in Plaster!](https://youtu.be/bG8dlxTX3AI) · 15:00
+- [Stronger 3D prints at higher temperatures? (strength test!)](https://youtu.be/M3bwJx8ZkMA) · 11:38
+- [There is MORE to this HOOK than you think! (Multi-Material 3D Printing)](https://youtu.be/K7LDY7EJKFU) · 8:48
+- [Bi-Metallic Heat Breaks - A (R)Evolution?!](https://youtu.be/xAiUZ7HDhdM) · 15:26
+- [Texturing 3D Prints for Strength!](https://youtu.be/3-ygdNQThAs) · 10:14
+- [High Speed Printing: Hot End, Temperatures, Silicone Sock and Materials](https://youtu.be/hSWjlf5aNIU) · 15:01
+- [PCTG - The Isotropic 3D Printing Filament?](https://youtu.be/-FtnXYDi7z0) · 12:11
+- [Learn G-Code for 3D Printing](https://youtu.be/2TByiMNduss) · 12:39
+- [MICRO 3D Printing with a 0.1 mm nozzle](https://youtu.be/ngpw0ojHODA) · 14:11
+- [My High Flow Nozzle is better than a Volcano hotend!](https://youtu.be/RWDErj-pE1c) · 16:29
+- [E3D Revo™ is great BUT has a dirty secret! (REVIEW)](https://youtu.be/DdZlBiFajWE) · 22:22
+- [Everything about Extruder Pre-Tension!](https://youtu.be/5UEUFDP8M30) · 14:59
+- [Mastering Heat-Set Inserts in Resin 3D Prints](https://youtu.be/4nbvU2kGzxc) · 14:34
+- [Conical Slicing: A different angle of 3D printing](https://youtu.be/1i-1TEdByZY) · 14:51
+- [Arc Overhangs make Supports Obsolete!](https://youtu.be/B0yo-o47688) · 9:00
+- [Calibration Cubes: More Harm Than Good?](https://youtu.be/H7OsnMLDIMw) · 16:11
+- [Brick Layers - Why did no one do this before?](https://youtu.be/5hGm6cubFVs) · 11:18
+- [Why aren't more people 3D Printing this Indestructable Filament?](https://youtu.be/4InFd5DoZa4) · 28:03
+- [Your 3D Scans Suck? Try this! (feat. Creality Raptor)](https://youtu.be/IOiQwhGSrJc) · 24:25
+- [Don’t use desiccant bags unless you do this!](https://youtu.be/6tHInlFfMcM) · 25:25
+- [X1 vs XL: AMS vs Toolchanger - What's better?](https://youtu.be/oO8XnWPwyjA) · 27:48
+- [Flat to Folded: The Science of Shape-Shifting 3D Prints](https://youtu.be/5rnD4DyFmNs) · 18:43
+- [Why is the Bambu Lab H2D not bigger?](https://youtu.be/dGP-pr3tEts) · 1:50:57
+- [Everyone gets this Wrong when 3D Printing Carbon Fiber Nylon](https://youtu.be/u8dIpwd6tzo) · 21:55
+- [Stop Printing Flat: The 45° Secret for Stronger Parts](https://youtu.be/7aJ4dDyyf20) · 17:05
+- [Anti-Aliasing for FDM 3D Printing Is Finally Here (Micro-Non-Planar Printing)](https://youtu.be/0Hi9lBjZGIM) · 16:35
+- [Are Our Heat-Set Insert Datasheets Wrong?](https://youtu.be/B5g7R53hcH4) · 18:29
+- [Stop Using Fuzzy Skin - I made something better!](https://youtu.be/rTBkjR7JvzI) · 14:12
+- [Why did Nobody Make this Before? SUNLU i10 Dry Cabinet](https://youtu.be/bYWatIh1LzQ) · 31:42
+- [3D Scanning Will Never Be the Same Again! (feat. Elegoo M1 Ultra)](https://youtu.be/meBi616y1mg) · 24:49
+
+## Practical 3D prints (6)
+https://www.youtube.com/playlist?list=PLEOQTmIWJ_rlfo8sV6aG1_nVhtP_nUCjO
+
+- [3D Printed Gear Repair with Fusion 360 - Practical 3D Printing](https://youtu.be/rHim8AVU9qw) · 19:07
+- [Practical 3D Printing - Vacuum Wall Mount Adapter](https://youtu.be/FnEpJvMhCu8) · 25:00
+- [Practical 3D Printing - Thin structures in Fusion 360 & annealing PLA](https://youtu.be/td7n2XA4Uvk) · 10:32
+- [Practical 3D printing - Bike chain guard printed in AprintaPro's PC-ABS](https://youtu.be/0ho4c4HgjMY) · 17:35
+- [3D printed threads - 3 ways to model them in Fusion 360](https://youtu.be/1nhcKn7Kt8w) · 18:03
+- [Design & Cast your own Hotend Silicone Socks!](https://youtu.be/O5UiXky85hA) · 16:28
+
+## CNC (7)
+https://www.youtube.com/playlist?list=PLEOQTmIWJ_rlWH43r4q2liQuYY8UN6FjO
+
+- [Making a T-Bone Shaped Steak Board || From CAD to reality](https://youtu.be/pR0q4oT_36s) · 7:57
+- [MACHINING a WOODEN YouTube Play Button - 1000 subscribers giveaway](https://youtu.be/P9oua4Q0EWw) · 5:49
+- [Carving a HALLOWEEN pumpkin - The engineer's way!](https://youtu.be/D09SKTfwYuw) · 4:27
+- [Topology Optimizing and Machining a new PRINTBED for the TEVO Tarantula](https://youtu.be/AHSTbaduXUM) · 11:23
+- [Machining a Compression Test Jig for 3D printed Infill Pattern Testing](https://youtu.be/sYagCo6IMJw) · 9:06
+- [How I built myself a CNC router - from WOOD.](https://youtu.be/smIi4zrfatw) · 11:07
+- [Mekanika EVO-S CNC Router REVIEW - Great CNC for Beginners (with money)](https://youtu.be/nJAPUVgmCrE) · 17:35
+
+## Projects (53)
+https://www.youtube.com/playlist?list=PLEOQTmIWJ_rnHDVqxPP-GQNJ1UcQ-eF2q
+
+- [NA](https://youtu.be/LzwnOX6QEhM) · NA
+- [NA](https://youtu.be/ytsGGlspR1E) · NA
+- [Making a T-Bone Shaped Steak Board || From CAD to reality](https://youtu.be/pR0q4oT_36s) · 7:57
+- [Painting Easter Eggs - The Engineer's Way](https://youtu.be/oB-a9g6yQhE) · 4:03
+- [Carving a HALLOWEEN pumpkin - The engineer's way!](https://youtu.be/D09SKTfwYuw) · 4:27
+- [CR-10 with Direct Extruder - Install an E3D Titan Aero for more productivity](https://youtu.be/Qg6KsQH2pC8) · 11:07
+- [3D printed AIRPLANE - Messerschmitt Bf 109 || PART 1 - Tuning print settings](https://youtu.be/aiGDBNJYTy4) · 9:13
+- [3D printed AIRPLANE - Messerschmitt Bf 109 || PART 2 - Which GLUE to choose?](https://youtu.be/JSff8OMRHtw) · 8:07
+- [HOW TO 3D PRINT your own RC AIRPLANE](https://youtu.be/Ztygn--BsjI) · 14:07
+- [Topology Optimizing and Machining a new PRINTBED for the TEVO Tarantula](https://youtu.be/AHSTbaduXUM) · 11:23
+- [How I built myself a CNC router - from WOOD.](https://youtu.be/smIi4zrfatw) · 11:07
+- [Recycle your failed 3D prints! Make new filament at home.](https://youtu.be/vqWwUx8l_Io) · 9:03
+- [Fully OPEN SOURCE Universal Test Machine!](https://youtu.be/uvn-J8CbtzM) · 19:30
+- [PERFECTLY sharp knifes! 3D PRINTED sharpening tool 🍴](https://youtu.be/IM2il-zT2fA) · 9:41
+- [My 3D Printed Transparent SNES Controller is a Clear Upgrade!](https://youtu.be/iNqCLwoMBCk) · 13:13
+- [Building a Hand Cranked Shredder for Recycling Plastics 💪](https://youtu.be/HsKYVhCVPV0) · 11:31
+- [Mini Lathe Project: 3D Printer Nozzle](https://youtu.be/Zi5gA_tDE4Y) · 16:14
+- [There is MORE to this HOOK than you think! (Multi-Material 3D Printing)](https://youtu.be/K7LDY7EJKFU) · 8:48
+- [Nozzle Cam - A new perspective on 3D Printing](https://youtu.be/MZROg5rd6AM) · 49:47
+- [Mini, Fast & Open-Source Core XY - The VORON 0](https://youtu.be/4VSu_gG-nlk) · 19:26
+- [Reviving my BROKEN PRUSA with NEW Duet 3 Mini](https://youtu.be/o8xP53y3T2U) · 14:51
+- [Extruding PLA Filament at Home](https://youtu.be/iRGTwhGRP1Y) · 14:04
+- [Recycling all my 3DBenchys into new Filament](https://youtu.be/Dwlr2yKlq6w) · 15:18
+- [I made COFFEE 3D Printing FILAMENT](https://youtu.be/zTu9zhU3Xck) · 14:01
+- [My High Flow Nozzle is better than a Volcano hotend!](https://youtu.be/RWDErj-pE1c) · 16:29
+- [I HATED my Cetus – Now I ❤ it! Mellow FLY RepRapFirmware conversion](https://youtu.be/WcPyujDF2eU) · 13:16
+- [Volcano is Dead, long Live Volcano! DIY High Flow Adapter](https://youtu.be/TdndOILeaIo) · 16:44
+- [Do High Flow Nozzles MIX Dual Color Filament?](https://youtu.be/RrIzzSfuSMs) · 10:39
+- [HOW STRONG is PET Bottle Filament?](https://youtu.be/N06FWr06iOI) · 12:30
+- [NON-PLANAR 3D Printing by BENDING G-Code](https://youtu.be/0XaaUXOwzTs) · 11:58
+- [Impressive 4-Axis Non-Planar 3D Printing](https://youtu.be/7LRWuccMGjc) · 14:07
+- [Egg Drop Revolution: The Smartest Egg Ever!](https://youtu.be/sPxCtMUTuiI) · 19:10
+- [My Prusa MK4 is now clearly better!](https://youtu.be/t5b2JURmNTA) · 12:05
+- [PET Bottle Recycling: Waste to 3D Printing Filament](https://youtu.be/1yIe1Pp_Nrg) · 17:37
+- [Turning 3D Print Waste into New Filament!](https://youtu.be/O6d1RKYapFI) · 12:48
+- [Recycling Failed 3D Prints with a DIY Filament Extruder: Artme3D](https://youtu.be/BT04glGDjB4) · 20:10
+- [From Disposable to Printable: Recycling Cutlery Works?](https://youtu.be/nQ0UyWKafAw) · 15:37
+- [Solid-State Dehumidifier: The Ultimate Filament Dry Box](https://youtu.be/n7EWexck8NE) · 17:26
+- [Wie schlägt sich die teuerste Grafikkarte von 2017 heute? NVIDIA TITAN V](https://youtu.be/XKPDUNY5COc) · 9:18
+- [Can you 3D Print with Hot Glue?](https://youtu.be/alwsRqh5W8M) · 19:29
+- [I made custom 3D printing filament with my Logo inside!](https://youtu.be/CQ-N1fr4N0w) · 18:16
+- [I tried Injection Molding using a 3D Printer!](https://youtu.be/4xXs9go-Ieg) · 18:27
+- [Your 3D Scans Suck? Try this! (feat. Creality Raptor)](https://youtu.be/IOiQwhGSrJc) · 24:25
+- [This was Long Overdue.](https://youtu.be/sn-6_JQX5Wk) · 27:55
+- [The Best 3D Printed Organizers for your Workshop](https://youtu.be/RyDUATvnfA0) · 18:05
+- [This Plate Embosses Your Logo Into Every 3D Print](https://youtu.be/hgOzJW-heT8) · 21:57
+- [Cow Poop Filament is NOT as BAD as you Think!](https://youtu.be/GmUPN2Nww6Q) · 24:45
+- [This FREE AI Tool Auto-Generates Gridfinity Bins!](https://youtu.be/e3EhJJlWwws) · 13:36
+- [Stop Using Fuzzy Skin - I made something better!](https://youtu.be/rTBkjR7JvzI) · 14:12
+- [Half a Million Views Later… BumpMesh Is Way Better](https://youtu.be/Y_vkCFwDIBY) · 8:34
+- [I Automated Pressure Advance Using a Bed-Leveling Sensor](https://youtu.be/sHLGrTBLxLg) · 21:30
+- [I Tested Two 3D Scanners: One Is Simply Better!](https://youtu.be/6Pe7mMFp9Go) · 35:13
+- [3D Scanning Will Never Be the Same Again! (feat. Elegoo M1 Ultra)](https://youtu.be/meBi616y1mg) · 24:49
+
+## Strength Tests (55)
+https://www.youtube.com/playlist?list=PLEOQTmIWJ_rncRcWmjQIvMKFAeM071CXM
+
+- [Filament Strength Testing: E3D spoolWorks Edge - How strong is it?](https://youtu.be/mIv507btE08) · 4:47
+- [Prusa PLA - Filament Strength Test](https://youtu.be/Dbt4IMCZYPQ) · 1:59
+- [Why a Filament Oiler ruins the Strength of your 3D Prints](https://youtu.be/6lCiXvYzy48) · 3:57
+- [Filament Oilers Revisited #1 - not as bad as I thought!](https://youtu.be/yY7ZrVE8eks) · 4:45
+- [Printing PLA at 265°C? How does printing temperature affect strength?](https://youtu.be/mwS_2R2mIvo) · 10:10
+- [3D Printing with PETG - How does the printing temperature affect strength? || Setup & Tips](https://youtu.be/qif070PErNU) · 8:27
+- [What's the temperature resistance of annealed PLA, PETG and ABS?](https://youtu.be/vLrISrkg46g) · 11:33
+- [Test LIVESTREAM - Analyzing some 3D printed parts for their strength](https://youtu.be/w4YIutkJQK0) · 49:03
+- [UV resistent alternative to ABS? - Plastika Trček ASA filament REVIEW](https://youtu.be/M0tYr2JH_Do) · 5:19
+- [PolyLite PLA - Polymakers everyday use PLA filament || Review & Strength Test](https://youtu.be/BN0vFFr8xgE) · 5:43
+- [Filamentive bioPC - eco-friendly POLYCARBONATE filament REVIEW](https://youtu.be/FtTQO0qnQ4Q) · 6:59
+- [3D PRINTS at LOW temperatures - How PLA, PETG, ABS, PA & PC perform at -20°C! (surprising results!)](https://youtu.be/w0JVXvSSEWs) · 9:01
+- [Tough NYLON: Polymakers NEW PolyMide CoPA - REVIEW](https://youtu.be/Q_i-57SEGlo) · 8:57
+- [3D printed AIRPLANE - Messerschmitt Bf 109 || PART 2 - Which GLUE to choose?](https://youtu.be/JSff8OMRHtw) · 8:07
+- [3D PRINTING with CARBON FIBERS - ColorFabb XT-CF20 REVIEW](https://youtu.be/LTmuwfyYUJQ) · 7:55
+- [Stronger 3D prints with Vapor Smoothing?](https://youtu.be/yJHcoFY4er8) · 11:01
+- [MUCH STRONGER 3D prints due to LESS COOLING! Testing PLA & PETG](https://youtu.be/Bl2ESvtBiLo) · 16:11
+- [The King of 3D printing materials? Polymaker PolyMax PC REVIEW](https://youtu.be/tXLroVcw1MQ) · 13:46
+- [Strong 3D prints through ANNEALING, but... Part 1: PLA](https://youtu.be/dOzVuoBP9gY) · 14:15
+- [Extrusion Width - The magic parameter for strong 3D prints?](https://youtu.be/9YaJ0wSKKHA) · 14:13
+- [BIG nozzles - HOW they (can) make your 3D prints STRONGER](https://youtu.be/QfASQ8VgAbk) · 13:23
+- [Threaded Inserts for 3D Prints - Cheap VS Expensive 💰](https://youtu.be/G-UF4tv3Hvc) · 11:48
+- [STRONGER 3D Prints with GLUE? (and CARBON FIBERS)](https://youtu.be/wN1AFG08P28) · 13:55
+- [The BEST 3D printing material? Comparing PLA, PETG & ASA (ABS) - feat. PRUSAMENT by Josef Prusa](https://youtu.be/ycGDR752fT0) · 17:13
+- [A 4th dimension for 3D prints - Colorfabb Light-Weight, foaming PLA](https://youtu.be/2tmgzwgi2UI) · 16:55
+- [Does 70% IPA reduce the strength of 3D prints?](https://youtu.be/txrXX0CQHhU) · 14:32
+- [HELICOIL®, Threaded Insert or Embedded Nut in 3D Prints?](https://youtu.be/2wRc1KbEAU8) · 15:57
+- [PC-Core ABS - WARP-FREE annealing with Ingenious Dual-Material Filament](https://youtu.be/z3aUGmfnmIg) · 16:24
+- [How much STRONGER is PLA+ really?](https://youtu.be/uAoZCpXoPWo) · 12:29
+- [The strongest hook wins a $1,000 3D printer! 💪](https://youtu.be/lCrJTBTr3Fs) · 8:13
+- [Triple (x3) your Layer Strength by Annealing 3D Prints in Plaster!](https://youtu.be/bG8dlxTX3AI) · 15:00
+- [The STRENGTH of 3D prints REMELTED in SALT](https://youtu.be/DyAKtS1b3SQ) · 19:07
+- [Can you 3D Print with Trimmer Line?!](https://youtu.be/XsrkFIuQEZM) · 14:26
+- [Super Soft TPU by FOAMING! - colorFabb varioShore TPU](https://youtu.be/PtYaaBtm3XQ) · 16:08
+- [Stronger 3D prints at higher temperatures? (strength test!)](https://youtu.be/M3bwJx8ZkMA) · 11:38
+- [PCTG - The Isotropic 3D Printing Filament?](https://youtu.be/-FtnXYDi7z0) · 12:11
+- [Prusament PC Blend - The strongest material I tested!](https://youtu.be/onjT1Y7oFuU) · 14:59
+- [HOW STRONG is PET Bottle Filament?](https://youtu.be/N06FWr06iOI) · 12:30
+- [I put PLA 3D Prints in my Compost and this happened](https://youtu.be/tavrkWrazWI) · 17:27
+- [Strength Test:  3D Prints VS Wood](https://youtu.be/chCmwSdQzcE) · 17:32
+- [Perfect Layer Adhesion if you Brush Solvent onto every Layer of your Print?](https://youtu.be/YzZqJtEOWjE) · 14:16
+- [Transparent FDM 3D Prints are Clearly Stronger!](https://youtu.be/9qb25Gi4Jv0) · 18:03
+- [Mastering Heat-Set Inserts in Resin 3D Prints](https://youtu.be/4nbvU2kGzxc) · 14:34
+- [$2 Aliexpress Knock-Off better than Original?](https://youtu.be/20K4d8jLTq8) · 14:55
+- [Myth Busting: Color vs Strength in PLA](https://youtu.be/BMSp1WDqtpI) · 16:28
+- [Fast 3D printing is bad for Strength! (and how to fix it!)](https://youtu.be/qBvTWFEd7rk) · 15:11
+- [PET Bottle Recycling: Waste to 3D Printing Filament](https://youtu.be/1yIe1Pp_Nrg) · 17:37
+- [Heated Chambers: Game-Changer for 3D Prints?](https://youtu.be/WrQiUL0jAzc) · 12:06
+- [Brick Layers - Why did no one do this before?](https://youtu.be/5hGm6cubFVs) · 11:18
+- [Why does Nobody Cure their Resin 3D Prints like this? (40% more strength)](https://youtu.be/886X2geCRrA) · 13:11
+- [Why aren't more people 3D Printing this Indestructable Filament?](https://youtu.be/4InFd5DoZa4) · 28:03
+- [Exploring Brick Layers in OrcaSlicer](https://youtu.be/dDgA51zdfLc) · 14:20
+- [Everyone gets this Wrong when 3D Printing Carbon Fiber Nylon](https://youtu.be/u8dIpwd6tzo) · 21:55
+- [Stop Printing Flat: The 45° Secret for Stronger Parts](https://youtu.be/7aJ4dDyyf20) · 17:05
+- [Are Our Heat-Set Insert Datasheets Wrong?](https://youtu.be/B5g7R53hcH4) · 18:29
+
+## 3D Printing Tips (43)
+https://www.youtube.com/playlist?list=PLEOQTmIWJ_rmPCnfJVOpkdIAhrOk6QppZ
+
+- [E3D Silicone Sock on Original Prusa i3 MK2 + PID Tuning](https://youtu.be/4NlPzp05VwY) · 7:28
+- [HOW TO: Timelapse Camera for Original Prusa i3 MK2 using OctoPrint](https://youtu.be/9ZlVfT-A74E) · 4:55
+- [Filament DUST FILTER - Prusa i3 MK2 UPGRADE](https://youtu.be/hgtdU4EAFJI) · 2:57
+- [Avoiding Underextrusion and Artefacts - Quick Tip #001](https://youtu.be/KY2YflLECM4) · 1:23
+- [Why a Filament Oiler ruins the Strength of your 3D Prints](https://youtu.be/6lCiXvYzy48) · 3:57
+- [Silencing the Prusa i3 MK2 & Horrible Vibrations](https://youtu.be/OnfYA5QLA84) · 5:13
+- [Prusa i3 MK2 - Practical Vibration Analysis](https://youtu.be/Ws1JfHl3Y0o) · 6:28
+- [Filament Oilers Revisited #1 - not as bad as I thought!](https://youtu.be/yY7ZrVE8eks) · 4:45
+- [Printing PLA at 265°C? How does printing temperature affect strength?](https://youtu.be/mwS_2R2mIvo) · 10:10
+- [3D printed threads - 3 ways to model them in Fusion 360](https://youtu.be/1nhcKn7Kt8w) · 18:03
+- [Multi TONE 3D printing with ANY 3D printer!](https://youtu.be/iT4hMpj-2TM) · 9:44
+- [Anet E10 Review - Horrible engineering but decent prints!](https://youtu.be/JGF6QbaXpiM) · 15:01
+- [Use your CR-10 the right way: BIG parts with a BIG nozzle!](https://youtu.be/ChaqTSzrYjI) · 7:50
+- [Quick-fixing a broken PEI print bed || Original Prusa i3 MK2](https://youtu.be/8tf5RqTQXQg) · 3:51
+- [Clean a DIRTY nozzle with 3dklean filament - It works!](https://youtu.be/LtyiM_ZP7Kg) · 5:01
+- [Let's take a look at the $110 TronXY X1 3D PRINTER - It printed my 3D scan very well!](https://youtu.be/wPunqIKEdCg) · 5:59
+- [CR-10 UPGRADE - GUIDE on flashing Bootloader and Custom Firmware for the E3D Titan Aero Upgrade](https://youtu.be/5B_NnCcXLtc) · 7:57
+- [Filament Dry Box || How to properly store and 3D print Nylon, PC, TPU, PVA...](https://youtu.be/WEFtUKGAd7k) · 6:46
+- [INFILL pattern and SHELLS - How to get the maximum STRENGTH out of your 3D prints?](https://youtu.be/AmEaNAwFSfI) · 9:54
+- [Understand WHY 3D prints WARP - Simple explanation with experiment!](https://youtu.be/HNAtHl6kB7Y) · 1:38
+- [Tevo Tarantula DUAL EXTRUDER: Review & introduction to MULTI COLOR 3D PRINTING](https://youtu.be/e4QGjUPvmT0) · 11:19
+- [THE FEATURE I've been wanting for YEARS is finally here!](https://youtu.be/ANfOr2F79LQ) · 5:13
+- [HOW MUCH abrasive filaments damage your nozzle!](https://youtu.be/uvlMeTnjriQ) · 16:08
+- [(How) I finally got rid of these blobs!](https://youtu.be/Hvw3DrVAeTA) · 7:47
+- [How fast can your hotend print?](https://youtu.be/0xRtypDjNvI) · 10:04
+- [FASTER 3D printing of face shields - from 5h to 1h!](https://youtu.be/_bt1UZAnxnA) · 10:53
+- [Vacuum VS Dehydrator! What's the best way to dry filament?](https://youtu.be/eqQRN9TUw08) · 17:07
+- [Seriously the BEST $2 3D printer upgrade!](https://youtu.be/y08v6PY_7ak) · 15:53
+- [PID vs Bang-Bang Temperature Control](https://youtu.be/9JyydfcOcD0) · 10:31
+- [Texturing 3D Prints for Strength!](https://youtu.be/3-ygdNQThAs) · 10:14
+- [High Speed Printing: Hot End, Temperatures, Silicone Sock and Materials](https://youtu.be/hSWjlf5aNIU) · 15:01
+- [HOW TO: Resume a failed 3D print!](https://youtu.be/-wjE8eDiKWg) · 11:15
+- [Learn G-Code for 3D Printing](https://youtu.be/2TByiMNduss) · 12:39
+- [(HOW) I fixed the Ugly Layers on my 3D Printer](https://youtu.be/a3oQy6v3MrA) · 10:50
+- [Easy Hotend Benchmark for FAST PRINTING Profiles](https://youtu.be/lBi0-NotcP0) · 15:54
+- [Volcano is Obsolete: Just use Nuts!](https://youtu.be/_Soz8z-vAIw) · 13:30
+- [Transparent FDM 3D Prints are Clearly Stronger!](https://youtu.be/9qb25Gi4Jv0) · 18:03
+- [Revolutionary Arc Overhangs are now in PrusaSlicer*](https://youtu.be/TGa_KvKLDR8) · 11:20
+- [The Best Filament Connector but you can't Buy it (right now)](https://youtu.be/Y727J5JBGbk) · 12:58
+- [Don’t use desiccant bags unless you do this!](https://youtu.be/6tHInlFfMcM) · 25:25
+- [We made the FIRST Insert EXTRACTOR!](https://youtu.be/abA5hrbXfBw) · 5:02
+- [The Beginner 3D Printing Guide I Wish I Had](https://youtu.be/B84CgaPdixc) · 14:48
+- [Stop Using Fuzzy Skin - I made something better!](https://youtu.be/rTBkjR7JvzI) · 14:12
+
+## Tutti i video (dal più recente)
+
+- [Bambu Lab P3C Review: Half the Price, Almost as Good!](https://youtu.be/_JglpJQn95Q) · 34:35
+- [The Prusa INDX Is a Mess… But I Love It!](https://youtu.be/uBuj87HsWt0) · 20:56
+- [Bambu Lab Finally Built the Toolchanger We Wanted!](https://youtu.be/V3X8Xe5W04g) · 35:46
+- [3D Scanning Will Never Be the Same Again! (feat. Elegoo M1 Ultra)](https://youtu.be/meBi616y1mg) · 24:49
+- [This Resin 3D Printer Changed My Mind!](https://youtu.be/KNnA05QYKB0) · 28:52
+- [Why did Nobody Make this Before? SUNLU i10 Dry Cabinet](https://youtu.be/bYWatIh1LzQ) · 31:42
+- [I Tested Two 3D Scanners: One Is Simply Better!](https://youtu.be/6Pe7mMFp9Go) · 35:13
+- [I Automated Pressure Advance Using a Bed-Leveling Sensor](https://youtu.be/sHLGrTBLxLg) · 21:30
+- [Half a Million Views Later… BumpMesh Is Way Better](https://youtu.be/Y_vkCFwDIBY) · 8:34
+- [Is This Laser the 3D Printing Solution We Needed?](https://youtu.be/jA-E5CGcBxI) · 31:54
+- [Bambu A2L: My Honest Review After 400 Hours](https://youtu.be/r1y09JIcrNE) · 36:15
+- [Bambu Lab X2D Review: Affordable Dual-Nozzle Printing, with a Catch](https://youtu.be/NTSp5zFRX0I) · 26:59
+- [Stop Using Fuzzy Skin - I made something better!](https://youtu.be/rTBkjR7JvzI) · 14:12
+- [Are Our Heat-Set Insert Datasheets Wrong?](https://youtu.be/B5g7R53hcH4) · 18:29
+- [Anti-Aliasing for FDM 3D Printing Is Finally Here (Micro-Non-Planar Printing)](https://youtu.be/0Hi9lBjZGIM) · 16:35
+- [The Beginner 3D Printing Guide I Wish I Had](https://youtu.be/B84CgaPdixc) · 14:48
+- [The FibreSeeker 3 brings Continuous Fiber Printing to Consumers!](https://youtu.be/dQp7yz6fzH0) · 11:32
+- [The H2C Review: Better Than a Toolchanger?](https://youtu.be/MOW6p-oSJxQ) · 25:35
+- [What Prusa Got Right (and Wrong) with the New CORE One L](https://youtu.be/zR0F1lTVtSI) · 22:19
+- [CORE One L, RFID & Silicone: FIVE Big Reveals from Prusa Day 2025!](https://youtu.be/dXPF_QrMdxU) · 6:37
+- [Stop Printing Flat: The 45° Secret for Stronger Parts](https://youtu.be/7aJ4dDyyf20) · 17:05
+- [The P2S Is the Upgrade No One Expected – But Everyone Wanted!](https://youtu.be/a1p7p1ATP9Q) · 16:40
+- [This FREE AI Tool Auto-Generates Gridfinity Bins!](https://youtu.be/e3EhJJlWwws) · 13:36
+- [Bambu Lab H2S – The XL Printer Everyone Asked For](https://youtu.be/_Rz2bLijW8o) · 20:13
+- [Everyone gets this Wrong when 3D Printing Carbon Fiber Nylon](https://youtu.be/u8dIpwd6tzo) · 21:55
+- [Cow Poop Filament is NOT as BAD as you Think!](https://youtu.be/GmUPN2Nww6Q) · 24:45
+- [This Plate Embosses Your Logo Into Every 3D Print](https://youtu.be/hgOzJW-heT8) · 21:57
+- [Exploring Brick Layers in OrcaSlicer](https://youtu.be/dDgA51zdfLc) · 14:20
+- [Are 3D Printed Shoes Worth It?](https://youtu.be/4id0-vvu-u0) · 26:46
+- [Why is the Bambu Lab H2D not bigger?](https://youtu.be/dGP-pr3tEts) · 1:50:57
+- [I Tested the Bambu Lab H2D – And It’s More Than I Expected…](https://youtu.be/dYJNZ4euuFk) · 34:31
+- [The Best 3D Printed Organizers for your Workshop](https://youtu.be/RyDUATvnfA0) · 18:05
+- [Flat to Folded: The Science of Shape-Shifting 3D Prints](https://youtu.be/5rnD4DyFmNs) · 18:43
+- [X1 vs XL: AMS vs Toolchanger - What's better?](https://youtu.be/oO8XnWPwyjA) · 27:48
+- [Prusa CORE One Hands-On: Prusa’s Redemption?](https://youtu.be/2LipRRwy_Ms) · 26:32
+- [We made the FIRST Insert EXTRACTOR!](https://youtu.be/abA5hrbXfBw) · 5:02
+- [12 3D Printing Innovations at FORMNEXT 2024](https://youtu.be/GocP5EajSRM) · 22:09
+- [This was Long Overdue.](https://youtu.be/sn-6_JQX5Wk) · 27:55
+- [Don’t use desiccant bags unless you do this!](https://youtu.be/6tHInlFfMcM) · 25:25
+- [Your 3D Scans Suck? Try this! (feat. Creality Raptor)](https://youtu.be/IOiQwhGSrJc) · 24:25
+- [The Best Filament Connector but you can't Buy it (right now)](https://youtu.be/Y727J5JBGbk) · 12:58
+- [Why aren't more people 3D Printing this Indestructable Filament?](https://youtu.be/4InFd5DoZa4) · 28:03
+- [Affordable SLS 3D Printing! Is Micronics Machine for You?](https://youtu.be/qWtcxYk0LCA) · 20:23
+- [I tried Injection Molding using a 3D Printer!](https://youtu.be/4xXs9go-Ieg) · 18:27
+- [3D Printed Mods: Revolutionizing Gaming for Everyone](https://youtu.be/Aklj7mIf6cU) · 5:12
+- [The Affordable Micro Shredder for 3D Printing Waste - RMRRF2024](https://youtu.be/vEFb7B1Xozg) · 31:35
+- [3D Prints Outside for 7 years: What happened? RMRRF2024](https://youtu.be/jkdXbqaRQV4) · 29:36
+- [I made custom 3D printing filament with my Logo inside!](https://youtu.be/CQ-N1fr4N0w) · 18:16
+- [Can you 3D Print with Hot Glue?](https://youtu.be/alwsRqh5W8M) · 19:29
+- [Why does Nobody Cure their Resin 3D Prints like this? (40% more strength)](https://youtu.be/886X2geCRrA) · 13:11
+- [Solid-State Dehumidifier: The Ultimate Filament Dry Box](https://youtu.be/n7EWexck8NE) · 17:26
+- [Brick Layers - Why did no one do this before?](https://youtu.be/5hGm6cubFVs) · 11:18
+- [Calibration Cubes: More Harm Than Good?](https://youtu.be/H7OsnMLDIMw) · 16:11
+- [From Disposable to Printable: Recycling Cutlery Works?](https://youtu.be/nQ0UyWKafAw) · 15:37
+- [Bambu Lab A1 Review: Game-Changer or Hype?](https://youtu.be/IfQuG44kjMQ) · 15:49
+- [Recycling Failed 3D Prints with a DIY Filament Extruder: Artme3D](https://youtu.be/BT04glGDjB4) · 20:10
+- [14 3D Printing Innovations in 18 minutes: Formnext 2023](https://youtu.be/TonaN-duEh4) · 18:35
+- [High Temperature & 5-Axis Printing: Vision Miner 22 IDEX V2 at Formnext 2023](https://youtu.be/XHemi4Ptx40) · 23:17
+- [MINGDA's giant 1000x1000x1000 mm 3D Printer at Formnext 2023 #AD](https://youtu.be/mUqdFBS1rGc) · 6:47
+- [Turning 3D Print Waste into New Filament!](https://youtu.be/O6d1RKYapFI) · 12:48
+- [Heated Chambers: Game-Changer for 3D Prints?](https://youtu.be/WrQiUL0jAzc) · 12:06
+- [Bambu Lab's NEW A1 Mini and why they didn't release an X1 XL!](https://youtu.be/7pFtbybLlk0) · 1:13:54
+- [PET Bottle Recycling: Waste to 3D Printing Filament](https://youtu.be/1yIe1Pp_Nrg) · 17:37
+- [Inside OpenSauce 2023: Makers Unite!](https://youtu.be/e0SZudiHuJg) · 14:52
+- [My Prusa MK4 is now clearly better!](https://youtu.be/t5b2JURmNTA) · 12:05
+- [Egg Drop Revolution: The Smartest Egg Ever!](https://youtu.be/sPxCtMUTuiI) · 19:10
+- [3D Printing Resistors, Fibers & Coffee - Utility Research Lab](https://youtu.be/Oeqvo2c28_c) · 9:48
+- [3D Printed, DIY "Interlocking Bricks": PrintABlok](https://youtu.be/4SyOXYJGad8) · 5:52
+- [E3D made an impressive HIGH FLOW nozzle!](https://youtu.be/ZgIlSpb-A2Y) · 16:25
+- [10 AMAZING 3D Printing Projects: Rocky Mountain RepRap Festival 2023](https://youtu.be/ZXg_Ml6xJGU) · 14:22
+- [Should you buy a NEW Prusa MK4 in 2023 or rather a Bambu Lab X1/P1P?](https://youtu.be/XrqRXyVw8KI) · 18:25
+- [Fast 3D printing is bad for Strength! (and how to fix it!)](https://youtu.be/qBvTWFEd7rk) · 15:11
+- [Revolutionary Arc Overhangs are now in PrusaSlicer*](https://youtu.be/TGa_KvKLDR8) · 11:20
+- [Glow in the Dark Filament for 3D Printing](https://youtu.be/ODQoQd-0ky8) · 13:00
+- [I tried to find the Strongest Filament Extruder.](https://youtu.be/SRyUhA_hCXE) · 20:32
+- [Myth Busting: Color vs Strength in PLA](https://youtu.be/BMSp1WDqtpI) · 16:28
+- [Impressive 3D Printing Technology at FORMNEXT 2022](https://youtu.be/8k89c2iSU60) · 11:45
+- [$2 Aliexpress Knock-Off better than Original?](https://youtu.be/20K4d8jLTq8) · 14:55
+- [Arc Overhangs make Supports Obsolete!](https://youtu.be/B0yo-o47688) · 9:00
+- [The Best 3D Printer of 2022 got Stripped Down to make it Cheaper!](https://youtu.be/SzDh8POv1kc) · 12:29
+- [Conical Slicing: A different angle of 3D printing](https://youtu.be/1i-1TEdByZY) · 14:51
+- [Mastering Heat-Set Inserts in Resin 3D Prints](https://youtu.be/4nbvU2kGzxc) · 14:34
+- [Impressive 4-Axis Non-Planar 3D Printing](https://youtu.be/7LRWuccMGjc) · 14:07
+- [Should you build a VORON 2.4 in 2023? (LDO Kit Review)](https://youtu.be/nik-HCeOSB8) · 23:20
+- [Transparent FDM 3D Prints are Clearly Stronger!](https://youtu.be/9qb25Gi4Jv0) · 18:03
+- [Perfect Layer Adhesion if you Brush Solvent onto every Layer of your Print?](https://youtu.be/YzZqJtEOWjE) · 14:16
+- [Volcano is Obsolete: Just use Nuts!](https://youtu.be/_Soz8z-vAIw) · 13:30
+- [Minimalistic CNC Router makes incredible parts! #MRRF2022](https://youtu.be/eN3LsQfmXSo) · 5:40
+- [The Toolchanger that ROTATES! #MRRF2022](https://youtu.be/xXM4liUgNNU) · 4:41
+- [3D Printed Color Images! #MRRF2022](https://youtu.be/ULK1XiMbelU) · 6:36
+- [The Mostly Printed 3D Printer! #MRRF2022](https://youtu.be/T5mJus0-5e0) · 4:06
+- [Seriously NEXT LEVEL - Bambulab X1 Carbon (3D printer)](https://youtu.be/wKGIdjCsy-E) · 19:13
+- [Strength Test:  3D Prints VS Wood](https://youtu.be/chCmwSdQzcE) · 17:32
+- [Everything about Extruder Pre-Tension!](https://youtu.be/5UEUFDP8M30) · 14:59
+- [1 Printer for Everything? WhamBam MUTANT V2 Tool Swapping System](https://youtu.be/DygVZ41wZuI) · 15:10
+- [Easy Hotend Benchmark for FAST PRINTING Profiles](https://youtu.be/lBi0-NotcP0) · 15:54
+- [E3D Revo™ is great BUT has a dirty secret! (REVIEW)](https://youtu.be/DdZlBiFajWE) · 22:22
+- [Mekanika EVO-S CNC Router REVIEW - Great CNC for Beginners (with money)](https://youtu.be/nJAPUVgmCrE) · 17:35
+- [NON-PLANAR 3D Printing by BENDING G-Code](https://youtu.be/0XaaUXOwzTs) · 11:58
+- [I put PLA 3D Prints in my Compost and this happened](https://youtu.be/tavrkWrazWI) · 17:27
+- [HOW STRONG is PET Bottle Filament?](https://youtu.be/N06FWr06iOI) · 12:30
+- [Do High Flow Nozzles MIX Dual Color Filament?](https://youtu.be/RrIzzSfuSMs) · 10:39
+- [Volcano is Dead, long Live Volcano! DIY High Flow Adapter](https://youtu.be/TdndOILeaIo) · 16:44
+- [I HATED my Cetus – Now I ❤ it! Mellow FLY RepRapFirmware conversion](https://youtu.be/WcPyujDF2eU) · 13:16
+- [2 Colors in 1 - Unique Co-Extrusion Filament!](https://youtu.be/Y5EC_qRTojE) · 9:04
+- [My High Flow Nozzle is better than a Volcano hotend!](https://youtu.be/RWDErj-pE1c) · 16:29
+- [MICRO 3D Printing with a 0.1 mm nozzle](https://youtu.be/ngpw0ojHODA) · 14:11
+- [Does This make Volcano Hotends Obsolete? Bondtech CHT Review](https://youtu.be/UNJdv5bFGOg) · 15:42
+- [(HOW) I fixed the Ugly Layers on my 3D Printer](https://youtu.be/a3oQy6v3MrA) · 10:50
+- [I made COFFEE 3D Printing FILAMENT](https://youtu.be/zTu9zhU3Xck) · 14:01
+- [Learn G-Code for 3D Printing](https://youtu.be/2TByiMNduss) · 12:39
+- [HOW TO: Resume a failed 3D print!](https://youtu.be/-wjE8eDiKWg) · 11:15
+- [Recycling all my 3DBenchys into new Filament](https://youtu.be/Dwlr2yKlq6w) · 15:18
+- [Extruding PLA Filament at Home](https://youtu.be/iRGTwhGRP1Y) · 14:04
+- [Prusament PC Blend - The strongest material I tested!](https://youtu.be/onjT1Y7oFuU) · 14:59
+- [PCTG - The Isotropic 3D Printing Filament?](https://youtu.be/-FtnXYDi7z0) · 12:11
+- [High Speed Printing: Hot End, Temperatures, Silicone Sock and Materials](https://youtu.be/hSWjlf5aNIU) · 15:01
+- [Texturing 3D Prints for Strength!](https://youtu.be/3-ygdNQThAs) · 10:14
+- [Reviving my BROKEN PRUSA with NEW Duet 3 Mini](https://youtu.be/o8xP53y3T2U) · 14:51
+- [PID vs Bang-Bang Temperature Control](https://youtu.be/9JyydfcOcD0) · 10:31
+- [Mini, Fast & Open-Source Core XY - The VORON 0](https://youtu.be/4VSu_gG-nlk) · 19:26
+- [Bi-Metallic Heat Breaks - A (R)Evolution?!](https://youtu.be/xAiUZ7HDhdM) · 15:26
+- [Snapmaker 2.0 REVIEW - All-Metal 3D Printer/Laser Cutter/CNC Router](https://youtu.be/GKvM4__33JU) · 20:12
+- [Nozzle Cam - A new perspective on 3D Printing](https://youtu.be/MZROg5rd6AM) · 49:47
+- [There is MORE to this HOOK than you think! (Multi-Material 3D Printing)](https://youtu.be/K7LDY7EJKFU) · 8:48
+- [Stronger 3D prints at higher temperatures? (strength test!)](https://youtu.be/M3bwJx8ZkMA) · 11:38
+- [Super Soft TPU by FOAMING! - colorFabb varioShore TPU](https://youtu.be/PtYaaBtm3XQ) · 16:08
+- [Can you 3D Print with Trimmer Line?!](https://youtu.be/XsrkFIuQEZM) · 14:26
+- [FLUX Beamo REVIEW - Compact 30W CO2 Laser Cutter](https://youtu.be/2MUj6ymrVgY) · 14:21
+- [The STRENGTH of 3D prints REMELTED in SALT](https://youtu.be/DyAKtS1b3SQ) · 19:07
+- [FLSUN Q5 REVIEW - A 90% great machine!](https://youtu.be/Xa2WcILEua8) · 11:53
+- [Triple (x3) your Layer Strength by Annealing 3D Prints in Plaster!](https://youtu.be/bG8dlxTX3AI) · 15:00
+- [The strongest hook wins a $1,000 3D printer! 💪](https://youtu.be/lCrJTBTr3Fs) · 8:13
+- [How much STRONGER is PLA+ really?](https://youtu.be/uAoZCpXoPWo) · 12:29
+- [PC-Core ABS - WARP-FREE annealing with Ingenious Dual-Material Filament](https://youtu.be/z3aUGmfnmIg) · 16:24
+- [Mini Lathe Project: 3D Printer Nozzle](https://youtu.be/Zi5gA_tDE4Y) · 16:14
+- [Creality CR-6 SE - The NEW (over)hyped Kickstarter 3D printer?](https://youtu.be/l4NmVe8hCZU) · 10:01
+- [HELICOIL®, Threaded Insert or Embedded Nut in 3D Prints?](https://youtu.be/2wRc1KbEAU8) · 15:57
+- [Seriously the BEST $2 3D printer upgrade!](https://youtu.be/y08v6PY_7ak) · 15:53
+- [Flexible Bed VS Touchscreen & Silent Drivers - Which is the BETTER budget 3D Printer? (2020)](https://youtu.be/jltIgHJZZ0s) · 17:41
+- [Vacuum VS Dehydrator! What's the best way to dry filament?](https://youtu.be/eqQRN9TUw08) · 17:07
+- [FASTER 3D printing of face shields - from 5h to 1h!](https://youtu.be/_bt1UZAnxnA) · 10:53
+- [Does 70% IPA reduce the strength of 3D prints?](https://youtu.be/txrXX0CQHhU) · 14:32
+- [Building a Hand Cranked Shredder for Recycling Plastics 💪](https://youtu.be/HsKYVhCVPV0) · 11:31
+- [How fast can your hotend print?](https://youtu.be/0xRtypDjNvI) · 10:04
+- [A 4th dimension for 3D prints - Colorfabb Light-Weight, foaming PLA](https://youtu.be/2tmgzwgi2UI) · 16:55
+- [The BEST 3D printing material? Comparing PLA, PETG & ASA (ABS) - feat. PRUSAMENT by Josef Prusa](https://youtu.be/ycGDR752fT0) · 17:13
+- [(How) I finally got rid of these blobs!](https://youtu.be/Hvw3DrVAeTA) · 7:47
+- [Gradient Infill - NEW efficient infill for 3D prints!](https://youtu.be/hq53gsYREHU) · 14:08
+- [STRONGER 3D Prints with GLUE? (and CARBON FIBERS)](https://youtu.be/wN1AFG08P28) · 13:55
+- [Threaded Inserts for 3D Prints - Cheap VS Expensive 💰](https://youtu.be/G-UF4tv3Hvc) · 11:48
+- [BIG nozzles - HOW they (can) make your 3D prints STRONGER](https://youtu.be/QfASQ8VgAbk) · 13:23
+- [$320 Linear Rail 3D Printer - Sapphire Pro REVIEW (Two Trees)](https://youtu.be/z1PBVe-mlWw) · 14:43
+- [Extrusion Width - The magic parameter for strong 3D prints?](https://youtu.be/9YaJ0wSKKHA) · 14:13
+- [Strong 3D prints through ANNEALING, but... Part 1: PLA](https://youtu.be/dOzVuoBP9gY) · 14:15
+- [My 3D Printed Transparent SNES Controller is a Clear Upgrade!](https://youtu.be/iNqCLwoMBCk) · 13:13
+- [The King of 3D printing materials? Polymaker PolyMax PC REVIEW](https://youtu.be/tXLroVcw1MQ) · 13:46
+- [MUCH STRONGER 3D prints due to LESS COOLING! Testing PLA & PETG](https://youtu.be/Bl2ESvtBiLo) · 16:11
+- [Design & Cast your own Hotend Silicone Socks!](https://youtu.be/O5UiXky85hA) · 16:28
+- [3D Printed PLA Gear after 2 Years? - Spur Gear Tool in Fusion360](https://youtu.be/vuJmWKsCYcU) · 22:14
+- [Stronger 3D prints with Vapor Smoothing?](https://youtu.be/yJHcoFY4er8) · 11:01
+- [HOW MUCH abrasive filaments damage your nozzle!](https://youtu.be/uvlMeTnjriQ) · 16:08
+- [PERFECTLY sharp knifes! 3D PRINTED sharpening tool 🍴](https://youtu.be/IM2il-zT2fA) · 9:41
+- [Which LAYER HEIGHT gives you the STRONGEST 3D prints?](https://youtu.be/fbSQvJJjw2Q) · 13:33
+- [STRONG parts from a Resin 3D Printer? Testing TOUGH Engineering Resin!](https://youtu.be/Yjm7aRKISMI) · 11:06
+- [Threaded Inserts in 3D Prints - How strong are they?](https://youtu.be/iR6OBlSzp7I) · 11:38
+- [I almost fried my new CPU because I overestimated my 3D print.](https://youtu.be/nzRb4owDffY) · 10:54
+- [Fully OPEN SOURCE Universal Test Machine!](https://youtu.be/uvn-J8CbtzM) · 19:30
+- [Load dependent Infill placement: Smart Infill for FDM 3D prints!](https://youtu.be/q0YsC53mFvY) · 18:15
+- [Wasted potential!? DREMEL 3D45 + all materials - FULL REVIEW](https://youtu.be/nDQjFuyWY38) · 17:10
+- [Prusa MK2.5 UPGRADE kit - Worth the price & effort?](https://youtu.be/Ktzbq6OcWbw) · 8:49
+- [Nano Diamond PLA filament REVIEW - Tiamet3D μltra diamond PLA+](https://youtu.be/OKryzuUQ5JM) · 8:07
+- [Recycle your failed 3D prints! Make new filament at home.](https://youtu.be/vqWwUx8l_Io) · 9:03
+- [How I built myself a CNC router - from WOOD.](https://youtu.be/smIi4zrfatw) · 11:07
+- [Which is the MOST RIGID 3D printing material?](https://youtu.be/te0Wwf7Dxj4) · 8:08
+- [3D printing Polypropylene (PP) filament - FormFutura Centaur PP™ REVIEW](https://youtu.be/yRw2mC_6A00) · 8:23
+- [SIMULATION in FUSION 360: IMPROVE the STRENGTH of your 3D prints!](https://youtu.be/LBZAH5RMR2c) · 21:38
+- [What is TOUGH PLA?! Testing AzureFilm Strongman™ PLA](https://youtu.be/to3OxYR_o1I) · 6:27
+- [WHY you NEED TO DRY your FILAMENTS!](https://youtu.be/FAXUjZZER5E) · 10:41
+- [TESTING 3D printed INFILL PATTERNS for their STRENGTH](https://youtu.be/upELI0HmzHc) · 8:35
+- [Machining a Compression Test Jig for 3D printed Infill Pattern Testing](https://youtu.be/sYagCo6IMJw) · 9:06
+- [3D PRINTING with CARBON FIBERS - ColorFabb XT-CF20 REVIEW](https://youtu.be/LTmuwfyYUJQ) · 7:55
+- [THE FEATURE I've been wanting for YEARS is finally here!](https://youtu.be/ANfOr2F79LQ) · 5:13
+- [Topology Optimizing and Machining a new PRINTBED for the TEVO Tarantula](https://youtu.be/AHSTbaduXUM) · 11:23
+- [HOW TO 3D PRINT your own RC AIRPLANE](https://youtu.be/Ztygn--BsjI) · 14:07
+- [Tevo Tarantula DUAL EXTRUDER: Review & introduction to MULTI COLOR 3D PRINTING](https://youtu.be/e4QGjUPvmT0) · 11:19
+- [TUTORIAL: Topology Optimization in Fusion 360 – 3D printing filament spool holder](https://youtu.be/hAGFkWkqocI) · 23:36
+- [3D printed AIRPLANE - Messerschmitt Bf 109 || PART 2 - Which GLUE to choose?](https://youtu.be/JSff8OMRHtw) · 8:07
+- [Tough NYLON: Polymakers NEW PolyMide CoPA - REVIEW](https://youtu.be/Q_i-57SEGlo) · 8:57
+- [Understand WHY 3D prints WARP - Simple explanation with experiment!](https://youtu.be/HNAtHl6kB7Y) · 1:38
+- [3D printed AIRPLANE - Messerschmitt Bf 109 || PART 1 - Tuning print settings](https://youtu.be/aiGDBNJYTy4) · 9:13
+- [3D PRINTS at LOW temperatures - How PLA, PETG, ABS, PA & PC perform at -20°C! (surprising results!)](https://youtu.be/w0JVXvSSEWs) · 9:01
+- [INFILL pattern and SHELLS - How to get the maximum STRENGTH out of your 3D prints?](https://youtu.be/AmEaNAwFSfI) · 9:54
+- [Filamentive bioPC - eco-friendly POLYCARBONATE filament REVIEW](https://youtu.be/FtTQO0qnQ4Q) · 6:59
+- [Filament Dry Box || How to properly store and 3D print Nylon, PC, TPU, PVA...](https://youtu.be/WEFtUKGAd7k) · 6:46
+- [PolyLite PLA - Polymakers everyday use PLA filament || Review & Strength Test](https://youtu.be/BN0vFFr8xgE) · 5:43
+- [CR-10 with Direct Extruder - Install an E3D Titan Aero for more productivity](https://youtu.be/Qg6KsQH2pC8) · 11:07
+- [CR-10 UPGRADE - GUIDE on flashing Bootloader and Custom Firmware for the E3D Titan Aero Upgrade](https://youtu.be/5B_NnCcXLtc) · 7:57
+- [UV resistent alternative to ABS? - Plastika Trček ASA filament REVIEW](https://youtu.be/M0tYr2JH_Do) · 5:19
+- [Let's take a look at the $110 TronXY X1 3D PRINTER - It printed my 3D scan very well!](https://youtu.be/wPunqIKEdCg) · 5:59
+- [Clean a DIRTY nozzle with 3dklean filament - It works!](https://youtu.be/LtyiM_ZP7Kg) · 5:01
+- [Carving a HALLOWEEN pumpkin - The engineer's way!](https://youtu.be/D09SKTfwYuw) · 4:27
+- [UPGRADE your CR-10 with an E3D VOLCANO hotend || Print with 1.2mm nozzles!](https://youtu.be/mdj4UXfna7g) · 8:48
+- [Quick-fixing a broken PEI print bed || Original Prusa i3 MK2](https://youtu.be/8tf5RqTQXQg) · 3:51
+- [HOW MUCH do 3D printed parts really COST?](https://youtu.be/ffg9dArNfCg) · 8:53
+- [Use your CR-10 the right way: BIG parts with a BIG nozzle!](https://youtu.be/ChaqTSzrYjI) · 7:50
+- [10k Copper YouTube Play Button - Copper plating 3D prints + #giveaway](https://youtu.be/LzecGg5zXyw) · 9:30
+- [3D PRINTED Moka Pot - Brewing real coffee with Formfutura Volcano PLA](https://youtu.be/OzfXVH59LjM) · 7:48
+- [Anet E10 Review - Horrible engineering but decent prints!](https://youtu.be/JGF6QbaXpiM) · 15:01
+- [Practical 3D printing - Bike chain guard printed in AprintaPro's PC-ABS](https://youtu.be/0ho4c4HgjMY) · 17:35
+- [Multi TONE 3D printing with ANY 3D printer!](https://youtu.be/iT4hMpj-2TM) · 9:44
+- [3D printed threads - 3 ways to model them in Fusion 360](https://youtu.be/1nhcKn7Kt8w) · 18:03
+- [What's the temperature resistance of annealed PLA, PETG and ABS?](https://youtu.be/vLrISrkg46g) · 11:33
+- [3D Printing with PETG - How does the printing temperature affect strength? || Setup & Tips](https://youtu.be/qif070PErNU) · 8:27
+- [Practical 3D Printing - Thin structures in Fusion 360 & annealing PLA](https://youtu.be/td7n2XA4Uvk) · 10:32
+- [Printing PLA at 265°C? How does printing temperature affect strength?](https://youtu.be/mwS_2R2mIvo) · 10:10
+- [Practical 3D Printing - Vacuum Wall Mount Adapter](https://youtu.be/FnEpJvMhCu8) · 25:00
+- [Painting Easter Eggs - The Engineer's Way](https://youtu.be/oB-a9g6yQhE) · 4:03
+- [1000 Subscribers Giveaway - Announcing the Winners](https://youtu.be/n2VHoM8TQ4A) · 3:58
+- [3D Printed Gear Repair with Fusion 360 - Practical 3D Printing](https://youtu.be/rHim8AVU9qw) · 19:07
+- [Filament Oilers Revisited #1 - not as bad as I thought!](https://youtu.be/yY7ZrVE8eks) · 4:45
+- [MACHINING a WOODEN YouTube Play Button - 1000 subscribers giveaway](https://youtu.be/P9oua4Q0EWw) · 5:49
+- [Prusa i3 MK2 - Practical Vibration Analysis](https://youtu.be/Ws1JfHl3Y0o) · 6:28
+- [Silencing the Prusa i3 MK2 & Horrible Vibrations](https://youtu.be/OnfYA5QLA84) · 5:13
+- [Making a T-Bone Shaped Steak Board || From CAD to reality](https://youtu.be/pR0q4oT_36s) · 7:57
+- [Why a Filament Oiler ruins the Strength of your 3D Prints](https://youtu.be/6lCiXvYzy48) · 3:57
+- [Avoiding Underextrusion and Artefacts - Quick Tip #001](https://youtu.be/KY2YflLECM4) · 1:23
+- [Filament DUST FILTER - Prusa i3 MK2 UPGRADE](https://youtu.be/hgtdU4EAFJI) · 2:57
+- [CANDY Strength Test - 100 subscribers celebration](https://youtu.be/PyS7TiHAKLY) · 1:54
+- [Prusa PLA - Filament Strength Test](https://youtu.be/Dbt4IMCZYPQ) · 1:59
+- [HOW TO: Timelapse Camera for Original Prusa i3 MK2 using OctoPrint](https://youtu.be/9ZlVfT-A74E) · 4:55
+- [Filament Strength Testing: E3D spoolWorks Edge - How strong is it?](https://youtu.be/mIv507btE08) · 4:47
+- [E3D Silicone Sock on Original Prusa i3 MK2 + PID Tuning](https://youtu.be/4NlPzp05VwY) · 7:28

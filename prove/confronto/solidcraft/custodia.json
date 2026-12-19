@@ -1,0 +1,872 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pcb_L",
+    "expression": "65 mm",
+    "comment": "lunghezza scheda"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pcb_W",
+    "expression": "30 mm",
+    "comment": "larghezza scheda"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pcb_T",
+    "expression": "1.6 mm",
+    "comment": "spessore scheda"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "comp_h",
+    "expression": "6 mm",
+    "comment": "altezza componenti sopra scheda"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "top_clear",
+    "expression": "2 mm",
+    "comment": "aria sopra i componenti"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "gap",
+    "expression": "1 mm",
+    "comment": "gioco scheda-parete"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall",
+    "expression": "2 mm",
+    "comment": "parete"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "floor_t",
+    "expression": "2 mm",
+    "comment": "fondo"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "r_out",
+    "expression": "3 mm",
+    "comment": "raccordo spigoli verticali"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "so_h",
+    "expression": "4 mm",
+    "comment": "altezza colonnine"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "so_d",
+    "expression": "6 mm",
+    "comment": "diametro colonnine"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pilot_d",
+    "expression": "2.2 mm",
+    "comment": "foro autofilettante M2.5"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_x0",
+    "expression": "3.5 mm",
+    "comment": "foro dal bordo corto sinistro"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_y0",
+    "expression": "3.5 mm",
+    "comment": "foro dal bordo lungo inferiore"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_dx",
+    "expression": "58 mm",
+    "comment": "interasse fori X"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_dy",
+    "expression": "23 mm",
+    "comment": "interasse fori Y"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "usb_w",
+    "expression": "12 mm",
+    "comment": "apertura larghezza"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "usb_h",
+    "expression": "6 mm",
+    "comment": "apertura altezza"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lid_t",
+    "expression": "2 mm",
+    "comment": "spessore coperchio"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lip_gap",
+    "expression": "0.2 mm",
+    "comment": "gioco bordo di centraggio"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lip_h",
+    "expression": "3 mm",
+    "comment": "altezza bordo"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lip_t",
+    "expression": "0.8 mm",
+    "comment": "spessore bordo"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "arm_w",
+    "expression": "8 mm",
+    "comment": "larghezza braccio scatto"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "arm_t",
+    "expression": "0.8 mm",
+    "comment": "spessore braccio"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "arm_L",
+    "expression": "7 mm",
+    "comment": "lunghezza braccio"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hook_p",
+    "expression": "1 mm",
+    "comment": "sporgenza dente"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hook_ramp",
+    "expression": "2 mm",
+    "comment": "altezza rampa d'invito"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hook_catch",
+    "expression": "1 mm",
+    "comment": "altezza faccia di ritegno (45 gradi)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "notch",
+    "expression": "1 mm",
+    "comment": "gioco laterale braccio nel bordo"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "win_side",
+    "expression": "0.5 mm",
+    "comment": "gioco laterale finestra"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "vent_L",
+    "expression": "20 mm",
+    "comment": "feritoia lunghezza"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "vent_w",
+    "expression": "2 mm",
+    "comment": "feritoia larghezza"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "vent_pitch",
+    "expression": "6 mm",
+    "comment": "passo feritoie"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cham",
+    "expression": "0.5 mm",
+    "comment": "smusso esterno coperchio"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lid_off",
+    "expression": "10 mm",
+    "comment": "distanza coperchio dalla base sul piatto"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Li",
+    "expression": "pcb_L + 2*gap"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Wi",
+    "expression": "pcb_W + 2*gap"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Lo",
+    "expression": "Li + 2*wall"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "Wo",
+    "expression": "Wi + 2*wall"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "H",
+    "expression": "floor_t + so_h + pcb_T + comp_h + top_clear",
+    "comment": "altezza base"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "z_pcb",
+    "expression": "floor_t + so_h + pcb_T",
+    "comment": "faccia superiore scheda"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lid_x",
+    "expression": "Lo + lid_off",
+    "comment": "centro coperchio in X"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "y_arm",
+    "expression": "Wi/2 - lip_gap",
+    "comment": "faccia esterna braccio"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "win_bot",
+    "expression": "H - arm_L - 0.5 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "win_top",
+    "expression": "H - arm_L + hook_ramp + hook_catch - lip_gap + 0.1 mm"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "vent_n",
+    "expression": "5",
+    "unit": "",
+    "comment": "numero feritoie"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "BaseSk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "-Lo/2",
+     "-Wo/2"
+    ],
+    "p1": [
+     "Lo/2",
+     "Wo/2"
+    ],
+    "radius": "r_out"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "H",
+    "name": "BaseBlock",
+    "body_name": "Base"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "floor_t",
+    "name": "CavitySk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "-Li/2",
+     "-Wi/2"
+    ],
+    "p1": [
+     "Li/2",
+     "Wi/2"
+    ],
+    "radius": "r_out - wall"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "H",
+    "operation": "cut",
+    "name": "Cavity"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "floor_t",
+    "name": "StandoffSk"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-pcb_L/2 + hole_x0",
+     "-pcb_W/2 + hole_y0"
+    ],
+    "diameter": "so_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-pcb_L/2 + hole_x0",
+     "-pcb_W/2 + hole_y0"
+    ],
+    "diameter": "pilot_d"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "so_h",
+    "operation": "join",
+    "name": "Standoff"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "features": [
+     "Standoff"
+    ],
+    "dir1": [
+     1,
+     0,
+     0
+    ],
+    "count1": 2,
+    "spacing1": "hole_dx",
+    "dir2": [
+     0,
+     1,
+     0
+    ],
+    "count2": 2,
+    "spacing2": "hole_dy",
+    "name": "Standoffs"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "2*wall",
+    "width": "usb_w",
+    "height": "usb_h",
+    "center": [
+     "Lo/2 - wall/2",
+     0,
+     "z_pcb + usb_h/2"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Base"
+    ],
+    "name": "UsbOpening"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "arm_w + 2*win_side",
+    "width": "2*wall",
+    "height": "win_top - win_bot",
+    "center": [
+     0,
+     "(Wo/2 - wall/2)",
+     "(win_top + win_bot)/2"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Base"
+    ],
+    "name": "SnapWindowR"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "arm_w + 2*win_side",
+    "width": "2*wall",
+    "height": "win_top - win_bot",
+    "center": [
+     0,
+     "-(Wo/2 - wall/2)",
+     "(win_top + win_bot)/2"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Base"
+    ],
+    "name": "SnapWindowL"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "LidSk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "lid_x - Lo/2",
+     "-Wo/2"
+    ],
+    "p1": [
+     "lid_x + Lo/2",
+     "Wo/2"
+    ],
+    "radius": "r_out"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "lid_t",
+    "name": "LidPlate",
+    "body_name": "Coperchio"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "lid_t",
+    "name": "LipSk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "lid_x - Li/2 + lip_gap",
+     "-y_arm"
+    ],
+    "p1": [
+     "lid_x + Li/2 - lip_gap",
+     "y_arm"
+    ],
+    "radius": "r_out - wall - lip_gap"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     "lid_x - Li/2 + lip_gap + lip_t",
+     "-y_arm + lip_t"
+    ],
+    "p1": [
+     "lid_x + Li/2 - lip_gap - lip_t",
+     "y_arm - lip_t"
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "lip_h",
+    "operation": "join",
+    "name": "Lip"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "arm_w + 2*notch",
+    "width": "lip_t + 2 mm",
+    "height": "lip_h + 1 mm",
+    "center": [
+     "lid_x",
+     "(y_arm - lip_t/2)",
+     "lid_t + (lip_h + 1 mm)/2"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Coperchio"
+    ],
+    "name": "LipNotchR"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "arm_w",
+    "width": "arm_t",
+    "height": "arm_L",
+    "center": [
+     "lid_x",
+     "(y_arm - arm_t/2)",
+     "lid_t + arm_L/2"
+    ],
+    "operation": "join",
+    "targets": [
+     "Coperchio"
+    ],
+    "name": "SnapArmR"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "offset": "lid_x - arm_w/2",
+    "name": "HookSkR"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "y_arm",
+      "lid_t + arm_L"
+     ],
+     [
+      "(y_arm + hook_p)",
+      "lid_t + arm_L - hook_ramp"
+     ],
+     [
+      "y_arm",
+      "lid_t + arm_L - hook_ramp - hook_catch"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "arm_w",
+    "operation": "join",
+    "name": "SnapHookR"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "arm_w + 2*notch",
+    "width": "lip_t + 2 mm",
+    "height": "lip_h + 1 mm",
+    "center": [
+     "lid_x",
+     "-(y_arm - lip_t/2)",
+     "lid_t + (lip_h + 1 mm)/2"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Coperchio"
+    ],
+    "name": "LipNotchL"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "arm_w",
+    "width": "arm_t",
+    "height": "arm_L",
+    "center": [
+     "lid_x",
+     "-(y_arm - arm_t/2)",
+     "lid_t + arm_L/2"
+    ],
+    "operation": "join",
+    "targets": [
+     "Coperchio"
+    ],
+    "name": "SnapArmL"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "offset": "lid_x - arm_w/2",
+    "name": "HookSkL"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "-y_arm",
+      "lid_t + arm_L"
+     ],
+     [
+      "-(y_arm + hook_p)",
+      "lid_t + arm_L - hook_ramp"
+     ],
+     [
+      "-y_arm",
+      "lid_t + arm_L - hook_ramp - hook_catch"
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "arm_w",
+    "operation": "join",
+    "name": "SnapHookL"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "VentSk"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     "lid_x - (vent_n - 1)/2*vent_pitch - vent_w/2",
+     "-vent_L/2"
+    ],
+    "p1": [
+     "lid_x - (vent_n - 1)/2*vent_pitch + vent_w/2",
+     "vent_L/2"
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "lid_t",
+    "operation": "cut",
+    "name": "Vent"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "features": [
+     "Vent"
+    ],
+    "dir1": [
+     1,
+     0,
+     0
+    ],
+    "count1": "vent_n",
+    "spacing1": "vent_pitch",
+    "name": "Vents"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      81,
+      18,
+      0
+     ]
+    ],
+    "distance": "cham",
+    "body": "Coperchio",
+    "name": "TopChamfer"
+   }
+  },
+  {
+   "command": "body.print_face",
+   "params": {
+    "body": "Base",
+    "point": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "command": "body.print_face",
+   "params": {
+    "body": "Coperchio",
+    "point": [
+     51,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "command": "body.print_faces",
+   "params": {}
+  }
+ ]
+}

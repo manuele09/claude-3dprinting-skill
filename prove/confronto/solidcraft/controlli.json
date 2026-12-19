@@ -1,0 +1,6 @@
+{"commands":[
+ {"command":"inspect.overhang.report","params":{"body":"Base","angle":45}},
+ {"command":"inspect.overhang.report","params":{"body":"Coperchio","angle":45}},
+ {"command":"inspect.thickness","params":{"min":"0.8 mm"}},
+ {"command":"body.print_faces","params":{}}
+]}
