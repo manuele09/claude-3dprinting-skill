@@ -1,7 +1,7 @@
 ---
 tema: Orientamento e carichi
 sinonimi: [anisotropia, dettaglio, testo, risoluzione XY e Z, strati, layer, adesione tra strati, layer adhesion, fori e viti, sezioni piene, concentrazione degli sforzi, nervature, micro-feature, spigoli a lama, stampa inclinata, 45 gradi, print orientation, linee di ritiro, shrink lines, microstrutture, pareti indotte, ribs, fessure di rinforzo, perimetri dal design, raccordi, fillet, dividere il modello, split to parts, impostazioni per parte]
-fonti: [9-7Ky6kjXkk, 7aJ4dDyyf20, Lq-SoGgKOcQ, OqRbSkX5IJk, vRA776CtTw0]
+fonti: [9-7Ky6kjXkk, 7aJ4dDyyf20, Lq-SoGgKOcQ, OqRbSkX5IJk, vRA776CtTw0, ITighzYPTTs]
 ---
 # Orientamento e carichi
 
@@ -45,7 +45,7 @@ Fonte di ogni affermazione: **[P]** detto, **[V]** visto, **[M]** misurato in un
 |---|---|---|
 | S1 | Su un pezzo inclinato tutte le facce sono fatte da perimetri e hanno lo stesso aspetto (si perde però la faccia lucida a contatto col piatto) | [P] [10:43](https://youtu.be/7aJ4dDyyf20?t=643) |
 | S2 | Superfici organiche o in rilievo con pendenze dolci: ruotale (anche di 90°, sul fianco) finché ogni pendenza, vista come sbalzo, resta entro circa 45°. Spariscono gli scalini degli strati; oltre quel limite i perimetri stampano nel vuoto o si vede l'infill | [P] [10:59](https://youtu.be/7aJ4dDyyf20?t=659), [11:24](https://youtu.be/7aJ4dDyyf20?t=684) |
-| S3 | **Linee di ritiro** (shrink lines): quando pareti sottili, stampate separate, vengono unite in un solo strato da un tetto o un ponte pieno, il ritiro le tira verso l'interno e lo strato successivo si sposta, lasciando una tacca. Inclinando il pezzo anche di poco il tetto si stampa un po' per strato e la tacca quasi sparisce | [P] [11:53](https://youtu.be/7aJ4dDyyf20?t=713), [12:22](https://youtu.be/7aJ4dDyyf20?t=742) |
+| S3 | **Linee di ritiro** (shrink lines): quando pareti sottili, stampate separate, vengono unite in un solo strato da un tetto o un ponte pieno, il ritiro le tira verso l'interno e lo strato successivo si sposta, lasciando una tacca. Inclinando il pezzo anche di poco il tetto si stampa un po' per strato e la tacca quasi sparisce | [P] [11:53](https://youtu.be/7aJ4dDyyf20?t=713), [12:22](https://youtu.be/7aJ4dDyyf20?t=742); stesso meccanismo alla quota di un pavimento interno, rimedi in [difetti di stampa](../schede/difetti-di-stampa.md): [P] [2:55](https://youtu.be/ITighzYPTTs?t=175) |
 
 ## Dati misurati
 

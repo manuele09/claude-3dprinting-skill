@@ -1,17 +1,17 @@
 ---
 argomento: Difetti di stampa
-sinonimi: [difetti, difetti di stampa, print defects, troubleshooting, blob, blobs, zits, brufoli, grumi sulla superficie, puntini, sbavature, scatti della testina, stuttering, balbettio, pause nel movimento, buffer underrun, segmenti piccoli, tiny segments, risoluzione, maximum resolution, maximum deviation, maximum travel resolution, resolution, G-code resolution, slice resolution, arc fitting, vase mode, spiralize, bowden, coasting, wipe, retrazione, fori nella parete, pinholes, filamento umido, scolorimento, shrink line]
-fonti: [Hvw3DrVAeTA, gVU5If1VsAM]
-regole: []
+sinonimi: [difetti, difetti di stampa, print defects, troubleshooting, blob, blobs, zits, brufoli, grumi sulla superficie, puntini, sbavature, scatti della testina, stuttering, balbettio, pause nel movimento, buffer underrun, segmenti piccoli, tiny segments, risoluzione, maximum resolution, maximum deviation, maximum travel resolution, resolution, G-code resolution, slice resolution, arc fitting, vase mode, spiralize, bowden, coasting, wipe, retrazione, fori nella parete, pinholes, filamento umido, scolorimento, shrink line, linea di ritiro, linea alla quota del pavimento, box line, hull line, floor line, wall line, rigonfiamento della parete, box bulge, disaccoppiare pareti, decoupling, layer time, tempo minimo per strato, top/infill overlap, wall printing order, inner-outer-inner, precise wall, filter out tiny gaps, ensure vertical shell thickness, velocità uniforme, ventola, fuzzy skin, smusso sul pavimento, raccordo alla base]
+fonti: [Hvw3DrVAeTA, gVU5If1VsAM, ITighzYPTTs]
+regole: [orientamento-e-carichi]
 stato: bozza   # bozza | provata-cad | provata-stampa
 ---
 # Difetti di stampa
 
-- **Cosa risolve:** difetti visibili sulla superficie o nelle pareti e come risalire alla causa. Per ora: blob ("zits") sparsi anche dove non ci sono retrazioni, dovuti a movimenti troppo corti che la scheda non elabora in tempo; fori nella parete esterna da retrazione eccessiva; scolorimento delle pareti.
+- **Cosa risolve:** difetti visibili sulla superficie o nelle pareti e come risalire alla causa. Per ora: blob ("zits") sparsi anche dove non ci sono retrazioni, dovuti a movimenti troppo corti che la scheda non elabora in tempo; fori nella parete esterna da retrazione eccessiva; scolorimento delle pareti; **linea di ritiro** sulla parete esterna alla quota di un pavimento o di una superficie piena interna (box/hull line), con rimedi nello slicer e nel modello.
 - **Slicer:** Cura: *Mesh Fixes* (nelle versioni vecchie *Experimental*) → *Maximum Resolution*, *Maximum Travel Resolution*, *Maximum Deviation* **[P]** [3:12](https://youtu.be/Hvw3DrVAeTA?t=192); **[V]** [3:50](https://youtu.be/Hvw3DrVAeTA?t=230). Secondo la fonte quasi tutti gli slicer hanno un'impostazione di risoluzione, che non funziona sempre allo stesso modo **[P]** [2:55](https://youtu.be/Hvw3DrVAeTA?t=175). Equivalenti probabili, da verificare: OrcaSlicer/Bambu Studio *Resolution* (sezione Precision), PrusaSlicer *Slice resolution* e *G-code resolution*; anche *Arc fitting* riduce il numero di comandi sulle curve **[D]**.
-- **Fonti:** [CNC Kitchen, "(How) I finally got rid of these blobs!"](../fonti/youtube/Hvw3DrVAeTA.md): blob da movimenti troppo corti e impostazione di risoluzione di Cura, con l'analisi del G-code, 0:05–6:59 (Cura, 2020).
+- **Fonti:** [CNC Kitchen, "(How) I finally got rid of these blobs!"](../fonti/youtube/Hvw3DrVAeTA.md): blob da movimenti troppo corti e impostazione di risoluzione di Cura, con l'analisi del G-code, 0:05–6:59 (Cura, 2020). [Factorian Designs, "The Most Misdiagnosed Print Error — Fix ALL Shrink & Wall Lines"](../fonti/youtube/ITighzYPTTs.md): linea di ritiro alla quota del pavimento, causa e rimedi provati su un coperchio di prova in PLA, 0:00–12:30 (OrcaSlicer, 2025).
   Tratti già individuati: [Factorian Designs, calibrazione del filamento](../fonti/youtube/gVU5If1VsAM.md) 15:59–16:12 (fori da retrazione alta), 18:03–18:18 (scolorimento e shrink line).
-- **Schede collegate:** [calibrazione del filamento](calibrazione-filamento.md) (retrazione, pressure advance), [deformazione e warping](deformazione-e-warping.md).
+- **Schede collegate:** [calibrazione del filamento](calibrazione-filamento.md) (retrazione, pressure advance), [deformazione e warping](deformazione-e-warping.md); regola S3 sulle linee di ritiro in [orientamento e carichi](../regole/orientamento-e-carichi.md).
 
 Fonte di ogni affermazione: **[P]** detto, **[V]** visto, **[M]** misurato in una prova della fonte, **[D]** dedotto da Claude, **[C]** verificato da noi in CAD (DFM, FEA), **[E]** verificato da noi stampando. Accanto a [P], [V] e [M] c'è il minuto del video, cliccabile.
 
@@ -21,7 +21,8 @@ Fonte di ogni affermazione: **[P]** detto, **[V]** visto, **[M]** misurato in un
 2. **Blob sparsi anche senza retrazioni** (persino in vase mode, a velocità teoricamente costante): guardare se la testina **scatta** durante la stampa. Se sì, la causa può essere il G-code fatto di tantissimi movimenti corti che la scheda non riesce a leggere ed elaborare in tempo: la macchina rallenta e, con la pressione nel sistema, estrude un po' più largo **[P]** [0:05](https://youtu.be/Hvw3DrVAeTA?t=5), [1:20](https://youtu.be/Hvw3DrVAeTA?t=80), [1:24](https://youtu.be/Hvw3DrVAeTA?t=84), [2:01](https://youtu.be/Hvw3DrVAeTA?t=121), [2:12](https://youtu.be/Hvw3DrVAeTA?t=132).
 3. **Rimedio:** alzare la *risoluzione minima* dei segmenti (Cura *Maximum Resolution*) lasciando bassa la *deviazione massima*, così lo slicer fonde i segmenti corti in movimenti più lunghi e fluidi **[P]** [2:59](https://youtu.be/Hvw3DrVAeTA?t=179), [3:24](https://youtu.be/Hvw3DrVAeTA?t=204); nella prova della fonte i blob sono spariti **[P]** [6:19](https://youtu.be/Hvw3DrVAeTA?t=379).
 4. **Fori piccoli nella parete esterna** simili a quelli del filamento umido: possono venire da una retrazione troppo alta; tenerla bassa se possibile **[P]** [15:59](https://youtu.be/gVU5If1VsAM?t=959).
-5. **Leggero scolorimento delle pareti:** su alcuni filamenti (TPU nella prova) migliora abbassando la ventola **[P]** [18:03](https://youtu.be/gVU5If1VsAM?t=1083).
+5. **Linea orizzontale sulla parete esterna alla quota di un pavimento interno** (coperchi, scatole, vasi): è ritiro, non un problema di tempi per strato. Lo strato pieno ha molta più massa delle pareti, raffreddandosi ritira di più e tira verso l'interno le pareti a cui è collegato **[P]** [2:55](https://youtu.be/ITighzYPTTs?t=175). Rimedi, da combinare: **disaccoppiare** pareti e strati pieni, **controllare il ritiro** (raffreddamento e velocità uniformi), **nasconderla** con la forma **[P]** [3:19](https://youtu.be/ITighzYPTTs?t=199). Le sole impostazioni la riducono molto ma non la tolgono; con in più uno smusso interno sparisce **[P]** [8:14](https://youtu.be/ITighzYPTTs?t=494). Dettagli sotto e in [Linea di ritiro alla quota del pavimento](#linea-di-ritiro-alla-quota-del-pavimento).
+6. **Leggero scolorimento delle pareti:** su alcuni filamenti (TPU nella prova) migliora abbassando la ventola **[P]** [18:03](https://youtu.be/gVU5If1VsAM?t=1083).
 
 ## Impostazioni
 
@@ -32,6 +33,13 @@ Fonte di ogni affermazione: **[P]** detto, **[V]** visto, **[M]** misurato in un
 | *Maximum Travel Resolution* (Cura) | 0,7 mm nei profili Ultimaker visti a schermo | stessa semplificazione sugli spostamenti a vuoto **[D]** | non commentata nella fonte | [V] [4:20](https://youtu.be/Hvw3DrVAeTA?t=260) |
 | Retrazione | bassa, mai zero | — | troppo alta: piccoli fori nella parete esterna | [P] [15:59](https://youtu.be/gVU5If1VsAM?t=959) |
 | Ventola | più bassa per i filamenti che scoloriscono | pareti di colore uniforme | — | [P] [18:03](https://youtu.be/gVU5If1VsAM?t=1083) |
+| Ventola contro la linea di ritiro | PLA: 100 % ovunque (sulla stampante della fonte); ambiente fresco e camera aperta | raffreddamento rapido: linea di ritiro meno marcata | ABS e simili in queste condizioni si deformano | [P] [7:08](https://youtu.be/ITighzYPTTs?t=428), [7:15](https://youtu.be/ITighzYPTTs?t=435), [7:26](https://youtu.be/ITighzYPTTs?t=446) |
+| Velocità uniformi | tutte le velocità uguali a quella della parete esterna | flusso e ritiro uniformi nel pezzo: grande miglioramento della linea di ritiro | stampa più lenta **[D]** | [P] [7:26](https://youtu.be/ITighzYPTTs?t=446), [7:37](https://youtu.be/ITighzYPTTs?t=457), [7:44](https://youtu.be/ITighzYPTTs?t=464) |
+| Sovrapposizione top/infill–pareti (Orca *Top/Infill overlap*) | da 15 % a 0 % o negativa | crea uno spazio tra strati pieni e pareti: migliora la parte bassa della linea | già a 0 % il pezzo è molto più debole | [P] [4:08](https://youtu.be/ITighzYPTTs?t=248), [4:14](https://youtu.be/ITighzYPTTs?t=254), [4:43](https://youtu.be/ITighzYPTTs?t=283) |
+| Ordine delle pareti | *inner-outer-inner* | la parete esterna si stampa senza pareti accanto: più precisa, raffredda e ritira in modo simmetrico; miglioramento ben visibile | con solo 2 pareti lo slicer passa a outer-inner e la cucitura si vede di più | [P] [5:06](https://youtu.be/ITighzYPTTs?t=306), [5:29](https://youtu.be/ITighzYPTTs?t=329) |
+| *Precise wall* (Orca) | attivo, se non si cambia l'ordine delle pareti | riduce la sovrapposizione della parete esterna: disaccoppia un poco | per ora funziona solo con ordine inner/outer | [P] [5:45](https://youtu.be/ITighzYPTTs?t=345); [V] [5:50](https://youtu.be/ITighzYPTTs?t=350) |
+| Larghezza linea e *Filter out tiny gaps* | parete un po' più stretta nel tratto alto (generatore classico) e filtro alto quanto basta a togliere la linea di riempimento che nasce | piccolo spazio tra pareti e strati pieni, unito solo in cima: migliora la parte alta | — | [P] [4:20](https://youtu.be/ITighzYPTTs?t=260), [4:27](https://youtu.be/ITighzYPTTs?t=267), [4:43](https://youtu.be/ITighzYPTTs?t=283) |
+| Più pareti; *Ensure vertical shell thickness* spento o moderato | da provare | evitano collegamenti indesiderati tra pareti | più pareti possono ricollegarle e peggiorare; entrambe dipendono dal pezzo | [P] [9:26](https://youtu.be/ITighzYPTTs?t=566), [9:37](https://youtu.be/ITighzYPTTs?t=577); [V] [9:55](https://youtu.be/ITighzYPTTs?t=595) |
 
 Perché la lunghezza minima conta: a 60 mm/s con segmenti da 0,05 mm la scheda dovrebbe elaborare fino a 1200 comandi al secondo, troppi almeno per i vecchi processori a 8 bit **[P]** [4:09](https://youtu.be/Hvw3DrVAeTA?t=249). Lo stesso limite si vede su una fresa CNC con movimenti troppo corti e con OctoPrint che non riesce a inviare i comandi abbastanza in fretta per il riempimento gyroid **[P]** [1:47](https://youtu.be/Hvw3DrVAeTA?t=107), [2:01](https://youtu.be/Hvw3DrVAeTA?t=121). Il problema nasce da modelli molto lisci e fitti: ogni faccetta della mesh diventa un movimento lineare **[P]** [1:47](https://youtu.be/Hvw3DrVAeTA?t=107).
 
@@ -44,17 +52,42 @@ Perché la lunghezza minima conta: a 60 mm/s con segmenti da 0,05 mm la scheda d
 3. **Prova di confronto:** nella fonte un'altra stampante (Ender 3) stampava lo stesso G-code senza difetti, e il problema era più evidente per il firmware dell'Alfawise **[P]** [2:35](https://youtu.be/Hvw3DrVAeTA?t=155), [6:44](https://youtu.be/Hvw3DrVAeTA?t=404): se un'altra macchina stampa pulito lo stesso file, il limite è nell'elettronica o nel firmware, non nel modello **[D]**.
 4. **Rifare lo slicing** con lunghezza minima dei segmenti più alta (0,5 mm) e deviazione bassa; controllare che la testina proceda fluida e che i blob spariscano **[P]** [5:59](https://youtu.be/Hvw3DrVAeTA?t=359), [6:53](https://youtu.be/Hvw3DrVAeTA?t=413).
 
+## Linea di ritiro alla quota del pavimento
+
+Diagnosi: la linea sta dove la vista *Layer times* dell'anteprima mostra strati molto più lenti degli altri (nella prova 10–15 volte) **[P]** [1:27](https://youtu.be/ITighzYPTTs?t=87). Il tempo per strato è solo un indizio della massa di materiale nello strato, non la causa: uniformarlo con modificatori per intervalli di altezza o con un tempo minimo per strato alto (150 s) ha **peggiorato** la stampa **[P]** [1:39](https://youtu.be/ITighzYPTTs?t=99), [2:04](https://youtu.be/ITighzYPTTs?t=124), [2:34](https://youtu.be/ITighzYPTTs?t=154), perché velocità e flusso diventano disuniformi e quindi anche il ritiro **[P]** [8:06](https://youtu.be/ITighzYPTTs?t=486). Su un pezzo scalato al 150 % la tiratura verso l'interno si vede bene; un poco anche sui primi strati pieni del fondo, e può esserci un leggero rigonfiamento **[P]** [3:10](https://youtu.be/ITighzYPTTs?t=190).
+
+Ordine consigliato **[D]**, dalle prove della fonte:
+1. Slicer: ordine pareti inner-outer-inner (o precise wall), ventola al massimo se il materiale lo consente, velocità uniformi; le altre impostazioni della tabella se serve.
+2. Modello, se si può: disaccoppiare (sezione seguente). È la soluzione migliore nelle prove **[P]** [4:43](https://youtu.be/ITighzYPTTs?t=283).
+3. Se la linea resta: materiale che ritira meno (PLA, TPU, PETG meno di ASA, ABS, nylon, PC; i caricati con fibra ritirano meno e la superficie più ruvida la nasconde) **[P]** [9:57](https://youtu.be/ITighzYPTTs?t=597), [9:59](https://youtu.be/ITighzYPTTs?t=599); **[V]** [10:02](https://youtu.be/ITighzYPTTs?t=602), oppure nasconderla.
+
 ## Cosa si può fare già nel modello
 
 - Esportare la mesh (STL/3MF) con una risoluzione **adeguata, non eccessiva**: faccette molto più piccole della larghezza linea non aggiungono dettaglio stampabile e moltiplicano i movimenti corti **[D]**. In build123d/text-to-cad la tolleranza di tessellazione dell'esportazione regola questo.
 - Per un estrusore Bowden l'ideale è un flusso di materiale sempre costante; gli estrusori diretti sono un po' migliori in questo **[P]** [2:20](https://youtu.be/Hvw3DrVAeTA?t=140): sui Bowden evitare i movimenti corti conta di più **[D]**.
 
+- **Linea di ritiro, disaccoppiare** pareti e strati pieni, così il ritiro dello strato non tira la parete esterna **[P]** [3:35](https://youtu.be/ITighzYPTTs?t=215):
+  - parete più spessa nel tratto sopra il pavimento: più spessa, più separazione; tra strati pieni e pareti resta uno spazio, e il tratto alto ritira libero senza rigonfiarsi **[P]** [3:40](https://youtu.be/ITighzYPTTs?t=220);
+  - una piccola fessura all'interno, alla quota dello strato pieno superiore; per le pareti inclinate c'è una variante **[P]** [5:55](https://youtu.be/ITighzYPTTs?t=355);
+  - **smussi su tutti gli spigoli interni tra pavimento e parete**: più grande lo smusso, più si disaccoppia; gli strati pieni non toccano più le pareti **[P]** [6:09](https://youtu.be/ITighzYPTTs?t=369), [6:37](https://youtu.be/ITighzYPTTs?t=397); **[V]** [6:15](https://youtu.be/ITighzYPTTs?t=375);
+  - se il modello non si può cambiare, modificatori nello slicer, a seconda della forma **[P]** [6:45](https://youtu.be/ITighzYPTTs?t=405).
+- **Linea di ritiro, togliere la causa:** ridurre le grandi superfici piatte a metà altezza. Una sporgenza funzionale (il bordo d'appoggio di un sottovaso) già piccola lasciava la linea; spezzata in tratti più piccoli, la linea è sparita anche con il profilo standard **[P]** [8:28](https://youtu.be/ITighzYPTTs?t=508), [8:42](https://youtu.be/ITighzYPTTs?t=522). Si può anche ridurre la superficie piana interna curvando con un loft il tratto di parete che la raccorda **[P]** [8:59](https://youtu.be/ITighzYPTTs?t=539).
+- **Linea di ritiro, nasconderla:**
+  - fuzzy skin: conta soprattutto lo spessore; si può applicare solo a zone, dipingendola o con modificatori **[P]** [10:16](https://youtu.be/ITighzYPTTs?t=616), [10:24](https://youtu.be/ITighzYPTTs?t=624);
+  - un motivo in rilievo sulla parete esterna: alla quota del pavimento meglio tratti inclinati o curvi; la linea c'è ancora ma l'occhio la legge come parte del motivo **[P]** [10:42](https://youtu.be/ITighzYPTTs?t=642), [10:57](https://youtu.be/ITighzYPTTs?t=657);
+  - **pavimento portato sul piano di stampa** (sotto solo strati pieni: i pieni attaccati al piano ritirano meno visibilmente) **più smusso e raccordo sul bordo inferiore esterno**: la transizione nasconde la linea, con un raccordo più grande sparisce del tutto **[P]** [11:11](https://youtu.be/ITighzYPTTs?t=671), [11:30](https://youtu.be/ITighzYPTTs?t=690), [11:53](https://youtu.be/ITighzYPTTs?t=713); **[V]** [11:30](https://youtu.be/ITighzYPTTs?t=690), [11:38](https://youtu.be/ITighzYPTTs?t=698);
+  - basi inclinate o curve: anche con profili standard la linea non si vede **[P]** [12:12](https://youtu.be/ITighzYPTTs?t=732).
+
 ## Esperienza
 
 ## Divergenze tra fonti
+
+- **Linea di ritiro e tempo per strato:** il consiglio diffuso di uniformare i tempi per strato peggiora la linea nelle prove della fonte **[P]** [2:34](https://youtu.be/ITighzYPTTs?t=154). Altri utenti consigliano *Skin expand distance* (solo Cura) e riempimenti "a basso stress": l'ultimo non ha mai aiutato nelle prove della fonte **[P]** [9:44](https://youtu.be/ITighzYPTTs?t=584); **[V]** [9:55](https://youtu.be/ITighzYPTTs?t=595). Si segue la fonte (prove reali, anche se solo visive).
+- **Linea di ritiro e inclinazione:** la regola S3 di [orientamento e carichi](../regole/orientamento-e-carichi.md) inclina il pezzo perché il tetto si stampi un po' per strato; qui si ottiene lo stesso nel modello con smussi e basi inclinate o curve. Non sono in contrasto **[D]**.
 
 ## Dubbi aperti
 
 - Sui firmware a 32 bit e su Klipper (che pre-elabora il G-code) il problema dei segmenti corti dovrebbe essere molto più raro: la fonte stessa dice che oggi non dovrebbe succedere **[P]** [2:35](https://youtu.be/Hvw3DrVAeTA?t=155); non c'è una prova su macchine recenti.
 - Nomi e significato delle impostazioni equivalenti in OrcaSlicer e PrusaSlicer non verificati (vedi in testa, **[D]**).
-- Shrink line: la fonte rimanda a un video precedente del canale **[P]** [18:13](https://youtu.be/gVU5If1VsAM?t=1093), non ancora individuato.
+- Shrink line: la fonte rimanda a un video precedente del canale **[P]** [18:13](https://youtu.be/gVU5If1VsAM?t=1093); è quasi certamente [ITighzYPTTs](../fonti/youtube/ITighzYPTTs.md), ora integrato **[D]**.
+- Linea di ritiro: prove di una sola stampante in PLA, confronti solo visivi; ventola al 100 % e velocità uniformi non sono provate su PETG o altri materiali.
