@@ -719,13 +719,13 @@ def cmd_controlla(a):
                     continue
                 js = MEDIA / v / "trascrizione.json"
                 senza_url = re.sub(r"\(https?://[^)]+\)", "", l)
-                print(f"{f}:{n}  {senza_url[:150]}")
+                print(f"{f}:{n}  {senza_url.strip()[:110]}")
                 if not js.exists():
                     print(f"   {v}@{hms(t)}: trascrizione non in locale (`trascrizione {v}`)")
                     continue
                 cue = json.loads(js.read_text())
                 testo = " ".join(x for s, x in cue if int(t) - 5 <= s <= int(t) + a.secondi)
-                print(f"   {v}@{hms(t)}: {testo[:500]}")
+                print(f"   {v}@{hms(t)}: {testo[:a.caratteri]}")
 
 
 # --- provini e fotogrammi -----------------------------------------------------------------------
@@ -1070,7 +1070,8 @@ def main(argv=None):
     c.add_argument("--rigenera", action="store_true"); c.set_defaults(f=cmd_archivia)
     c = s.add_parser("cita"); c.add_argument("video"); c.add_argument("parole", nargs="+")
     c.add_argument("--max", type=int, default=5); c.set_defaults(f=cmd_cita)
-    c = s.add_parser("controlla"); c.add_argument("file", nargs="+"); c.add_argument("--secondi", type=int, default=40)
+    c = s.add_parser("controlla"); c.add_argument("file", nargs="+"); c.add_argument("--secondi", type=int, default=12)
+    c.add_argument("--caratteri", type=int, default=220)
     c.add_argument("--fonte", help="solo le citazioni di questo video (quello appena studiato)")
     c.set_defaults(f=cmd_controlla)
     c = s.add_parser("provini"); c.add_argument("video"); c.add_argument("--ogni", type=int, default=5)
