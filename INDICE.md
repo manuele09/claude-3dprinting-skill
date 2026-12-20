@@ -15,7 +15,7 @@ Storico delle fonti: [fonti/registro.md](fonti/registro.md) · Argomenti mancant
 
 | Tema | Sinonimi | File | Fonti |
 |---|---|---|---|
-| Orientamento e carichi | anisotropia, strati, layer, fori e viti, sezioni piene, concentrazione degli sforzi, nervature, micro-feature, spigoli a lama | [regole/orientamento-e-carichi.md](regole/orientamento-e-carichi.md) | Slant 3D 9-7Ky6kjXkk |
+| Orientamento e carichi | anisotropia, strati, layer, adesione tra strati, layer adhesion, fori e viti, sezioni piene, concentrazione degli sforzi, nervature, micro-feature, spigoli a lama, stampa inclinata, 45 gradi, print orientation, linee di ritiro, shrink lines | [regole/orientamento-e-carichi.md](regole/orientamento-e-carichi.md) | Slant 3D 9-7Ky6kjXkk, CNC Kitchen 7aJ4dDyyf20 |
 
 ## Canali monitorati
 

@@ -8,6 +8,7 @@ qui non sono mai stati valutati. Si aggiorna con `strumenti/db.py registra` o `c
 
 | Fonte | Canale | Titolo | Stato | Studiato | Aggiornato | Argomento | Contributo | Note |
 |---|---|---|---|---|---|---|---|---|
+| [7aJ4dDyyf20](youtube/7aJ4dDyyf20.md) | CNC Kitchen | Stop Printing Flat: The 45° Secret for Stronger Parts | studiato | 2026-12-20 | 2026-12-20 | orientamento-e-resistenza | regole/orientamento-e-carichi O12–O20, S1–S3, M1–M2; conferme su O1–O3 | P1 · orientare a 45° per resistenza |
 | [9-7Ky6kjXkk](youtube/9-7Ky6kjXkk.md) | Slant 3D | 10x The Strength of Your 3D Prints | studiato | 2026-12-05 | 2026-12-19 | orientamento-e-resistenza | schede/gancio-a-parete; regole/orientamento-e-carichi O1–O10 |  |
 | [a3oQy6v3MrA](https://youtu.be/a3oQy6v3MrA) | CNC Kitchen | (HOW) I fixed the Ugly Layers on my 3D Printer | candidato |  | 2026-12-20 | difetti-di-stampa |  | P2 · correggere strati irregolari |
 | [Hvw3DrVAeTA](https://youtu.be/Hvw3DrVAeTA) | CNC Kitchen | (How) I finally got rid of these blobs! | candidato |  | 2026-12-20 | difetti-di-stampa |  | P1 · eliminare i blob |
@@ -55,7 +56,6 @@ qui non sono mai stati valutati. Si aggiorna con `strumenti/db.py registra` o `c
 | [TGa_KvKLDR8](https://youtu.be/TGa_KvKLDR8) | CNC Kitchen | Revolutionary Arc Overhangs are now in PrusaSlicer* | candidato |  | 2026-12-20 | sbalzi-e-ponti |  | P2 · arc overhangs in PrusaSlicer |
 | [LBZAH5RMR2c](https://youtu.be/LBZAH5RMR2c) | CNC Kitchen | SIMULATION in FUSION 360: IMPROVE the STRENGTH of your 3D prints! | candidato |  | 2026-12-20 | tecniche-cad |  | P2 · simulazione FEA in Fusion per resistenza |
 | [wN1AFG08P28](https://youtu.be/wN1AFG08P28) | CNC Kitchen | STRONGER 3D Prints with GLUE? (and CARBON FIBERS) | candidato |  | 2026-12-20 | finitura-post-stampa |  | P3 · colla e fibre per rinforzare |
-| [7aJ4dDyyf20](https://youtu.be/7aJ4dDyyf20) | CNC Kitchen | Stop Printing Flat: The 45° Secret for Stronger Parts | candidato |  | 2026-12-20 | orientamento-e-resistenza |  | P1 · orientare a 45° per resistenza |
 | [rTBkjR7JvzI](https://youtu.be/rTBkjR7JvzI) | CNC Kitchen | Stop Using Fuzzy Skin - I made something better! | candidato |  | 2026-12-20 | qualita-superficiale |  | P3 · texture superficiali alternative al fuzzy skin |
 | [dOzVuoBP9gY](https://youtu.be/dOzVuoBP9gY) | CNC Kitchen | Strong 3D prints through ANNEALING, but... Part 1: PLA | candidato |  | 2026-12-20 | finitura-post-stampa |  | P2 · ricottura PLA per resistenza |
 | [M3bwJx8ZkMA](https://youtu.be/M3bwJx8ZkMA) | CNC Kitchen | Stronger 3D prints at higher temperatures? (strength test!) | candidato |  | 2026-12-20 | slicer-impostazioni |  | P2 · temperatura alta e adesione strati |
