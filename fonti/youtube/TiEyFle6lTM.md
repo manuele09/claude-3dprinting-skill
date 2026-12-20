@@ -6,7 +6,7 @@
 - **Pubblicato:** 2023-04-26
 - **Studiato il:** 2026-12-20
 - **CAD nel video:** Fusion 360 (profili e serie circolare delle scanalature, raccordo tra i blocchi del perno) e anteprime dello slicer
-- **Contributi:** [cerniere](../../schede/cerniere.md), [costo-e-velocita](../../schede/costo-e-velocita.md) (cerniere circolare, dentata e a molla; perno in piedi o coricato; costo in serie; divergenza sull'orientamento della cerniera integrale);  (costo e scarti in serie)
+- **Contributi:** [cerniere](../../schede/cerniere.md) (cerniere circolare, dentata e a molla; perno in piedi o coricato; costo in serie; divergenza sull'orientamento della cerniera integrale); [costo-e-velocita](../../schede/costo-e-velocita.md) (costo e scarti in serie)
 
 ## Struttura
 

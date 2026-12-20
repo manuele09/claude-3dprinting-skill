@@ -6,7 +6,7 @@
 - **Pubblicato:** 2026-11-20
 - **Studiato il:** 2026-12-05
 - **CAD nel video:** Autodesk Fusion
-- **Contributi:** [gancio-a-parete](../../schede/gancio-a-parete.md), [orientamento-e-carichi](../../regole/orientamento-e-carichi.md) (O1–O10)
+- **Contributi:** [gancio-a-parete](../../schede/gancio-a-parete.md); [orientamento-e-carichi](../../regole/orientamento-e-carichi.md) (O1–O10)
 
 ## Struttura
 
