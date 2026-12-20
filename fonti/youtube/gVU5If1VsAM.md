@@ -6,7 +6,7 @@
 - **Pubblicato:** 2026-03-26
 - **Studiato il:** 2026-12-20
 - **CAD nel video:** nessuna schermata CAD; schermate di OrcaSlicer (finestre di calibrazione, anteprima per flusso, velocità e G-code)
-- **Contributi:** [calibrazione-filamento](../../schede/calibrazione-filamento.md) (temperatura, flusso volumetrico massimo, pressure advance anche adattivo, flow ratio, retrazione); [calibrazione](../../schede/calibrazione.md) (rimando); [costo-e-velocita](../../schede/costo-e-velocita.md) (flusso massimo come limite di velocità)
+- **Contributi:** [calibrazione-filamento](../../schede/calibrazione-filamento.md) (temperatura, flusso volumetrico massimo, pressure advance anche adattivo, flow ratio, retrazione); [calibrazione](../../schede/calibrazione.md) (rimando); [costo-e-velocita](../../schede/costo-e-velocita.md) (flusso massimo come limite di velocità); [difetti-di-stampa](../../schede/difetti-di-stampa.md) (fori da retrazione alta, scolorimento con la ventola)
 
 ## Struttura
 
