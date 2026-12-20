@@ -408,7 +408,7 @@ def cmd_piano(a):
 # argomenti del piano che hanno già un file diverso da schede/<argomento>.md
 DESTINAZIONE = {"orientamento-e-resistenza": "regole/orientamento-e-carichi.md"}
 IMPOSTAZIONI = {"slicer-impostazioni", "qualita-superficiale", "calibrazione", "difetti-di-stampa",
-                "finitura-post-stampa", "materiali", "costo-e-velocita"}
+                "finitura-post-stampa", "materiali", "costo-e-velocita", "deformazione-e-warping"}
 
 
 def cmd_prossimo(a):
