@@ -9,7 +9,7 @@ Storico delle fonti: [fonti/registro.md](fonti/registro.md) · Argomenti mancant
 
 | Argomento | Sinonimi | File | Fonti | Stato |
 |---|---|---|---|---|
-| Calibrazione | calibrazione, calibration, primo strato, first layer, initial layer, adesione al piano, bed adhesion, livellamento, bed leveling, z offset, squish, skirt, brim, raft, first layer speed, initial layer height, initial layer line width, no cooling for the first layers | [schede/calibrazione.md](schede/calibrazione.md) | Maker's Muse Fo42S22BTwg | bozza |
+| Calibrazione | calibrazione, calibration, primo strato, first layer, initial layer, adesione al piano, bed adhesion, livellamento, bed leveling, z offset, squish, skirt, brim, raft, first layer speed, initial layer height, initial layer line width, no cooling for the first layers, precisione dimensionale, dimensional accuracy, cubo di calibrazione, calibration cube, XYZ cube, califlower, steps per mm, passi per mm, skew, squadratura assi, ortogonalità XY, axis skew compensation, ritiro, shrinkage, fattore di ritiro, scaling factor, filament shrinkage | [schede/calibrazione.md](schede/calibrazione.md) | Maker's Muse Fo42S22BTwg, CNC Kitchen H7OsnMLDIMw | bozza |
 | Gancio a parete robusto | gancio, appendiabiti, wall hook, coat hook, supporto a sbalzo, mensola a sbalzo, cantilever | [schede/gancio-a-parete.md](schede/gancio-a-parete.md) | Slant 3D 9-7Ky6kjXkk | provata-cad |
 
 ## Regole trasversali

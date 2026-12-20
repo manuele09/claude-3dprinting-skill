@@ -8,6 +8,7 @@ qui non sono mai stati valutati. Si aggiorna con `strumenti/db.py registra` o `c
 
 | Fonte | Canale | Titolo | Stato | Studiato | Aggiornato | Argomento | Contributo | Note |
 |---|---|---|---|---|---|---|---|---|
+| [H7OsnMLDIMw](youtube/H7OsnMLDIMw.md) | CNC Kitchen | Calibration Cubes: More Harm Than Good? | studiato | 2026-12-20 | 2026-12-20 | calibrazione | schede/calibrazione (precisione dimensionale XY: limiti del cubo, pezzo di misura, skew, ritiro per materiale, misure su 13 stampanti) | P1 · limiti dei cubi di calibrazione |
 | [7aJ4dDyyf20](youtube/7aJ4dDyyf20.md) | CNC Kitchen | Stop Printing Flat: The 45° Secret for Stronger Parts | studiato | 2026-12-20 | 2026-12-20 | orientamento-e-resistenza | regole/orientamento-e-carichi O12–O20, S1–S3, M1–M2; conferme su O1–O3 | P1 · orientare a 45° per resistenza |
 | [vRA776CtTw0](youtube/vRA776CtTw0.md) | JanTec Engineering | Stronger 3D Prints & Less Supports: How to Design for 3D Printing | studiato | 2026-12-20 | 2026-12-20 | orientamento-e-resistenza | regole/orientamento-e-carichi O26, M4; raccordi in O6; conferma O1 | P1 · progettare più resistente, meno supporti |
 | [Fo42S22BTwg](youtube/Fo42S22BTwg.md) | Maker's Muse | How to get the Perfect First Layer - 3DP101 | studiato | 2026-12-20 | 2026-12-20 | calibrazione | schede/calibrazione (primo strato: impostazioni, skirt/brim/raft, procedura) | P1 · primo strato perfetto |
@@ -28,7 +29,6 @@ qui non sono mai stati valutati. Si aggiorna con `strumenti/db.py registra` o `c
 | [B5g7R53hcH4](https://youtu.be/B5g7R53hcH4) | CNC Kitchen | Are Our Heat-Set Insert Datasheets Wrong? | candidato |  | 2026-12-20 | inserti-e-dadi |  | P2 · dati reali inserti a caldo |
 | [QfASQ8VgAbk](https://youtu.be/QfASQ8VgAbk) | CNC Kitchen | BIG nozzles - HOW they (can) make your 3D prints STRONGER | candidato |  | 2026-12-20 | slicer-impostazioni |  | P2 · ugelli grandi e resistenza |
 | [5hGm6cubFVs](https://youtu.be/5hGm6cubFVs) | CNC Kitchen | Brick Layers - Why did no one do this before? | candidato |  | 2026-12-20 | slicer-impostazioni |  | P2 · brick layers per resistenza |
-| [H7OsnMLDIMw](https://youtu.be/H7OsnMLDIMw) | CNC Kitchen | Calibration Cubes: More Harm Than Good? | candidato |  | 2026-12-20 | calibrazione |  | P1 · limiti dei cubi di calibrazione |
 | [6tHInlFfMcM](https://youtu.be/6tHInlFfMcM) | CNC Kitchen | Don’t use desiccant bags unless you do this! | candidato |  | 2026-12-20 | materiali |  | P3 · uso corretto dei sali essiccanti |
 | [lBi0-NotcP0](https://youtu.be/lBi0-NotcP0) | CNC Kitchen | Easy Hotend Benchmark for FAST PRINTING Profiles | candidato |  | 2026-12-20 | calibrazione |  | P2 · benchmark hotend per profili veloci |
 | [u8dIpwd6tzo](https://youtu.be/u8dIpwd6tzo) | CNC Kitchen | Everyone gets this Wrong when 3D Printing Carbon Fiber Nylon | candidato |  | 2026-12-20 | materiali |  | P2 · stampare nylon caricato carbonio |
