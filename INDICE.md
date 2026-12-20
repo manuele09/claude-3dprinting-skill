@@ -15,7 +15,7 @@ Storico delle fonti: [fonti/registro.md](fonti/registro.md) · Argomenti mancant
 
 | Tema | Sinonimi | File | Fonti |
 |---|---|---|---|
-| Orientamento e carichi | anisotropia, dettaglio, testo, risoluzione XY e Z, strati, layer, adesione tra strati, layer adhesion, fori e viti, sezioni piene, concentrazione degli sforzi, nervature, micro-feature, spigoli a lama, stampa inclinata, 45 gradi, print orientation, linee di ritiro, shrink lines, microstrutture, pareti indotte, ribs, fessure di rinforzo, perimetri dal design | [regole/orientamento-e-carichi.md](regole/orientamento-e-carichi.md) | Slant 3D 9-7Ky6kjXkk, CNC Kitchen 7aJ4dDyyf20, Slant 3D Lq-SoGgKOcQ, Maker's Muse OqRbSkX5IJk |
+| Orientamento e carichi | anisotropia, dettaglio, testo, risoluzione XY e Z, strati, layer, adesione tra strati, layer adhesion, fori e viti, sezioni piene, concentrazione degli sforzi, nervature, micro-feature, spigoli a lama, stampa inclinata, 45 gradi, print orientation, linee di ritiro, shrink lines, microstrutture, pareti indotte, ribs, fessure di rinforzo, perimetri dal design, raccordi, fillet, dividere il modello, split to parts, impostazioni per parte | [regole/orientamento-e-carichi.md](regole/orientamento-e-carichi.md) | Slant 3D 9-7Ky6kjXkk, CNC Kitchen 7aJ4dDyyf20, Slant 3D Lq-SoGgKOcQ, Maker's Muse OqRbSkX5IJk, JanTec Engineering vRA776CtTw0 |
 
 ## Canali monitorati
 

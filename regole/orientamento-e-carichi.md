@@ -1,23 +1,23 @@
 ---
 tema: Orientamento e carichi
-sinonimi: [anisotropia, dettaglio, testo, risoluzione XY e Z, strati, layer, adesione tra strati, layer adhesion, fori e viti, sezioni piene, concentrazione degli sforzi, nervature, micro-feature, spigoli a lama, stampa inclinata, 45 gradi, print orientation, linee di ritiro, shrink lines, microstrutture, pareti indotte, ribs, fessure di rinforzo, perimetri dal design]
-fonti: [9-7Ky6kjXkk, 7aJ4dDyyf20, Lq-SoGgKOcQ, OqRbSkX5IJk]
+sinonimi: [anisotropia, dettaglio, testo, risoluzione XY e Z, strati, layer, adesione tra strati, layer adhesion, fori e viti, sezioni piene, concentrazione degli sforzi, nervature, micro-feature, spigoli a lama, stampa inclinata, 45 gradi, print orientation, linee di ritiro, shrink lines, microstrutture, pareti indotte, ribs, fessure di rinforzo, perimetri dal design, raccordi, fillet, dividere il modello, split to parts, impostazioni per parte]
+fonti: [9-7Ky6kjXkk, 7aJ4dDyyf20, Lq-SoGgKOcQ, OqRbSkX5IJk, vRA776CtTw0]
 ---
 # Orientamento e carichi
 
 Regole trasversali per pezzi FDM che portano carico. Un pezzo stampato non è debole di per sé ma
 **anisotropo**: gli strati resistono bene se il carico corre lungo di essi, male se li separa.
 
-Fonte di ogni affermazione: **[P]** detto, **[V]** visto, **[M]** misurato in una prova della fonte, **[D]** dedotto da Claude, **[C]** verificato da noi in CAD (DFM, FEA), **[E]** verificato da noi stampando. Fonti: [Slant 3D, "10x The Strength of Your 3D Prints"](../fonti/youtube/9-7Ky6kjXkk.md) (link `9-7Ky6kjXkk`); [CNC Kitchen, "Stop Printing Flat: The 45° Secret for Stronger Parts"](../fonti/youtube/7aJ4dDyyf20.md) (link `7aJ4dDyyf20`); [Slant 3D, "3x Part Strength Without Slicer Settings"](../fonti/youtube/Lq-SoGgKOcQ.md) (link `Lq-SoGgKOcQ`); [Maker's Muse, "The Best Way to Orient your 3D Prints"](../fonti/youtube/OqRbSkX5IJk.md) (link `OqRbSkX5IJk`).
+Fonte di ogni affermazione: **[P]** detto, **[V]** visto, **[M]** misurato in una prova della fonte, **[D]** dedotto da Claude, **[C]** verificato da noi in CAD (DFM, FEA), **[E]** verificato da noi stampando. Fonti: [Slant 3D, "10x The Strength of Your 3D Prints"](../fonti/youtube/9-7Ky6kjXkk.md) (link `9-7Ky6kjXkk`); [CNC Kitchen, "Stop Printing Flat: The 45° Secret for Stronger Parts"](../fonti/youtube/7aJ4dDyyf20.md) (link `7aJ4dDyyf20`); [Slant 3D, "3x Part Strength Without Slicer Settings"](../fonti/youtube/Lq-SoGgKOcQ.md) (link `Lq-SoGgKOcQ`); [Maker's Muse, "The Best Way to Orient your 3D Prints"](../fonti/youtube/OqRbSkX5IJk.md) (link `OqRbSkX5IJk`); [JanTec Engineering, "Stronger 3D Prints & Less Supports"](../fonti/youtube/vRA776CtTw0.md) (link `vRA776CtTw0`).
 
 | # | Regola | Fonte |
 |---|---|---|
-| O1 | Orienta il pezzo in modo che il carico principale corra **parallelo agli strati**, mai tale da separarli | [P] [1:04](https://youtu.be/9-7Ky6kjXkk?t=64); [1:53](https://youtu.be/7aJ4dDyyf20?t=113), [5:42](https://youtu.be/7aJ4dDyyf20?t=342); strati come la venatura del legno [0:55](https://youtu.be/OqRbSkX5IJk?t=55) |
+| O1 | Orienta il pezzo in modo che il carico principale corra **parallelo agli strati**, mai tale da separarli | [P] [1:04](https://youtu.be/9-7Ky6kjXkk?t=64); [1:53](https://youtu.be/7aJ4dDyyf20?t=113), [5:42](https://youtu.be/7aJ4dDyyf20?t=342); strati come la venatura del legno [0:55](https://youtu.be/OqRbSkX5IJk?t=55); squadretta in piedi contro piatta [8:45](https://youtu.be/vRA776CtTw0?t=525), [9:13](https://youtu.be/vRA776CtTw0?t=553) |
 | O2 | Dopo aver scelto l'orientamento, ricontrolla ogni feature. Un foro con l'asse **parallelo agli strati** si spacca sotto la vite; con l'asse **perpendicolare** lo circondano perimetri circolari ed è robusto | [P] [1:21](https://youtu.be/9-7Ky6kjXkk?t=81), [5:14](https://youtu.be/9-7Ky6kjXkk?t=314); viti a testa svasata [6:05](https://youtu.be/7aJ4dDyyf20?t=365) |
 | O3 | Se due feature richiedono orientamenti opposti, orienta per la più critica. Poi rimodella l'altra perché regga anche con gli strati sfavorevoli, con sezioni piene e larghe | [P] [5:14](https://youtu.be/9-7Ky6kjXkk?t=314), [6:06](https://youtu.be/9-7Ky6kjXkk?t=366) e [D] la regola generale; conflitto inevitabile nelle squadrette ad angolo [P] [6:37](https://youtu.be/7aJ4dDyyf20?t=397). Alternativa: O12 |
 | O4 | **Sezioni piene e larghe** battono le lame sottili. Le pareti esterne lavorano come le ali di una trave a I e l'infill come l'anima, quindi allontana le pareti dal centro | [P] [6:39](https://youtu.be/9-7Ky6kjXkk?t=399), [6:50](https://youtu.be/9-7Ky6kjXkk?t=410); in flessione il materiale serve dove la trave si allunga e si comprime [0:37](https://youtu.be/Lq-SoGgKOcQ?t=37) |
 | O5 | Fai convergere il carico in **un punto noto**, con smussi o una cresta. Un carico su uno spigolo torce il pezzo e strappa gli strati | [P] [6:29](https://youtu.be/9-7Ky6kjXkk?t=389) |
-| O6 | Ogni foro, intaglio o spigolo vivo concentra gli sforzi: tienilo solo se ha una funzione | [P] [1:45](https://youtu.be/9-7Ky6kjXkk?t=105) |
+| O6 | Ogni foro, intaglio o spigolo vivo concentra gli sforzi: tienilo solo se ha una funzione. Negli **spigoli interni** e nei cambi bruschi di sezione, dove le linee di flusso degli sforzi si stringono, metti un **raccordo** (fillet): distribuisce il carico e il pezzo si crepa meno | [P] [1:45](https://youtu.be/9-7Ky6kjXkk?t=105); raccordi [10:42](https://youtu.be/vRA776CtTw0?t=642), [10:45](https://youtu.be/vRA776CtTw0?t=645), [10:59](https://youtu.be/vRA776CtTw0?t=659) |
 | O7 | Metti le feature funzionali, come i fori delle viti, dentro le zone già robuste: le pareti del foro rinforzano il pezzo | [P] [7:50](https://youtu.be/9-7Ky6kjXkk?t=470) |
 | O8 | Alla fine togli il materiale che non porta carico | [P] [7:39](https://youtu.be/9-7Ky6kjXkk?t=459) |
 | O9 | Rinforzi e nervature devono poggiare sul piatto, senza supporti. Evita fessure e vuoti chiusi nei rinforzi: causano deformazioni e difetti | [P] [4:36](https://youtu.be/9-7Ky6kjXkk?t=276), [4:44](https://youtu.be/9-7Ky6kjXkk?t=284) |
@@ -38,6 +38,7 @@ Fonte di ogni affermazione: **[P]** detto, **[V]** visto, **[M]** misurato in un
 | O24 | Resistenza e dettaglio spesso si conciliano **stampando il pezzo sul fianco**: gli strati corrono lungo il braccio caricato e il testo resta su una faccia laterale. Pesa prima la resistenza, poi il dettaglio e i supporti; non c'è un orientamento sempre giusto, decide la feature più importante | [P] [0:42](https://youtu.be/OqRbSkX5IJk?t=42), [3:10](https://youtu.be/OqRbSkX5IJk?t=190), [3:37](https://youtu.be/OqRbSkX5IJk?t=217); [V] [3:00](https://youtu.be/OqRbSkX5IJk?t=180) |
 | O25 | Dopo aver orientato per il carico, controlla **tutto il percorso del carico**, non solo il punto dove agisce: un tratto più lontano con una sezione piccola tra gli strati (poca area di contatto) può rompersi anche se la zona caricata regge | [P] [2:51](https://youtu.be/OqRbSkX5IJk?t=171), [3:02](https://youtu.be/OqRbSkX5IJk?t=182) |
 
+| O26 | **Rinforzo solo dove serve, dividendo il modello.** Più perimetri o più infill irrobustiscono il pezzo ma costano tempo e materiale. Nei pezzi grandi in cui solo una zona deve essere più resistente o rigida, modella il pezzo come più corpi distinti; nello slicer dividilo in parti (*split to parts*) e assegna a ogni parte impostazioni proprie (più perimetri, infill più denso). Nel video la squadretta riceve più perimetri all'attacco. [D] In stampa resta un solo pezzo; le impostazioni per parte valgono però solo nel progetto dello slicer, non nello STL (vedi O21) | [P] [9:30](https://youtu.be/vRA776CtTw0?t=570), [9:39](https://youtu.be/vRA776CtTw0?t=579), [9:51](https://youtu.be/vRA776CtTw0?t=591), [10:02](https://youtu.be/vRA776CtTw0?t=602) |
 ## Effetti dell'inclinazione sulla superficie
 
 | # | Regola | Fonte |
@@ -53,6 +54,7 @@ Fonte di ogni affermazione: **[P]** detto, **[V]** visto, **[M]** misurato in un
 | M1 | Resistenza a trazione per inclinazione della provetta rispetto al piatto: 0° (piatta) 63 MPa; 30° 44 MPa; 45° 40 MPa (+27% rispetto a in piedi); 60° 36 MPa; 90° (in piedi) 31 MPa, cioè circa metà della piatta | PLA, strato 0.2 mm, stampanti Prusa (Core One per la serie piatta/in piedi); provette di trazione stampate senza supporti, tre a 45° | [M] [2:38](https://youtu.be/7aJ4dDyyf20?t=158), [7:37](https://youtu.be/7aJ4dDyyf20?t=457), [7:50](https://youtu.be/7aJ4dDyyf20?t=470) |
 | M2 | L'adesione tra strati vale in genere circa il 50% della resistenza nel piano; dipende da materiale, stampante e impostazioni e crolla, per esempio, con ABS molto raffreddato. Rapporto Z/XY nel grafico: PP ~95%, PCTG ~75%, PC ~68%, PC blend ~63%, PLA ~58%, HIPS ~48%, ABS ~41%, PETG ~39%, ASA ~38% | Prove CNC Kitchen su più materiali (grafico riassuntivo, condizioni non dette nel video) | [P] [5:27](https://youtu.be/7aJ4dDyyf20?t=327), [5:32](https://youtu.be/7aJ4dDyyf20?t=332); valori [V] [5:36](https://youtu.be/7aJ4dDyyf20?t=336) |
 | M3 | Cilindro con infill semplice e parete di 1 mm: circa **un terzo** della resistenza dello stesso cilindro con fessure sottili lungo il bordo (O21), che però usa più materiale. Le fessure sono risultate le migliori tra fori, ondulazioni e frecce | Prova Slant 3D su cilindri stampati in piedi [V]; materiale, tipo di carico e impostazioni non detti nel video (dettagli rimandati a un video del canale Tangible Testing) | [M] [2:53](https://youtu.be/Lq-SoGgKOcQ?t=173), [3:00](https://youtu.be/Lq-SoGgKOcQ?t=180); provette [V] [2:05](https://youtu.be/Lq-SoGgKOcQ?t=125) |
+| M4 | Provette di trazione stampate piatte: fino a **tre volte** più resistenti delle stesse stampate in piedi; in piedi sempre nettamente più deboli, per tutti i materiali provati | Prove JanTec Engineering su vari filamenti; materiali, impostazioni e valori non detti nel video | [M] [8:55](https://youtu.be/vRA776CtTw0?t=535), [9:13](https://youtu.be/vRA776CtTw0?t=553) |
 
 Motivo della debolezza tra strati: il nuovo strato fonde solo in parte su quello sotto, e le catene polimeriche restano orientate nel piano di stampa [P] [2:53](https://youtu.be/7aJ4dDyyf20?t=173).
 
@@ -63,4 +65,8 @@ Motivo della debolezza tra strati: il nuovo strato fonde solo in parte su quello
   il pezzo di almeno 45° per bilanciare la resistenza, avvertendo che non sempre aiuta (O15). Non si
   contraddicono: [D] prima prova a rimodellare (non costa supporti né tempo di stampa), poi valuta
   l'inclinazione se il lato debole resta critico.
-
+- **Quanto è più debole la direzione Z (M2 vs M4).** CNC Kitchen misura un'adesione tra strati di
+  circa il 50% della resistenza nel piano (PLA ~58%, M1–M2); JanTec Engineering riporta provette
+  piatte fino a tre volte più resistenti di quelle in piedi, senza dire materiali e condizioni. [D]
+  per stimare la riduzione usa i dati di CNC Kitchen, che hanno le condizioni della prova; il
+  rapporto 1:3 indica il caso peggiore, che dipende da materiale e impostazioni (M2).
