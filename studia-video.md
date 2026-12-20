@@ -72,6 +72,16 @@ Marcatori:
 - **Fonti in conflitto:** non cancellare la versione vecchia. Scrivi la divergenza nella sezione
   "Divergenze tra fonti" e segui, in quest'ordine: [E] e [M] (prove reali), poi [P]/[V] della
   fonte più specifica per il caso, poi [D]. A parità, la più recente.
+- **Unire più fonti sullo stesso argomento:** una scheda per argomento, mai una per video. Se la
+  scheda esiste, integrala: aggiungi la fonte al frontmatter e all'elenco Fonti, aggiungi solo ciò
+  che è nuovo (una feature, un'impostazione, una variante, un dato misurato), e sulle cose già
+  presenti aggiungi il nuovo link accanto a quello vecchio invece di riscriverle. Se la nuova
+  fonte non aggiunge nulla, chiudila comunque come studiata con `--note "conferma, nulla di nuovo"`:
+  il suo link accanto alle affermazioni che conferma rende la scheda più solida. Le regole valide
+  per più argomenti vanno in `regole/`, non ripetute in ogni scheda.
+- **Pezzi o impostazioni:** per pezzi e feature usa `schede/_modello.md`; per slicer,
+  calibrazione, qualità, difetti, materiali e finitura usa `schede/_modello-impostazioni.md`.
+  `db prossimo` indica quale.
 - **Schede grandi:** oltre 200 righe (`verifica` lo segnala) dividi in `schede/<argomento>.md`
   (costruzione principale) e `schede/<argomento>-<variante>.md`, collegate tra loro.
 
@@ -106,6 +116,6 @@ Marcatori:
 
 ## Non fare
 
-- Non studiare una fonte che l'utente non ha scelto.
+- Non studiare una fonte che l'utente non ha scelto, salvo lo studio autonomo del piano (vedi SKILL.md).
 - Non scrivere a mano `fonti/registro.md`, `fonti/lacune.md` né `INDICE.md`: usa i comandi.
 - Non mettere nel repository trascrizioni, fotogrammi o screenshot di terzi.

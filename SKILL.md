@@ -1,9 +1,9 @@
 ---
 name: 3dprinting
-description: Database di conoscenze per progettare pezzi da stampare in 3D (FDM), con schede per argomento (ganci, cerniere, incastri a scatto, molle, fori, inserti, tolleranze…) ricavate da video YouTube e guide, ognuna collegata al minuto della fonte. Usala PRIMA di text-to-cad:cad ogni volta che il pezzo è da stampare in FDM, quando l'utente chiede di progettare, migliorare o irrobustire un pezzo stampato, o come si progetta una feature per la stampa 3D (design for 3D printing, DfAM, printable hinge, snap-fit, print-in-place, wall hook, heat-set insert); anche per studiare un video di progettazione e ricavarne una scheda, o per aggiornare i canali YouTube monitorati. Non serve per slicing o invio alla stampante (text-to-cad:print3d).
+description: Database di conoscenze per la stampa 3D FDM, con schede per argomento ricavate da video YouTube e guide, ognuna collegata al minuto della fonte. Copre la progettazione di parti funzionali (ganci, cerniere, incastri a scatto, molle, filetti, inserti, tolleranze, supporti progettati) e le impostazioni dello slicer, la calibrazione e la qualità di stampa anche estetica (superfici, linee di strato, cuciture, difetti). Usala PRIMA di text-to-cad:cad ogni volta che il pezzo è da stampare in FDM, quando l'utente chiede di progettare, migliorare o irrobustire un pezzo stampato, come si progetta una feature per la stampa 3D (design for 3D printing, DfAM, printable hinge, snap-fit, print-in-place, heat-set insert), come impostare lo slicer o risolvere un difetto di stampa (stringing, warping, layer lines, seam, elephant foot); anche per studiare video di stampa 3D e ricavarne schede, o per aggiornare i canali YouTube monitorati. Non serve per lo slicing in sé o l'invio alla stampante (text-to-cad:print3d).
 ---
 
-# Progettare per la stampa 3D: database di conoscenze
+# Stampa 3D FDM: database di conoscenze
 
 Il database sta accanto a questo file. **Non leggerlo tutto**: apri solo ciò che serve.
 `db` sta per `python3 strumenti/db.py`, da lanciare nella cartella di questo file.
@@ -11,7 +11,7 @@ Il database sta accanto a questo file. **Non leggerlo tutto**: apri solo ciò ch
 | File | Contenuto | Quando aprirlo |
 |---|---|---|
 | `INDICE.md` | Schede e regole con sinonimi, canali monitorati, argomenti mancanti | Sempre, per primo |
-| `schede/<argomento>.md` | Costruzione finale, feature e motivi, ricetta parametrica, fonti | Solo le pertinenti |
+| `schede/<argomento>.md` | Pezzi e feature: costruzione finale, motivi, ricetta parametrica. Slicer e qualità: impostazioni, effetti, procedure | Solo le pertinenti |
 | `regole/<tema>.md` | Regole trasversali (orientamento, fori, pareti…) | Quando una scheda le richiama o la richiesta le tocca |
 | `fonti/youtube/<id>.md`, `fonti/web/<slug>.md` | Cosa contiene una fonte studiata e a cosa ha contribuito | Per verificare una fonte o riprendere uno studio parziale |
 | `fonti/lacune.md` | Argomenti mancanti e ricerche già fatte | Prima di cercare una fonte |
@@ -60,6 +60,15 @@ Il database sta accanto a questo file. **Non leggerlo tutto**: apri solo ciò ch
    aggiungilo alla sezione "Esperienza" della scheda, con data: **[C]** se viene da CAD/DFM/FEA,
    **[E]** se da una stampa (e porta lo `stato` del frontmatter a `provata-stampa`). Scrivi la
    lezione in forma generale, senza dettagli personali dell'utente. Poi `db verifica`.
+
+## Studio autonomo (piano di studio)
+
+Quando l'utente chiede di far crescere il database da solo, si segue il piano: le fonti
+`candidato` del registro, ciascuna con argomento e priorità (P1–P3). `db piano` mostra il
+riepilogo per argomento, `db prossimo` la fonte successiva e il file dove va la conoscenza.
+In questo modo **non** si chiede la scelta all'utente: si studia una fonte alla volta, dalla P1,
+e dopo ogni fonte si fa un commit locale. Le fonti sullo stesso argomento si **uniscono** nello
+stesso file (vedi "Unire più fonti" in `studia-video.md`), non diventano schede separate.
 
 Aggiornare i canali: `db aggiorna` (incrementale; `--completo` una volta al mese), poi segnala
 all'utente solo i video nuovi pertinenti alla progettazione. Aggiungere un canale:

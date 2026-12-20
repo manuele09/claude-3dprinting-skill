@@ -10,6 +10,8 @@ Ricerca delle fonti
   trova <parole> [--max 15] [--nuovi]   nei cataloghi dei canali monitorati, con lo stato di ogni video
   cerca "<query>" [--n 10]              su tutto YouTube (Shorts esclusi), con lo stato
   stato <fonte>...                      stato nel registro (fonte = id YouTube, URL o web/<slug>)
+  piano [--dettaglio]                   piano di studio per argomento (candidati, studiati, scartati)
+  prossimo [--n 1] [--argomento A]      la prossima fonte da studiare in modo autonomo
 
 Studio di un video (output in fonti/_media/<id>/, escluso da git)
   info <url>                            titolo, durata, capitoli
@@ -371,6 +373,57 @@ def cmd_stato(a):
         nota = nota_di(f)
         print(f"{f}  {t}\n   {stato_breve(reg, f)}"
               + (f"\n   nota: {nota.relative_to(REPO)}" if nota.exists() else ""))
+
+
+# --- piano di studio ----------------------------------------------------------------------------
+
+def priorita(r):
+    m = re.match(r"P(\d)", r.get("note", ""))
+    return int(m.group(1)) if m else 9
+
+
+def cmd_piano(a):
+    """Riepilogo per argomento: fonti candidate, studiate, scartate."""
+    reg = leggi_registro()
+    per = {}
+    for f, r in reg.items():
+        arg = r["argomento"] or "(senza argomento)"
+        per.setdefault(arg, {"candidato": [], "studiato": [], "parziale": [], "scartato": []})[r["stato"]].append(r)
+    righe = []
+    for arg, g in per.items():
+        p_min = min([priorita(r) for r in g["candidato"]] or [9])
+        righe.append((p_min, arg, g))
+    for p_min, arg, g in sorted(righe, key=lambda x: (x[0], x[1])):
+        prossime = sorted(g["candidato"], key=priorita)
+        print(f"{arg:<28} da studiare {len(g['candidato']):>3} (P1 {sum(priorita(r) == 1 for r in prossime)})"
+              f" · studiati {len(g['studiato']) + len(g['parziale'])} · scartati {len(g['scartato'])}")
+        if a.dettaglio:
+            for r in prossime:
+                print(f"    {r['note'][:2]}  {r['fonte']}  {r['canale'][:14]:<14} {r['titolo'][:70]}")
+
+
+# argomenti del piano che hanno già un file diverso da schede/<argomento>.md
+DESTINAZIONE = {"orientamento-e-resistenza": "regole/orientamento-e-carichi.md"}
+IMPOSTAZIONI = {"slicer-impostazioni", "qualita-superficiale", "calibrazione", "difetti-di-stampa",
+                "finitura-post-stampa", "materiali", "costo-e-velocita"}
+
+
+def cmd_prossimo(a):
+    """La prossima fonte del piano: priorità più alta; a parità, l'argomento già avviato e il canale più tecnico."""
+    reg = leggi_registro()
+    avviati = {r["argomento"] for r in reg.values() if r["stato"] in ("studiato", "parziale")}
+    candidati = [r for r in reg.values() if r["stato"] == "candidato" and priorita(r) < 9
+                 and (not a.argomento or r["argomento"] == a.argomento)]
+    if not candidati:
+        print("nessun candidato nel piano")
+        return
+    candidati.sort(key=lambda r: (priorita(r), r["argomento"] not in avviati, r["argomento"], r["fonte"]))
+    for r in candidati[:a.n]:
+        dest = DESTINAZIONE.get(r["argomento"], f"schede/{r['argomento']}.md")
+        modello = "_modello-impostazioni.md" if r["argomento"] in IMPOSTAZIONI else "_modello.md"
+        stato = "esiste: integralo" if (REPO / dest).exists() else f"nuovo, da schede/{modello}"
+        print(f"{r['fonte']}  P{priorita(r)}  [{r['argomento']}]  {r['canale']} — {r['titolo']}\n"
+              f"   https://youtu.be/{r['fonte']}  · destinazione: {dest} ({stato})")
 
 
 # --- ricerca ------------------------------------------------------------------------------------
@@ -941,6 +994,9 @@ def main(argv=None):
     c = s.add_parser("trova"); c.add_argument("parole", nargs="+"); c.add_argument("--max", type=int, default=15)
     c.add_argument("--nuovi", action="store_true", help="nascondi studiati e scartati"); c.set_defaults(f=cmd_trova)
     c = s.add_parser("cerca"); c.add_argument("query"); c.add_argument("--n", type=int, default=10); c.set_defaults(f=cmd_cerca)
+    c = s.add_parser("piano"); c.add_argument("--dettaglio", action="store_true"); c.set_defaults(f=cmd_piano)
+    c = s.add_parser("prossimo"); c.add_argument("--n", type=int, default=1); c.add_argument("--argomento")
+    c.set_defaults(f=cmd_prossimo)
     c = s.add_parser("stato"); c.add_argument("fonte", nargs="+"); c.set_defaults(f=cmd_stato)
     c = s.add_parser("info"); c.add_argument("video"); c.set_defaults(f=cmd_info)
     c = s.add_parser("trascrizione"); c.add_argument("video"); c.add_argument("--indice", action="store_true")
