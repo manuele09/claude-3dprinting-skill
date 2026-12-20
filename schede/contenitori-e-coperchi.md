@@ -1,16 +1,17 @@
 ---
 argomento: Contenitori e coperchi
-sinonimi: [coperchio, tappo, lid, cap, barattolo, scatola con coperchio, contenitore, container, coperchio a pressione, friction fit lid, press fit, tappo a innesto, plug lid, coperchio filettato, threaded lid, screw cap, attacco a baionetta, bayonet, nub and slide, twist lock, quarto di giro, contenitore per elettronica, scatola elettronica, electrical enclosure, electronics box, project box, custodia PCB, standoff, colonnine, distanziali, montaggio PCB, PCB mount]
-fonti: [7YAylxQFe3k, 9ERY20MRJPo]
+sinonimi: [coperchio, tappo, lid, cap, barattolo, scatola con coperchio, contenitore, container, coperchio a pressione, friction fit lid, press fit, tappo a innesto, plug lid, coperchio filettato, threaded lid, screw cap, attacco a baionetta, bayonet, nub and slide, twist lock, quarto di giro, contenitore per elettronica, scatola elettronica, electrical enclosure, electronics box, project box, custodia PCB, standoff, colonnine, distanziali, montaggio PCB, PCB mount, coperchio cedevole, compliant lid, molle laterali, side springs, alette, grip fins, fermo a molla, latch, coperchio universale]
+fonti: [7YAylxQFe3k, 9ERY20MRJPo, IZKh6lo9SP4]
 regole: [orientamento-e-carichi]
 stato: bozza   # bozza | provata-cad | provata-stampa
 ---
 # Contenitori e coperchi
 
-- **Cosa risolve:** chiudere un contenitore stampato con un coperchio che entri facilmente, tenga, duri nel tempo e si stampi in modo affidabile anche in serie; progettare una scatola per elettronica che regga il circuito stampato (PCB) e si stampi senza supporti ([sezione apposita](#contenitore-per-elettronica)).
+- **Cosa risolve:** chiudere un contenitore stampato con un coperchio che entri facilmente, tenga, duri nel tempo e si stampi in modo affidabile anche in serie, anche con materiale, colore o stampante diversi ([coperchi cedevoli](#coperchi-cedevoli)); progettare una scatola per elettronica che regga il circuito stampato (PCB) e si stampi senza supporti ([sezione apposita](#contenitore-per-elettronica)).
 - **Processo:** FDM, senza supporti; pensato per la produzione in serie (migliaia di pezzi).
 - **Fonti:** [Slant 3D, "Types of Lids | Design for Mass Production 3D Printing"](../fonti/youtube/7YAylxQFe3k.md): rassegna di quattro tipi di coperchio, da [0:46](https://youtu.be/7YAylxQFe3k?t=46) a [5:06](https://youtu.be/7YAylxQFe3k?t=306).
   [Slant 3D, "Design Custom Electrical Enclosures for Mass Production 3D Printing"](../fonti/youtube/9ERY20MRJPo.md): scatola per PCB, montaggio su colonnine o in una sede, orientamento di stampa; versione finale da [8:11](https://youtu.be/9ERY20MRJPo?t=491) a [11:16](https://youtu.be/9ERY20MRJPo?t=676).
+  [Slant 3D, "Design Compliant Lids for Perfect Tolerance Every Time"](../fonti/youtube/IZKh6lo9SP4.md): coperchi a tappo cedevoli (fori di scarico, molle laterali, alette, fermi a molla), da [0:35](https://youtu.be/IZKh6lo9SP4?t=35) a [5:15](https://youtu.be/IZKh6lo9SP4?t=315).
 - **Regole richiamate:** [orientamento e carichi](../regole/orientamento-e-carichi.md) (O6 raccordi, O9 nervature senza supporti, O11 spigoli a lama, O16 base su uno spigolo).
 
 Fonte di ogni affermazione: **[P]** detto, **[V]** visto, **[M]** misurato in una prova della fonte, **[D]** dedotto da Claude, **[C]** verificato da noi in CAD (DFM, FEA), **[E]** verificato da noi stampando. Accanto a [P], [V] e [M] c'è il minuto del video, cliccabile.
@@ -30,10 +31,10 @@ Indicazione della fonte: gli accoppiamenti per attrito (tipi 1 e 2) sono da evit
 
 | Feature | Perché | Fonte |
 |---|---|---|
-| Smussi su tutti gli spigoli del primo strato e raccordi sugli spigoli verticali, sia del coperchio sia del contenitore | I coperchi sono pezzi piccoli: piccole modifiche riducono la probabilità di difetti su migliaia di pezzi, quindi costo e scarti | [P] [0:14](https://youtu.be/7YAylxQFe3k?t=14), [0:18](https://youtu.be/7YAylxQFe3k?t=18), [5:18](https://youtu.be/7YAylxQFe3k?t=318) |
+| Smussi su tutti gli spigoli del primo strato e raccordi sugli spigoli verticali, sia del coperchio sia del contenitore | I coperchi sono pezzi piccoli: piccole modifiche riducono la probabilità di difetti su migliaia di pezzi, quindi costo e scarti | [P] [0:14](https://youtu.be/7YAylxQFe3k?t=14), [0:18](https://youtu.be/7YAylxQFe3k?t=18), [5:18](https://youtu.be/7YAylxQFe3k?t=318); lo smusso sul primo strato evita la zampa d'elefante [P] [0:51](https://youtu.be/IZKh6lo9SP4?t=51), [0:52](https://youtu.be/IZKh6lo9SP4?t=52) |
 | A pressione: un **leggero smusso** d'invito sull'imbocco, invece di un tubo cilindrico su un cilindro | Il coperchio trova subito dove iniziare, entra facilmente e l'utente spinge finché è stretto quanto vuole | [P] [1:07](https://youtu.be/7YAylxQFe3k?t=67) |
 | Lo stesso smusso, visto come cono | Quando l'accoppiamento si consuma resta materiale da consumare: si spinge un po' più a fondo. Un accoppiamento cilindrico puro, una volta allentato, è finito | [P] [1:24](https://youtu.be/7YAylxQFe3k?t=84) |
-| A pressione: ondulazioni (*ripples*) sulla superficie interna, o una geometria che riduce il contatto | Con strati grossi le righe degli strati delle due parti si incastrano e l'accoppiamento diventa durissimo; meno superficie a contatto lo rende regolabile | [P] [1:45](https://youtu.be/7YAylxQFe3k?t=105), [1:59](https://youtu.be/7YAylxQFe3k?t=119); per il tappo [2:26](https://youtu.be/7YAylxQFe3k?t=146) |
+| A pressione: ondulazioni (*ripples*) sulla superficie interna, o una geometria che riduce il contatto | Con strati grossi le righe degli strati delle due parti si incastrano e l'accoppiamento diventa durissimo; meno superficie a contatto lo rende regolabile | [P] [1:45](https://youtu.be/7YAylxQFe3k?t=105), [1:59](https://youtu.be/7YAylxQFe3k?t=119); per il tappo [2:26](https://youtu.be/7YAylxQFe3k?t=146), [1:17](https://youtu.be/IZKh6lo9SP4?t=77), [1:30](https://youtu.be/IZKh6lo9SP4?t=90) |
 | A tappo: smusso leggero sull'**esterno del tappo** | Stessa funzione d'invito del tipo a pressione | [P] [2:26](https://youtu.be/7YAylxQFe3k?t=146) |
 | Filettato: profilo **triangolare**, idealmente a **45°** | Riduce lo sbalzo: i filetti non colano e l'accoppiamento non diventa troppo stretto | [P] [2:40](https://youtu.be/7YAylxQFe3k?t=160), [2:43](https://youtu.be/7YAylxQFe3k?t=163) |
 | Filettato: profilo progettato da sé (una spirale col profilo voluto) invece di un filetto standard, quando si progettano sia coperchio sia contenitore | Si sceglie un profilo stampabile: sbalzi più bassi di 30° dall'orizzontale sono inaffidabili | [P] [2:58](https://youtu.be/7YAylxQFe3k?t=178), [3:02](https://youtu.be/7YAylxQFe3k?t=182) |
@@ -74,6 +75,39 @@ Il video mostra i modelli finiti ma non la loro costruzione né misure: la ricet
 
 - **Chiusura dall'esterno o dall'interno.** Pressione e filetto possono stare fuori (coperchio che calza) o dentro (tappo, filetto interno al collo) **[P]** [2:15](https://youtu.be/7YAylxQFe3k?t=135), [3:24](https://youtu.be/7YAylxQFe3k?t=204); lo stesso il perno **[P]** [3:38](https://youtu.be/7YAylxQFe3k?t=218).
 - **Quale scegliere [D]:** perno e canale se il coperchio si apre spesso e serve un'apertura rapida; filetto se deve stringere e tenere bene; pressione o tappo solo per chiusure semplici, dopo un provino di tolleranza.
+
+## Coperchi cedevoli
+
+Un'altra strada rispetto al gioco tarato: il ritiro cambia con il materiale e perfino con il colore, oltre che con stampante, impostazioni, infill, ugello e risoluzione, quindi un accoppiamento rigido tarato su una combinazione non tiene sulle altre **[P]** [0:20](https://youtu.be/IZKh6lo9SP4?t=20), [5:25](https://youtu.be/IZKh6lo9SP4?t=325). Si progetta invece una parte che cede, così il coperchio entra e tiene con qualunque stampante, materiale e slicer **[P]** [0:38](https://youtu.be/IZKh6lo9SP4?t=38), [5:34](https://youtu.be/IZKh6lo9SP4?t=334); serve soprattutto per file che stamperanno altri e per la serie **[P]** [5:47](https://youtu.be/IZKh6lo9SP4?t=347).
+
+**I pezzi.** Coperchi squadrati a tappo: una piastra con flangia e una parete che entra nella scatola **[V]** [2:33](https://youtu.be/IZKh6lo9SP4?t=153), [3:31](https://youtu.be/IZKh6lo9SP4?t=211). Quattro gradi crescenti di cedevolezza, ognuno sulla parete del tappo:
+
+1. **Tappo con meno contatto:** fori nella parete lungo il perimetro, fino a pochi punti di contatto **[P]** [1:17](https://youtu.be/IZKh6lo9SP4?t=77), [1:36](https://youtu.be/IZKh6lo9SP4?t=96); [V] [1:20](https://youtu.be/IZKh6lo9SP4?t=80). Il tappo pieno resta per le chiusure permanenti **[P]** [1:45](https://youtu.be/IZKh6lo9SP4?t=105).
+2. **Molle laterali:** tratti della parete staccati da una fessura, che flettono verso l'interno, con un dentino sporgente **[P]** [2:04](https://youtu.be/IZKh6lo9SP4?t=124), [2:35](https://youtu.be/IZKh6lo9SP4?t=155); [V] [2:33](https://youtu.be/IZKh6lo9SP4?t=153), [2:46](https://youtu.be/IZKh6lo9SP4?t=166).
+3. **Alette (grip fins):** lamelle sottili e fitte su tutto il perimetro, con ingombro esterno più grande del foro della scatola **[P]** [3:01](https://youtu.be/IZKh6lo9SP4?t=181), [3:07](https://youtu.be/IZKh6lo9SP4?t=187); [V] [3:26](https://youtu.be/IZKh6lo9SP4?t=206), [3:31](https://youtu.be/IZKh6lo9SP4?t=211).
+4. **Fermi interni a molla:** un piccolo blocco sporge dalla parete ed è spinto da una molla ricavata dentro il coperchio **[P]** [4:20](https://youtu.be/IZKh6lo9SP4?t=260), [4:25](https://youtu.be/IZKh6lo9SP4?t=265); la molla è a serpentina nell'anteprima dello slicer [V] [4:20](https://youtu.be/IZKh6lo9SP4?t=260).
+
+| Feature | Perché | Fonte |
+|---|---|---|
+| Tappo pieno: tanta superficie a contatto | Ogni deviazione lavora su tutta la superficie, e gli strati delle due parti si incastrano | [P] [1:07](https://youtu.be/IZKh6lo9SP4?t=67), [1:30](https://youtu.be/IZKh6lo9SP4?t=90) |
+| Fori nella parete, o pochi punti di contatto | Meno interferenza e niente strati che si incastrano: si può fare un accoppiamento più stretto che resta facile da aprire | [P] [1:17](https://youtu.be/IZKh6lo9SP4?t=77), [1:30](https://youtu.be/IZKh6lo9SP4?t=90), [1:36](https://youtu.be/IZKh6lo9SP4?t=96) |
+| Tappo pieno solo se la chiusura dev'essere permanente | Le versioni piene non cambiano dimensione e non hanno flessibilità: non assorbono la differenza di tolleranza | [P] [1:45](https://youtu.be/IZKh6lo9SP4?t=105) |
+| Molle **nel piano degli strati**, non attraverso gli strati | Una molla perpendicolare agli strati si spezza lungo uno strato; nel piano è flessibile e resta rigida | [P] [2:04](https://youtu.be/IZKh6lo9SP4?t=124), [2:13](https://youtu.be/IZKh6lo9SP4?t=133), [2:18](https://youtu.be/IZKh6lo9SP4?t=138) |
+| Molla più spessa per un accoppiamento più stretto, più sottile per uno più morbido | Si regola quanto stringe: da molto stretto a morbido | [P] [2:29](https://youtu.be/IZKh6lo9SP4?t=149) |
+| Dentino sulla molla, che entra in un incavo della scatola o preme sulla parete | Scatto netto; il coperchio va bene anche con tolleranze grossolane | [P] [2:35](https://youtu.be/IZKh6lo9SP4?t=155), [2:46](https://youtu.be/IZKh6lo9SP4?t=166) |
+| Alette su tutto il perimetro invece di poche molle | Ridondanza: una molla si può rompere; accoppiamento stretto ma ancora estraibile senza fare leva | [P] [2:59](https://youtu.be/IZKh6lo9SP4?t=179), [3:18](https://youtu.be/IZKh6lo9SP4?t=198) |
+| Alette più lunghe = più morbide; spessore regolabile come le molle | Stessa logica delle molle | [P] [3:23](https://youtu.be/IZKh6lo9SP4?t=203) |
+| **Gioco di 0.3 mm** tra il fondo delle alette e il fondo del pezzo, ottenuto con un taglio | Le alette devono essere libere di flettere, non saldate alla piastra | [P] [3:35](https://youtu.be/IZKh6lo9SP4?t=215), [3:39](https://youtu.be/IZKh6lo9SP4?t=219); [V] [3:40](https://youtu.be/IZKh6lo9SP4?t=220) |
+| Fermi interni a molla | Le alette flettono poco; un fermo a molla ha una corsa di quasi 2 mm e si regola per un accoppiamento uniforme | [P] [3:55](https://youtu.be/IZKh6lo9SP4?t=235), [4:56](https://youtu.be/IZKh6lo9SP4?t=296) |
+| Fermi: curare il ponte sopra il blocco | Un ponte che cola blocca il fermo nella sua sede | [P] [4:45](https://youtu.be/IZKh6lo9SP4?t=285), [4:47](https://youtu.be/IZKh6lo9SP4?t=287) |
+| Nella scatola, incavi o canaletti dove i fermi scattano | Il fermo ha un posto dove andare: il coperchio si chiude sempre allo stesso modo | [P] [5:05](https://youtu.be/IZKh6lo9SP4?t=305), [5:09](https://youtu.be/IZKh6lo9SP4?t=309) |
+
+**Ricetta [D]** (il video mostra i pezzi e qualche schermata CAD, senza misure salvo il gioco sotto le alette):
+1. Coperchio stampato con la piastra sul piatto, la parete del tappo verso l'alto: molle, alette e molle dei fermi flettono così nel piano degli strati, come chiede la fonte.
+2. Molle laterali: fessura passante parallela alla piastra, che stacca un tratto di parete lungo almeno `10·` il suo spessore; spessore della molla `2·w`–`3·w`; dentino di qualche decimo di mm a metà o in punta, smussato a 45° sopra e sotto.
+3. Alette: lamelle spesse `1·w`–`2·w`, inclinate rispetto alla parete perché pieghino tutte nello stesso verso; ingombro esterno qualche decimo più grande del foro; sotto le alette un taglio di 0.3 mm (circa uno strato, da ricontrollare con la propria `h`) che le separa dalla flangia.
+4. Fermi a molla: blocco smussato in entrata, molla a serpentina nel piano degli strati; ponte sopra il blocco corto e con gioco verticale di almeno uno strato; incavo corrispondente nella scatola.
+5. Provino: una striscia di parete della scatola e un tratto di tappo con la feature, stampati nei materiali previsti.
 
 ## Contenitore per elettronica
 
@@ -118,7 +152,10 @@ Dati della fonte: nello slicer (Cura, strato 0.3, infill 15 %) la versione a sed
 
 - **Orientamento del contenitore.** Per i coperchi cilindrici la ricetta [D] stampa il contenitore sul fondo; per la scatola elettronica la fonte sconsiglia il fondo largo sul piatto e stampa a rombo su uno smusso **[P]** [4:34](https://youtu.be/9ERY20MRJPo?t=274), [8:49](https://youtu.be/9ERY20MRJPo?t=529). [D] Non sono in contrasto: il fondo piccolo e tondo di un barattolo non dà i problemi di una scatola larga con colonnine; per scatole grandi e piatte vale la stampa a rombo.
 
+- **Accoppiamenti per attrito.** Una fonte li sconsiglia per il ritiro **[P]** [2:03](https://youtu.be/7YAylxQFe3k?t=123); l'altra li tiene ma li rende cedevoli, così il ritiro non conta più **[P]** [0:38](https://youtu.be/IZKh6lo9SP4?t=38), [5:25](https://youtu.be/IZKh6lo9SP4?t=325). [D] Non sono in contrasto: il tappo pieno a pressione è da evitare, il tappo cedevole no.
+
 ## Dubbi aperti
-- La fonte non dà giochi né misure degli smussi d'invito: vanno trovati con un provino e sono da cercare quando si studierà l'argomento tolleranze e accoppiamenti.
+- Le fonti non danno giochi né misure degli smussi d'invito: vanno trovati con un provino e sono da cercare quando si studierà l'argomento tolleranze e accoppiamenti. I coperchi cedevoli aggirano il problema.
+- Coperchi cedevoli: nessuna misura di spessore e lunghezza di molle, alette e fermi; il gioco di 0.3 mm sotto le alette è detto senza `h` di riferimento.
 - "Ripples" non è mostrato chiaramente nel CAD: forma e passo delle ondulazioni sono da definire **[D]**.
 - Il limite di 2 mm per la profondità del canale è detto senza riferimento a ugello, `h` o diametro del contenitore.
