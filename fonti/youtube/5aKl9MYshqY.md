@@ -6,7 +6,7 @@
 - **Pubblicato:** 2025-05-30
 - **Studiato il:** 2026-12-20
 - **CAD nel video:** nessuna schermata CAD; Bambu Studio (impostazioni del filamento, anteprima con stime di tempo e materiale)
-- **Contributi:** [costo-e-velocita](../../schede/costo-e-velocita.md) (flusso volumetrico come primo limite, support cubic/lightning/zero riempimento, sequenza per oggetto, supporti dipinti, multicolore e torre di spurgo, routine di avvio, preriscaldamento; divergenze su altezza strato e superficie sul piano)
+- **Contributi:** [costo-e-velocita](../../schede/costo-e-velocita.md) (flusso volumetrico come primo limite, support cubic/lightning/zero riempimento, sequenza per oggetto, supporti dipinti, multicolore e torre di spurgo, routine di avvio, preriscaldamento; divergenze su altezza strato e superficie sul piano); [deformazione-e-warping](../../schede/deformazione-e-warping.md) (preriscaldare la camera per ABS)
 
 ## Struttura
 

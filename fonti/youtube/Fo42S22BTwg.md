@@ -6,7 +6,7 @@
 - **Pubblicato:** 2016-10-30
 - **Studiato il:** 2026-12-20
 - **CAD nel video:** nessuno; schermate di Simplify3D (scheda Layer, Cooling, Additions)
-- **Contributi:** [calibrazione](../../schede/calibrazione.md) (primo strato: impostazioni, skirt/brim/raft, procedura)
+- **Contributi:** [calibrazione](../../schede/calibrazione.md) (primo strato: impostazioni, skirt/brim/raft, procedura); [deformazione-e-warping](../../schede/deformazione-e-warping.md) (brim contro il warping)
 
 ## Struttura
 

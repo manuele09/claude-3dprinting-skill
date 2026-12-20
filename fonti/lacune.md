@@ -20,7 +20,6 @@ Una sola lista per tutto ciò che il database non copre ancora. Si aggiorna con
 - sbalzi e ponti (45°, smussi in basso, raccordi in alto)
 - spessori multipli di w e altezze multiple di h
 - materiali e creep (PLA, PETG, ASA, TPU)
-- deformazione da ritiro e angoli (warping)
 - divisione in parti e assemblaggio
 - testo in rilievo e incavo
 - pause per inserti durante la stampa
@@ -36,3 +35,4 @@ Una sola lista per tutto ciò che il database non copre ancora. Si aggiorna con
 
 | Argomento | Colmato il | Scheda |
 |---|---|---|
+| deformazione da ritiro e angoli (warping) | 2026-12-20 | [deformazione-e-warping](../schede/deformazione-e-warping.md) |
