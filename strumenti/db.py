@@ -710,16 +710,18 @@ def cmd_cita(a):
 
 def cmd_controlla(a):
     """Affianca ogni [P]/[V] con link al testo detto in quel punto, per giudicare se è vero."""
+    visti = set()
     for f in a.file:
         for n, l in enumerate(Path(f).read_text().splitlines(), 1):
             if not re.search(r"\[[PV]\]", l):
                 continue
             for v, t in re.findall(r"youtu\.be/([\w-]{11})\?t=(\d+)", l):
-                if a.fonte and v != a.fonte:
+                if (a.fonte and v != a.fonte) or (v, t) in visti:
                     continue
+                visti.add((v, t))
                 js = MEDIA / v / "trascrizione.json"
                 senza_url = re.sub(r"\(https?://[^)]+\)", "", l)
-                print(f"{f}:{n}  {senza_url.strip()[:110]}")
+                print(f"{f}:{n}  {senza_url.strip()[:90]}")
                 if not js.exists():
                     print(f"   {v}@{hms(t)}: trascrizione non in locale (`trascrizione {v}`)")
                     continue
@@ -1071,7 +1073,7 @@ def main(argv=None):
     c = s.add_parser("cita"); c.add_argument("video"); c.add_argument("parole", nargs="+")
     c.add_argument("--max", type=int, default=5); c.set_defaults(f=cmd_cita)
     c = s.add_parser("controlla"); c.add_argument("file", nargs="+"); c.add_argument("--secondi", type=int, default=12)
-    c.add_argument("--caratteri", type=int, default=220)
+    c.add_argument("--caratteri", type=int, default=160)
     c.add_argument("--fonte", help="solo le citazioni di questo video (quello appena studiato)")
     c.set_defaults(f=cmd_controlla)
     c = s.add_parser("provini"); c.add_argument("video"); c.add_argument("--ogni", type=int, default=5)
