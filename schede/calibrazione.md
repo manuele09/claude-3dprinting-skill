@@ -1,16 +1,17 @@
 ---
 argomento: Calibrazione
-sinonimi: [calibrazione, calibration, primo strato, first layer, initial layer, adesione al piano, bed adhesion, livellamento, bed leveling, z offset, squish, skirt, brim, raft, first layer speed, initial layer height, initial layer line width, no cooling for the first layers, precisione dimensionale, dimensional accuracy, cubo di calibrazione, calibration cube, XYZ cube, califlower, steps per mm, passi per mm, skew, squadratura assi, ortogonalità XY, axis skew compensation, ritiro, shrinkage, fattore di ritiro, scaling factor, filament shrinkage]
-fonti: [Fo42S22BTwg, H7OsnMLDIMw]
+sinonimi: [calibrazione, calibration, primo strato, first layer, initial layer, adesione al piano, bed adhesion, livellamento, bed leveling, z offset, squish, skirt, brim, raft, first layer speed, initial layer height, initial layer line width, no cooling for the first layers, precisione dimensionale, dimensional accuracy, cubo di calibrazione, calibration cube, XYZ cube, califlower, steps per mm, passi per mm, skew, squadratura assi, ortogonalità XY, axis skew compensation, ritiro, shrinkage, fattore di ritiro, scaling factor, filament shrinkage, calibrazione del filamento]
+fonti: [Fo42S22BTwg, H7OsnMLDIMw, gVU5If1VsAM]
 regole: []
 stato: bozza   # bozza | provata-cad | provata-stampa
 ---
 # Calibrazione
 
-- **Cosa risolve:** mettere a punto stampante e slicer perché il pezzo parta bene e venga come progettato; per ora copre il **primo strato** (adesione, uniformità, distacco pulito) e la **precisione dimensionale** in XY (dimensioni, ritiro del materiale, squadratura degli assi).
+- **Cosa risolve:** mettere a punto stampante e slicer perché il pezzo parta bene e venga come progettato; per ora copre il **primo strato** (adesione, uniformità, distacco pulito) e la **precisione dimensionale** in XY (dimensioni, ritiro del materiale, squadratura degli assi). Il profilo del filamento (temperatura, flusso massimo, pressure advance, flow ratio, retrazione) è in [calibrazione del filamento](calibrazione-filamento.md).
 - **Slicer:** tutti. Nomi in OrcaSlicer / Bambu Studio: *Initial layer height*, *Initial layer speed*, *Initial layer line width*, *No cooling for the first N layers*, *Skirt loops / Skirt distance*, *Brim type / width*, *Raft layers*; in PrusaSlicer *First layer height / speed / extrusion width*, *Disable fan for the first N layers*, *Skirt*, *Brim*, *Raft layers*; ritiro in Orca/Bambu *Shrinkage (XY)* nel profilo del filamento, in Cura *Scaling Factor Shrinkage Compensation*; skew nel firmware (Klipper `[skew_correction]`, Marlin/RRF `M852`/`M556`) **[D]**.
 - **Fonti:** [Maker's Muse, "How to get the Perfect First Layer"](../fonti/youtube/Fo42S22BTwg.md): impostazioni 2:13–4:56, risultato 5:01–5:40 (Simplify3D, 2016).
   [CNC Kitchen, "Calibration Cubes: More Harm Than Good?"](../fonti/youtube/H7OsnMLDIMw.md): limiti del cubo 2:09–4:56, pezzo di misura e procedura 5:08–7:30, compensazione 9:40–12:10, prove su 13 stampanti 12:10–14:50 (2024).
+  [Factorian Designs, "Filament Calibration Masterclass"](../fonti/youtube/gVU5If1VsAM.md): profilo del filamento, studiato in [calibrazione del filamento](calibrazione-filamento.md) (2026).
 
 Fonte di ogni affermazione: **[P]** detto, **[V]** visto, **[M]** misurato in una prova della fonte, **[D]** dedotto da Claude, **[C]** verificato da noi in CAD (DFM, FEA), **[E]** verificato da noi stampando. Accanto a [P], [V] e [M] c'è il minuto del video, cliccabile.
 
@@ -58,7 +59,7 @@ Primo strato:
 5. Se le linee si **sovrappongono** leggermente, si può rialzare un po' il primo strato; su un piano a livellamento manuale un **leggero eccesso** di materiale è preferibile a un difetto, perché garantisce l'adesione **[P]** [5:23](https://youtu.be/Fo42S22BTwg?t=323), [5:34](https://youtu.be/Fo42S22BTwg?t=334). Oltre si va per rendimenti decrescenti **[P]** [5:21](https://youtu.be/Fo42S22BTwg?t=321).
 
 Precisione dimensionale e skew:
-1. Profilo del filamento già tarato: temperatura, flusso, retrazione, pressure advance **[P]** [5:51](https://youtu.be/H7OsnMLDIMw?t=351).
+1. Profilo del filamento già tarato: temperatura, flusso, retrazione, pressure advance **[P]** [5:51](https://youtu.be/H7OsnMLDIMw?t=351) ; le prove del filamento vanno fatte in ordine, perché ognuna influenza le successive **[P]** [1:19](https://youtu.be/gVU5If1VsAM?t=79) (procedura in [calibrazione del filamento](calibrazione-filamento.md)).
 2. Stampa un **pezzo di misura grande** (nel video ~150 mm) invece del cubo: l'errore del calibro conta meno **[P]** [6:16](https://youtu.be/H7OsnMLDIMw?t=376). Deve avere:
    - punti di misura su **facce piane**, lontano da testo e spigoli **[P]** [6:23](https://youtu.be/H7OsnMLDIMw?t=383);
    - **smussi sopra e sotto**, così piede d'elefante e strati superiori schiacciati non entrano nella misura **[P]** [6:23](https://youtu.be/H7OsnMLDIMw?t=383);
@@ -94,4 +95,4 @@ Misure della prova (CNC Kitchen, CaliFlower, 2024):
 - Valori percentuali da Simplify3D 2016 su una sola stampante: punti di partenza, non tarature. Le stampanti attuali con livellamento automatico e profili di fabbrica potrebbero non averne bisogno.
 - I valori di ritiro sono di una sola stampante e di un filamento per tipo: vanno rimisurati per ogni filamento.
 - Perché X e Y sbaglino in modo diverso non è chiarito (ipotesi della fonte: tensione delle cinghie diversa) **[P]** [13:18](https://youtu.be/H7OsnMLDIMw?t=798).
-- Mancano: calibrazione di flusso, pressure advance, temperatura, retrazione (altre fonti del piano).
+- Calibrazione di flusso, pressure advance, temperatura e retrazione: in [calibrazione del filamento](calibrazione-filamento.md), per ora da una sola fonte.
