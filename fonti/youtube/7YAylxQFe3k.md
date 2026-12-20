@@ -6,7 +6,7 @@
 - **Pubblicato:** 2024-07-13
 - **Studiato il:** 2026-12-20
 - **CAD nel video:** Fusion 360: contenitore e coperchio finiti per ogni tipo, senza modellazione; anteprime dello slicer sugli sbalzi del canale (4:06–4:13)
-- **Contributi:** [contenitori-e-coperchi](../../schede/contenitori-e-coperchi.md) (: coperchio a pressione, a tappo, filettato, a perno e canale)
+- **Contributi:** [contenitori-e-coperchi](../../schede/contenitori-e-coperchi.md) (coperchio a pressione, a tappo, filettato, a perno e canale)
 
 ## Struttura
 

@@ -6,7 +6,7 @@
 - **Pubblicato:** 2017-02-17
 - **Studiato il:** 2026-12-20
 - **CAD nel video:** Fusion 360: modelli finiti delle cerniere a perno, a sfere, integrale e della chiusura a leva, con sezioni; la modellazione non si vede
-- **Contributi:** [cerniere](../../schede/cerniere.md) ((cinque tipi: a perno, a sfere, integrale, a leva, con vite; giochi detti; ricetta ricostruita))
+- **Contributi:** [cerniere](../../schede/cerniere.md) (cinque tipi: a perno, a sfere, integrale, a leva, con vite; giochi detti; ricetta ricostruita)
 
 ## Struttura
 

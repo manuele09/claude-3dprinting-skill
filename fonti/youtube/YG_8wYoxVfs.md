@@ -6,7 +6,7 @@
 - **Pubblicato:** 2026-10-23
 - **Studiato il:** 2026-12-20
 - **CAD nel video:** Fusion 360 (breve schermata di uno schizzo, 2:10); per il resto pezzi stampati in PLA arancione
-- **Contributi:** [cerniere](../../schede/cerniere.md) ((cerniere flessibili a lamina, ad arco, simmetriche e asimmetriche; spessori in PLA; centro di rotazione; punti di rottura progettati))
+- **Contributi:** [cerniere](../../schede/cerniere.md) (cerniere flessibili a lamina, ad arco, simmetriche e asimmetriche; spessori in PLA; centro di rotazione; punti di rottura progettati)
 
 ## Struttura
 

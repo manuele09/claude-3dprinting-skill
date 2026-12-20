@@ -6,7 +6,7 @@
 - **Pubblicato:** 2024-11-22
 - **Studiato il:** 2026-12-20
 - **CAD nel video:** Fusion 360: modelli finiti con sezioni della cerniera a perno, della cerniera a scatto e di quella con blocco; anteprime dello slicer; la modellazione si vede solo in brevi ritocchi (offset delle facce)
-- **Contributi:** [cerniere](../../schede/cerniere.md) (: cerniera a scatto rastremata o a 90°, cerniera a perno con blocco, sede a goccia e perno a fondo piatto, vite come perno, durata della cerniera integrale stampata)
+- **Contributi:** [cerniere](../../schede/cerniere.md) (cerniera a scatto rastremata o a 90°, cerniera a perno con blocco, sede a goccia e perno a fondo piatto, vite come perno, durata della cerniera integrale stampata)
 
 ## Struttura
 

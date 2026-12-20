@@ -931,7 +931,9 @@ def cmd_chiudi(a):
             raise Errore(f"{c}.md non esiste")
     su = "../../"
     voci = [f"[{Path(c).name}]({su}{c}.md)" for c in file_contr]
-    resto = re.sub(r"(?:schede|regole)/[\w-]+;?", "", a.contributo).strip(" ;")
+    resto = re.sub(r"(?:schede|regole)/[\w-]+;?", "", a.contributo).strip(" ;:,")
+    if resto.startswith("(") and resto.endswith(")"):
+        resto = resto[1:-1].strip()
     riga = "- **Contributi:** " + ", ".join(voci) + (f" ({resto})" if resto else "")
     testo = nota.read_text()
     if re.search(r"^- \*\*Contributi:\*\*.*$", testo, re.M):

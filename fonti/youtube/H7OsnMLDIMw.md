@@ -6,7 +6,7 @@
 - **Pubblicato:** 2024-01-27
 - **Studiato il:** 2026-12-20
 - **CAD nel video:** nessuna schermata CAD; grafici dei risultati e foglio di calcolo del CaliFlower
-- **Contributi:** [calibrazione](../../schede/calibrazione.md) ((precisione dimensionale XY: limiti del cubo, pezzo di misura, skew, ritiro per materiale, misure su 13 stampanti))
+- **Contributi:** [calibrazione](../../schede/calibrazione.md) (precisione dimensionale XY: limiti del cubo, pezzo di misura, skew, ritiro per materiale, misure su 13 stampanti)
 
 ## Struttura
 

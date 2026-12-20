@@ -6,7 +6,7 @@
 - **Pubblicato:** 2026-03-26
 - **Studiato il:** 2026-12-20
 - **CAD nel video:** nessuna schermata CAD; schermate di OrcaSlicer (finestre di calibrazione, anteprima per flusso, velocità e G-code)
-- **Contributi:** [calibrazione-filamento](../../schede/calibrazione-filamento.md), [calibrazione](../../schede/calibrazione.md) ((temperatura, flusso volumetrico massimo, pressure advance anche adattivo, flow ratio, retrazione);  (rimando))
+- **Contributi:** [calibrazione-filamento](../../schede/calibrazione-filamento.md), [calibrazione](../../schede/calibrazione.md) (temperatura, flusso volumetrico massimo, pressure advance anche adattivo, flow ratio, retrazione);  (rimando)
 
 ## Struttura
 
