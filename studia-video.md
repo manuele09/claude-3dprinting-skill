@@ -84,6 +84,12 @@ Marcatori:
   fonte non aggiunge nulla, chiudila comunque come studiata con `--note "conferma, nulla di nuovo"`:
   il suo link accanto alle affermazioni che conferma rende la scheda più solida. Le regole valide
   per più argomenti vanno in `regole/`, non ripetute in ogni scheda.
+- **Video che toccano più argomenti:** studia a fondo solo l'argomento del piano, ma nella nota
+  del video aggiungi una sezione `## Altri argomenti` con una riga per ciascuno:
+  `- <chiave-argomento>: [m:ss](link)–m:ss, <cosa dice in una riga>` (chiavi come in `db piano`).
+  Quando poi si studia quell'argomento, si parte da qui: `grep -l "<chiave>" fonti/youtube/*.md`
+  trova i tratti già individuati, che si leggono dall'archivio senza richieste. Integrati quei tratti,
+  rilancia `db chiudi <id vecchio> --contributo "<contributi di prima>; <file nuovo>"`.
 - **Pezzi o impostazioni:** per pezzi e feature usa `schede/_modello.md`; per slicer,
   calibrazione, qualità, difetti, materiali e finitura usa `schede/_modello-impostazioni.md`.
   `db prossimo` indica quale.

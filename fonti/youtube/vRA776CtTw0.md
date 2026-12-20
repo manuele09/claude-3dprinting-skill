@@ -24,5 +24,11 @@ Video a elenco di trucchi, senza un pezzo finale unico: prima metà per evitare 
 ## Note
 
 - Per questo argomento: conferma O1; nuovo O26 (dividere il modello per rinforzare una zona), raccordi negli spigoli interni in O6, dato M4 (piatte fino a 3× le provette in piedi, senza condizioni) e la divergenza con M2.
-- **Altri argomenti, non scritti qui** (da usare quando si studieranno *fori orizzontali e verticali* e *sbalzi e ponti* / supporti progettati): foro sul fondo sostenuto da ponti, due strisce tangenti alte `2·h` e il resto `1·h` [2:40](https://youtu.be/vRA776CtTw0?t=160); strato sacrificale di un solo strato nel foro, da togliere con punta o cutter, vale anche per esagoni [3:08](https://youtu.be/vRA776CtTw0?t=188); fori orizzontali a goccia con pendenza costante di 45° [5:38](https://youtu.be/vRA776CtTw0?t=338); supporti progettati con contatti spessi 0.4 o 0.8 mm, attaccati o con circa 2 mm di distacco [6:06](https://youtu.be/vRA776CtTw0?t=366).
 - Fonti esterne citate, non YouTube: guida di progettazione Hydra Research (fori a ponte e a goccia), progetto OpenFlexure (microscopio senza supporti), progetto Positron (supporti progettati), video Slant 3D sui supporti (non identificati).
+
+## Altri argomenti
+
+- fori: [2:40](https://youtu.be/vRA776CtTw0?t=160)–3:08, foro sul fondo sostenuto da ponti: due strisce tangenti alte `2·h`, il resto `1·h`
+- fori: [3:08](https://youtu.be/vRA776CtTw0?t=188)–3:30, strato sacrificale di un solo strato nel foro, da togliere con punta o cutter; vale anche per esagoni
+- fori: [5:38](https://youtu.be/vRA776CtTw0?t=338)–6:06, fori orizzontali a goccia con pendenza costante di 45°
+- supporti-progettati: [6:06](https://youtu.be/vRA776CtTw0?t=366)–7:00, contatti spessi 0.4 o 0.8 mm, attaccati o con circa 2 mm di distacco
