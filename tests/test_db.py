@@ -225,6 +225,18 @@ class TestTrascrizione(Base):
         self.assertNotIn("chunky", out)
 
 
+class TestArchivio(Base):
+    def test_sottotitoli_e_video_dall_archivio(self):
+        d = self.dir / "fonti/_media" / VID
+        d.mkdir(parents=True)
+        (d / f"video.en-orig.vtt").write_text("WEBVTT\n\n00:00:05.000 --> 00:00:06.000\ndall'archivio\n")
+        (d / "video.mp4").write_bytes(b"x")
+        cue, fonte = self.db.scarica_sottotitoli(VID, d)
+        self.assertEqual(cue, [(5, "dall'archivio")])
+        self.assertIn("archivio", fonte)
+        self.assertEqual(self.db.video_locale(VID, d, 480, "1:00", "2:00"), (d / "video.mp4", 0.0))
+
+
 class TestLacune(Base):
     def test_ciclo(self):
         esegui(self.db, "lacuna", "aggiungi", "molle", "--ricerche", "trova spring")

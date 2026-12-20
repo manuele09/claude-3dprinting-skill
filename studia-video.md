@@ -7,6 +7,11 @@ rifare in CAD con misure nostre. Lancia i comandi dalla radice del repository; `
 Prima di tutto: `db stato <id>`. Un video **studiato** non si ristudia; un **parziale** si
 riprende da dove dice la sua nota.
 
+Poi **`db archivia <url>`**: una sola sessione di download salva in `fonti/_media/<id>/` il video
+a 1080p con audio, tutti i sottotitoli inglesi, i metadati completi (descrizione, capitoli, tag) e
+la miniatura. Da lì in poi trascrizione, provini, fotogrammi e citazioni lavorano in locale, senza
+altre richieste a YouTube, anche per rianalizzare il video in futuro. Non cancellare l'archivio.
+
 ## 1. Orientarsi senza leggere tutto
 
 ```bash

@@ -14,6 +14,9 @@ Ricerca delle fonti
   prossimo [--n 1] [--argomento A]      la prossima fonte da studiare in modo autonomo
 
 Studio di un video (output in fonti/_media/<id>/, escluso da git)
+  archivia <url>... [--studiati]        PRIMA di tutto: scarica una volta sola video 1080p con audio,
+                                        sottotitoli, metadati completi, descrizione e miniatura;
+                                        dopo, tutti i comandi qui sotto lavorano in locale
   info <url>                            titolo, durata, capitoli
   trascrizione <url> [--rigenera]       trascrizione inglese originale, con un minuto ogni ~30 s
   trascrizione <url> --indice           capitoli con il numero di parole (per scegliere cosa leggere)
@@ -473,7 +476,9 @@ def metadati(v):
     d = cartella(v)
     f = d / "info.json"
     if not f.exists():
-        j = json.loads(run(YTDLP + ["-J", "--skip-download", f"https://youtu.be/{video_id(v)}"]).stdout)
+        completo = d / "video.info.json"
+        j = json.loads(completo.read_text() if completo.exists() else
+                       run(YTDLP + ["-J", "--skip-download", f"https://youtu.be/{video_id(v)}"]).stdout)
         keep = {k: j.get(k) for k in ("id", "title", "channel", "duration", "upload_date", "chapters", "webpage_url")}
         f.write_text(json.dumps(keep, indent=1, ensure_ascii=False))
     return json.loads(f.read_text())
@@ -520,6 +525,52 @@ def cmd_nota(a):
     print(f"scritto {nota.relative_to(REPO)}: completa i campi tra <>")
 
 
+# --- archivio locale -----------------------------------------------------------------------------
+
+def archiviato(v):
+    return (MEDIA / v / "video.mp4").exists()
+
+
+def archivia(v, rigenera=False):
+    """Una sola sessione di download con tutto ciò che serve per non chiedere più nulla a YouTube."""
+    d = cartella(v)
+    if archiviato(v) and not rigenera:
+        return False
+    try:
+        run(YTDLP + ["--ignore-errors",
+                     "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/bv*[height<=1080]+ba/b[height<=1080]",
+                     "--merge-output-format", "mp4", "--write-info-json", "--write-subs", "--write-auto-subs",
+                     "--sub-langs", "en-orig,en,en-US,en-GB", "--sub-format", "vtt",
+                     "--write-thumbnail", "--convert-thumbnails", "jpg",
+                     "-o", str(d / "video.%(ext)s"), f"https://youtu.be/{v}"])
+    except subprocess.CalledProcessError as e:
+        if not (d / "video.mp4").exists():
+            raise
+        print(f"{v}: archiviato con avvisi: {(e.stderr or '').strip()[-200:]}", file=sys.stderr)
+    if not (d / "video.mp4").exists():
+        raise Errore(f"{v}: video non scaricato")
+    info = json.loads((d / "video.info.json").read_text())
+    (d / "descrizione.txt").write_text(info.get("description") or "")
+    if not (d / "info.json").exists():
+        metadati(v)
+    file = sorted(x.name for x in d.glob("video.*"))
+    (d / "archivio.json").write_text(json.dumps({"archiviato": OGGI(), "file": file}, indent=1))
+    return True
+
+
+def cmd_archivia(a):
+    reg = leggi_registro()
+    ids = [video_id(x) for x in a.video]
+    if a.studiati:
+        ids += [f for f, r in reg.items() if r["stato"] in ("studiato", "parziale") and not f.startswith("web/")]
+    for v in dict.fromkeys(ids):
+        fatto = archivia(v, a.rigenera)
+        d = MEDIA / v
+        mb = sum(x.stat().st_size for x in d.glob("video.*")) / 1e6
+        sub = [x.name.split(".")[1] for x in d.glob("video.*.vtt")]
+        print(f"{v}: {'archiviato' if fatto else 'già in archivio'} · {mb:.0f} MB · sottotitoli {', '.join(sub) or 'nessuno'}")
+
+
 # --- trascrizione -------------------------------------------------------------------------------
 
 def da_vtt(testo):
@@ -539,6 +590,10 @@ def da_vtt(testo):
 
 
 def scarica_sottotitoli(v, d, rigenera=False):
+    for lingua in ("en-orig", "en", "en-US", "en-GB"):  # sottotitoli dell'archivio: nessuna richiesta
+        f = d / f"video.{lingua}.vtt"
+        if f.exists():
+            return da_vtt(f.read_text()), f"archivio ({lingua})"
     for f in sorted(d.glob("sub.*.vtt")):
         if not rigenera:
             return da_vtt(f.read_text()), f"yt-dlp ({f.suffixes[0][1:]}, in cache)"
@@ -671,6 +726,8 @@ def cmd_controlla(a):
 # --- provini e fotogrammi -----------------------------------------------------------------------
 
 def video_locale(v, d, altezza=480, da=None, fino=None):
+    if (d / "video.mp4").exists():  # video archiviato: nessuna richiesta
+        return d / "video.mp4", 0.0
     if da is None and fino is None:
         f = d / f"video_{altezza}p.mp4"
         if not f.exists():
@@ -727,7 +784,9 @@ def cmd_fotogrammi(a):
     for t in [x.strip() for x in a.at.split(",") if x.strip()]:
         s = secondi(t)
         nome = out / f"t{t.replace(':', 'm')}_{a.res}p.png"
-        if a.res > 480:  # solo pochi secondi attorno all'istante, alla risoluzione richiesta
+        if (d / "video.mp4").exists():
+            estrai(d / "video.mp4", s, nome, a.crop)
+        elif a.res > 480:  # solo pochi secondi attorno all'istante, alla risoluzione richiesta
             inizio = max(0.0, s - 4)
             clip = d / f"clip_{a.res}p_{int(s)}.mp4"
             if not clip.exists() or clip.stat().st_size < 10_000:
@@ -1002,6 +1061,8 @@ def main(argv=None):
     c = s.add_parser("trascrizione"); c.add_argument("video"); c.add_argument("--indice", action="store_true")
     c.add_argument("--da"); c.add_argument("--a"); c.add_argument("--rigenera", action="store_true")
     c.set_defaults(f=cmd_trascrizione)
+    c = s.add_parser("archivia"); c.add_argument("video", nargs="*"); c.add_argument("--studiati", action="store_true")
+    c.add_argument("--rigenera", action="store_true"); c.set_defaults(f=cmd_archivia)
     c = s.add_parser("cita"); c.add_argument("video"); c.add_argument("parole", nargs="+")
     c.add_argument("--max", type=int, default=5); c.set_defaults(f=cmd_cita)
     c = s.add_parser("controlla"); c.add_argument("file", nargs="+"); c.add_argument("--secondi", type=int, default=40)
