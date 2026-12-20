@@ -9,6 +9,7 @@ qui non sono mai stati valutati. Si aggiorna con `strumenti/db.py registra` o `c
 | Fonte | Canale | Titolo | Stato | Studiato | Aggiornato | Argomento | Contributo | Note |
 |---|---|---|---|---|---|---|---|---|
 | [7aJ4dDyyf20](youtube/7aJ4dDyyf20.md) | CNC Kitchen | Stop Printing Flat: The 45° Secret for Stronger Parts | studiato | 2026-12-20 | 2026-12-20 | orientamento-e-resistenza | regole/orientamento-e-carichi O12–O20, S1–S3, M1–M2; conferme su O1–O3 | P1 · orientare a 45° per resistenza |
+| [OqRbSkX5IJk](youtube/OqRbSkX5IJk.md) | Maker's Muse | The Best Way to Orient your 3D Prints - 3D Printing 101 - 2015 | studiato | 2026-12-20 | 2026-12-20 | orientamento-e-resistenza | regole/orientamento-e-carichi O23–O25; conferme O1, O18, O20 | P1 · come orientare i pezzi |
 | [9-7Ky6kjXkk](youtube/9-7Ky6kjXkk.md) | Slant 3D | 10x The Strength of Your 3D Prints | studiato | 2026-12-05 | 2026-12-19 | orientamento-e-resistenza | schede/gancio-a-parete; regole/orientamento-e-carichi O1–O10 |  |
 | [Lq-SoGgKOcQ](youtube/Lq-SoGgKOcQ.md) | Slant 3D | 3x Part Strength Without Slicer Settings / Design for Mass Production 3D Printing | studiato | 2026-12-20 | 2026-12-20 | orientamento-e-resistenza | regole/orientamento-e-carichi O21–O22, M3; conferme su O4, O10 | P1 · triplicare resistenza dal design |
 | [a3oQy6v3MrA](https://youtu.be/a3oQy6v3MrA) | CNC Kitchen | (HOW) I fixed the Ugly Layers on my 3D Printer | candidato |  | 2026-12-20 | difetti-di-stampa |  | P2 · correggere strati irregolari |
@@ -192,7 +193,6 @@ qui non sono mai stati valutati. Si aggiorna con `strumenti/db.py registra` o `c
 | [_QRb54zVPfQ](https://youtu.be/_QRb54zVPfQ) | Maker's Muse | Stop Ender 3 Stringing with this One Weird Trick! (ok but seriously) | candidato |  | 2026-12-20 | difetti-di-stampa |  | P2 · ridurre lo stringing |
 | [XZTBSJAswbs](https://youtu.be/XZTBSJAswbs) | Maker's Muse | Stop the stringing with Retraction! 3D Printing 101 | candidato |  | 2026-12-20 | difetti-di-stampa |  | P1 · stringing e retrazione |
 | [XnJBpCWf9Mc](https://youtu.be/XnJBpCWf9Mc) | Maker's Muse | Test your 3D Printer's Clearance and Tolerance | candidato |  | 2026-12-20 | tolleranze-e-accoppiamenti |  | P1 · test di gioco e tolleranza |
-| [OqRbSkX5IJk](https://youtu.be/OqRbSkX5IJk) | Maker's Muse | The Best Way to Orient your 3D Prints - 3D Printing 101 - 2015 | candidato |  | 2026-12-20 | orientamento-e-resistenza |  | P1 · come orientare i pezzi |
 | [Le-PVXUCl0M](https://youtu.be/Le-PVXUCl0M) | Maker's Muse | The Geneva Mechanism | candidato |  | 2026-12-20 | ingranaggi-e-meccanismi |  | P3 · meccanismo di Ginevra |
 | [w1TeHUBbVLQ](https://youtu.be/w1TeHUBbVLQ) | Maker's Muse | The Threadless Ball Screw is Incredible! ...yet flawed. | candidato |  | 2026-12-20 | ingranaggi-e-meccanismi |  | P3 · vite a ricircolo senza filetto |
 | [YPAXeBuq9qU](https://youtu.be/YPAXeBuq9qU) | Maker's Muse | The Ultimate Guide to Perfect 3D Prints | candidato |  | 2026-12-20 | difetti-di-stampa |  | P2 · guida generale a stampe perfette |
