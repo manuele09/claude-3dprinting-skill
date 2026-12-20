@@ -6,7 +6,7 @@
 - **Pubblicato:** 2025-02-08
 - **Studiato il:** 2026-12-20
 - **CAD nel video:** Fusion 360 (modelli finiti e una sezione della cerniera a intagli) e anteprime dello slicer; la modellazione non si vede
-- **Contributi:** [cerniere](../../schede/cerniere.md) (cerniere a intagli, a coni con asse verticale e coricate; perno nel piano degli strati; lamina in PLA/PETG)
+- **Contributi:** [cerniere](../../schede/cerniere.md), [costo-e-velocita](../../schede/costo-e-velocita.md) (cerniere a intagli, a coni con asse verticale e coricate; perno nel piano degli strati; lamina in PLA/PETG);  (progetto indipendente dal profilo)
 
 ## Struttura
 

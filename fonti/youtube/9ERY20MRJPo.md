@@ -6,7 +6,7 @@
 - **Pubblicato:** 2023-03-31
 - **Studiato il:** 2026-12-20
 - **CAD nel video:** Autodesk Fusion 360 (modellazione), Cura 14.12 (slicing)
-- **Contributi:** [contenitori-e-coperchi](../../schede/contenitori-e-coperchi.md) (contenitore per elettronica)
+- **Contributi:** [contenitori-e-coperchi](../../schede/contenitori-e-coperchi.md), [costo-e-velocita](../../schede/costo-e-velocita.md) (contenitore per elettronica);  (poca superficie sul piano, sede incassata)
 
 ## Struttura
 
