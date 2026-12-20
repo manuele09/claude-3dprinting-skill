@@ -427,6 +427,9 @@ def cmd_prossimo(a):
         stato = "esiste: integralo" if (REPO / dest).exists() else f"nuovo, da schede/{modello}"
         print(f"{r['fonte']}  P{priorita(r)}  [{r['argomento']}]  {r['canale']} — {r['titolo']}\n"
               f"   https://youtu.be/{r['fonte']}  · destinazione: {dest} ({stato})")
+        altri = [f"schede/{x.name}" for x in sorted(SCHEDE.glob(f"{r['argomento']}-*.md"))]
+        if altri:
+            print(f"   file collegati dello stesso argomento: {', '.join(altri)} (scegli quello giusto)")
 
 
 # --- ricerca ------------------------------------------------------------------------------------
