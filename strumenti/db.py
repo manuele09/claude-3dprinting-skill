@@ -715,6 +715,8 @@ def cmd_controlla(a):
             if not re.search(r"\[[PV]\]", l):
                 continue
             for v, t in re.findall(r"youtu\.be/([\w-]{11})\?t=(\d+)", l):
+                if a.fonte and v != a.fonte:
+                    continue
                 js = MEDIA / v / "trascrizione.json"
                 senza_url = re.sub(r"\(https?://[^)]+\)", "", l)
                 print(f"{f}:{n}  {senza_url[:150]}")
@@ -1069,6 +1071,7 @@ def main(argv=None):
     c = s.add_parser("cita"); c.add_argument("video"); c.add_argument("parole", nargs="+")
     c.add_argument("--max", type=int, default=5); c.set_defaults(f=cmd_cita)
     c = s.add_parser("controlla"); c.add_argument("file", nargs="+"); c.add_argument("--secondi", type=int, default=40)
+    c.add_argument("--fonte", help="solo le citazioni di questo video (quello appena studiato)")
     c.set_defaults(f=cmd_controlla)
     c = s.add_parser("provini"); c.add_argument("video"); c.add_argument("--ogni", type=int, default=5)
     c.add_argument("--da"); c.add_argument("--a"); c.add_argument("--scene", action="store_true"); c.set_defaults(f=cmd_provini)
