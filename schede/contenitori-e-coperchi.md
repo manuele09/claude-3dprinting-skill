@@ -1,16 +1,17 @@
 ---
 argomento: Contenitori e coperchi
-sinonimi: [coperchio, tappo, lid, cap, barattolo, scatola con coperchio, contenitore, container, coperchio a pressione, friction fit lid, press fit, tappo a innesto, plug lid, coperchio filettato, threaded lid, screw cap, attacco a baionetta, bayonet, nub and slide, twist lock, quarto di giro]
-fonti: [7YAylxQFe3k]
+sinonimi: [coperchio, tappo, lid, cap, barattolo, scatola con coperchio, contenitore, container, coperchio a pressione, friction fit lid, press fit, tappo a innesto, plug lid, coperchio filettato, threaded lid, screw cap, attacco a baionetta, bayonet, nub and slide, twist lock, quarto di giro, contenitore per elettronica, scatola elettronica, electrical enclosure, electronics box, project box, custodia PCB, standoff, colonnine, distanziali, montaggio PCB, PCB mount]
+fonti: [7YAylxQFe3k, 9ERY20MRJPo]
 regole: [orientamento-e-carichi]
 stato: bozza   # bozza | provata-cad | provata-stampa
 ---
 # Contenitori e coperchi
 
-- **Cosa risolve:** chiudere un contenitore stampato con un coperchio che entri facilmente, tenga, duri nel tempo e si stampi in modo affidabile anche in serie.
+- **Cosa risolve:** chiudere un contenitore stampato con un coperchio che entri facilmente, tenga, duri nel tempo e si stampi in modo affidabile anche in serie; progettare una scatola per elettronica che regga il circuito stampato (PCB) e si stampi senza supporti ([sezione apposita](#contenitore-per-elettronica)).
 - **Processo:** FDM, senza supporti; pensato per la produzione in serie (migliaia di pezzi).
 - **Fonti:** [Slant 3D, "Types of Lids | Design for Mass Production 3D Printing"](../fonti/youtube/7YAylxQFe3k.md): rassegna di quattro tipi di coperchio, da [0:46](https://youtu.be/7YAylxQFe3k?t=46) a [5:06](https://youtu.be/7YAylxQFe3k?t=306).
-- **Regole richiamate:** [orientamento e carichi](../regole/orientamento-e-carichi.md) (O6 raccordi, O11 spigoli a lama).
+  [Slant 3D, "Design Custom Electrical Enclosures for Mass Production 3D Printing"](../fonti/youtube/9ERY20MRJPo.md): scatola per PCB, montaggio su colonnine o in una sede, orientamento di stampa; versione finale da [8:11](https://youtu.be/9ERY20MRJPo?t=491) a [11:16](https://youtu.be/9ERY20MRJPo?t=676).
+- **Regole richiamate:** [orientamento e carichi](../regole/orientamento-e-carichi.md) (O6 raccordi, O9 nervature senza supporti, O11 spigoli a lama, O16 base su uno spigolo).
 
 Fonte di ogni affermazione: **[P]** detto, **[V]** visto, **[M]** misurato in una prova della fonte, **[D]** dedotto da Claude, **[C]** verificato da noi in CAD (DFM, FEA), **[E]** verificato da noi stampando. Accanto a [P], [V] e [M] c'è il minuto del video, cliccabile.
 
@@ -74,9 +75,48 @@ Il video mostra i modelli finiti ma non la loro costruzione né misure: la ricet
 - **Chiusura dall'esterno o dall'interno.** Pressione e filetto possono stare fuori (coperchio che calza) o dentro (tappo, filetto interno al collo) **[P]** [2:15](https://youtu.be/7YAylxQFe3k?t=135), [3:24](https://youtu.be/7YAylxQFe3k?t=204); lo stesso il perno **[P]** [3:38](https://youtu.be/7YAylxQFe3k?t=218).
 - **Quale scegliere [D]:** perno e canale se il coperchio si apre spesso e serve un'apertura rapida; filetto se deve stringere e tenere bene; pressione o tappo solo per chiusure semplici, dopo un provino di tolleranza.
 
+## Contenitore per elettronica
+
+Scatola aperta (il coperchio non è trattato dalla fonte) con un PCB avvitato sulla parete di fondo. La fonte parte da un punto: queste scatole vanno progettate per la stampa, non copiate da quelle per lo stampaggio a iniezione **[P]** [0:48](https://youtu.be/9ERY20MRJPo?t=48). Il vantaggio della stampa è la scatola su misura: forma esterna libera, fori e scritte esattamente dove servono **[P]** [0:25](https://youtu.be/9ERY20MRJPo?t=25), [0:31](https://youtu.be/9ERY20MRJPo?t=31); il disegno si aggiorna quando cambia il PCB, cosa costosa con uno stampo **[P]** [11:31](https://youtu.be/9ERY20MRJPo?t=691).
+
+**Il pezzo finale.** Scatola con i quattro spigoli esterni paralleli all'apertura smussati il più possibile e gli spigoli interni raccordati **[P]** [4:55](https://youtu.be/9ERY20MRJPo?t=295), [5:21](https://youtu.be/9ERY20MRJPo?t=321), [5:38](https://youtu.be/9ERY20MRJPo?t=338). Si stampa **in piedi su uno degli smussi**, ruotata di 45° come un rombo: apertura e fondo verticali, nessuna faccia grande sul piatto **[P]** [8:49](https://youtu.be/9ERY20MRJPo?t=529); [V] [9:50](https://youtu.be/9ERY20MRJPo?t=590). Due modi di montare il PCB:
+
+1. **Colonnine (standoff) spesse con smusso alla base**, con eventuale nervatura orientata verso il basso nella direzione di stampa **[P]** [1:25](https://youtu.be/9ERY20MRJPo?t=85), [2:11](https://youtu.be/9ERY20MRJPo?t=131), [9:34](https://youtu.be/9ERY20MRJPo?t=574); [V] [3:50](https://youtu.be/9ERY20MRJPo?t=230).
+2. **Sede incassata (inset):** nel fondo, reso spesso, una tasca che segue il contorno dei piedini saldati del PCB, profonda quanto il piedino più alto; il PCB appoggia in piano sul fondo e le viti vanno nella parete piena attorno alla tasca **[P]** [6:12](https://youtu.be/9ERY20MRJPo?t=372), [7:20](https://youtu.be/9ERY20MRJPo?t=440), [7:55](https://youtu.be/9ERY20MRJPo?t=475), [11:07](https://youtu.be/9ERY20MRJPo?t=667); [V] [7:35](https://youtu.be/9ERY20MRJPo?t=455). È la soluzione che la fonte preferisce: niente feature che si rompono, PCB centrato da solo **[P]** [7:42](https://youtu.be/9ERY20MRJPo?t=462), [10:55](https://youtu.be/9ERY20MRJPo?t=655).
+
+| Feature | Perché | Fonte |
+|---|---|---|
+| Colonnine **il più spesse possibile**, fino a dove iniziano le saldature sul retro del PCB | Più materiale = più robuste: non si spezzano se un tecnico forza la vite o il cacciavite, senza bisogno di supporti | [P] [1:25](https://youtu.be/9ERY20MRJPo?t=85), [1:34](https://youtu.be/9ERY20MRJPo?t=94), [2:00](https://youtu.be/9ERY20MRJPo?t=120) |
+| Alla base delle colonnine uno **smusso, non un raccordo** | Lo smusso sale senza tratti orizzontali ([D] a 45° in ogni direzione): la scatola si stampa in qualsiasi orientamento senza supporti e la colonnina non si stacca. Il raccordo finisce orizzontale e diventa uno sbalzo se la scatola è stampata sul fianco | [P] [2:11](https://youtu.be/9ERY20MRJPo?t=131), [2:27](https://youtu.be/9ERY20MRJPo?t=147), [3:08](https://youtu.be/9ERY20MRJPo?t=188), [8:52](https://youtu.be/9ERY20MRJPo?t=532) |
+| Il materiale in più costa poco | Dentro c'è solo infill: si aggiunge circa un grammo | [P] [2:36](https://youtu.be/9ERY20MRJPo?t=156) |
+| In alternativa allo smusso, una **nervatura** sotto la colonnina, fino al fondo o alla parete esterna, terminata con uno smusso | Sostiene la colonnina nella direzione di stampa e la irrigidisce; va orientata verso il piatto, altrimenti non aiuta | [P] [3:21](https://youtu.be/9ERY20MRJPo?t=201), [3:46](https://youtu.be/9ERY20MRJPo?t=226), [9:34](https://youtu.be/9ERY20MRJPo?t=574) |
+| Foro della colonnina per vite autofilettante o per inserto a caldo | Si sceglie in base all'applicazione; le misure per l'inserto le dà chi lo fornisce | [P] [2:52](https://youtu.be/9ERY20MRJPo?t=172), [3:01](https://youtu.be/9ERY20MRJPo?t=181) |
+| Regola generale: dove si può aggiungere volume, aggiungerlo | Più robustezza e meno sbalzi, quindi migliore stampabilità | [P] [4:04](https://youtu.be/9ERY20MRJPo?t=244) |
+| Sede incassata: **poche isole**, un unico contorno che inviluppa tutti i piedini invece di tante tasche | Meno feature separate | [P] [6:19](https://youtu.be/9ERY20MRJPo?t=379) |
+| Sede incassata: eventuali nervature dentro la tasca | Il PCB è sostenuto su tutta la superficie, utile con vibrazioni | [P] [7:35](https://youtu.be/9ERY20MRJPo?t=455) |
+| Sede incassata: il bordo della tasca fa da riferimento | I piedini si allineano al bordo e portano il PCB in posizione: le viti si montano facilmente | [P] [10:55](https://youtu.be/9ERY20MRJPo?t=655) |
+| Sede incassata: fondo spesso; se si può, un foro per spingere fuori il PCB | Lo spessore serve a contenere la tasca; il foro aiuta lo smontaggio | [P] [11:07](https://youtu.be/9ERY20MRJPo?t=667), [11:17](https://youtu.be/9ERY20MRJPo?t=677) |
+| Spigoli esterni paralleli all'apertura smussati **il più grandi possibile** | Diventano la base della stampa a rombo; l'angolo sottile che resta è comunque robusto | [P] [4:55](https://youtu.be/9ERY20MRJPo?t=295), [5:01](https://youtu.be/9ERY20MRJPo?t=301) |
+| Nessuno spigolo vivo all'interno: raccordi il più grandi possibile, compatibilmente con l'ingombro del PCB | Stessa logica di O6 | [P] [5:21](https://youtu.be/9ERY20MRJPo?t=321), [5:38](https://youtu.be/9ERY20MRJPo?t=338) |
+| Orientamento: **non** sul fondo largo | Costa molto di più e non dà vantaggi; la grande superficie a contatto ostacola l'espulsione automatica del pezzo dal piatto e può causare difetti; le colonnine sporgono in verticale e si possono spezzare | [P] [4:34](https://youtu.be/9ERY20MRJPo?t=274), [8:25](https://youtu.be/9ERY20MRJPo?t=505), [8:30](https://youtu.be/9ERY20MRJPo?t=510) |
+| Orientamento: non su una parete laterale piatta | Va meglio del fondo, ma la parete a contatto col piatto può incollarsi e il suo aspetto si vede: ridurre le facce sul piatto | [P] [4:41](https://youtu.be/9ERY20MRJPo?t=281), [4:48](https://youtu.be/9ERY20MRJPo?t=288), [8:45](https://youtu.be/9ERY20MRJPo?t=525) |
+| Orientamento: a rombo sullo smusso, simmetrico | Nessuno sbalzo diretto, nessun supporto interno da togliere e buttare; le pareti esterne vengono pulite, solo lo smusso d'appoggio ha un aspetto diverso | [P] [8:52](https://youtu.be/9ERY20MRJPo?t=532), [9:17](https://youtu.be/9ERY20MRJPo?t=557), [9:45](https://youtu.be/9ERY20MRJPo?t=585) |
+| Non inclinare il bordo inferiore per farlo appoggiare (scatola sbilanciata) | Il baricentro esce dalla base e il pezzo può staccarsi dal piatto: meglio tutto simmetrico | [P] [10:09](https://youtu.be/9ERY20MRJPo?t=609) |
+| Materiali ESD per l'elettronica | Disponibili in FDM, quasi sempre più economici di uno stampo | [P] [11:25](https://youtu.be/9ERY20MRJPo?t=685) |
+
+**Ricetta [D]** (il video mostra la modellazione per sommi capi, senza misure utili):
+1. Ingombro del PCB + gioco → corpo della scatola, pareti ≥ `n·w`; smussa a 45° i quattro spigoli paralleli all'apertura, con lato dello smusso ≥ `4·w` perché sia una base stabile, e raccorda gli spigoli interni.
+2. Colonnine: diametro massimo compatibile con le saldature; cono a 45° alla base, oppure nervatura sul lato che sarà in basso nella stampa a rombo (cioè verso lo smusso d'appoggio); foro per autofilettante o per inserto (vedi le schede su viti e inserti, quando ci saranno).
+3. Sede incassata: fondo spesso almeno profondità della tasca + `n·w`; tasca a contorno unico attorno ai piedini, profonda quanto il piedino più alto più un gioco; fori delle viti nella zona piena attorno.
+4. Verifica: `cad model dfm` con la scatola già ruotata a rombo sullo smusso; nessuno sbalzo sotto i 45° nelle colonnine e nella tasca.
+
+Dati della fonte: nello slicer (Cura, strato 0.3, infill 15 %) la versione a sede incassata richiede un po' meno tempo e materiale di quella a colonnine **[P]** [10:25](https://youtu.be/9ERY20MRJPo?t=625), [10:41](https://youtu.be/9ERY20MRJPo?t=641); [V] [10:55](https://youtu.be/9ERY20MRJPo?t=655). Non è una prova misurata: il guadagno è piccolo, il vantaggio vero è il montaggio.
+
 ## Esperienza
 
 ## Divergenze tra fonti
+
+- **Orientamento del contenitore.** Per i coperchi cilindrici la ricetta [D] stampa il contenitore sul fondo; per la scatola elettronica la fonte sconsiglia il fondo largo sul piatto e stampa a rombo su uno smusso **[P]** [4:34](https://youtu.be/9ERY20MRJPo?t=274), [8:49](https://youtu.be/9ERY20MRJPo?t=529). [D] Non sono in contrasto: il fondo piccolo e tondo di un barattolo non dà i problemi di una scatola larga con colonnine; per scatole grandi e piatte vale la stampa a rombo.
 
 ## Dubbi aperti
 - La fonte non dà giochi né misure degli smussi d'invito: vanno trovati con un provino e sono da cercare quando si studierà l'argomento tolleranze e accoppiamenti.
